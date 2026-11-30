@@ -1,4 +1,4 @@
-# Rapport des liens externes — 2026-11-23 18:41 UTC
+# Rapport des liens externes — 2026-11-30 19:41 UTC
 
 | Code | Lien |
 |---|---|
