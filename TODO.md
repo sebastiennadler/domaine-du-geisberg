@@ -162,8 +162,11 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 
 - [x] Formulaire Nuitrésa retiré des pages publiques (`booking_online: false`), message « bientôt » en 7 langues.
 - [x] Page de test protégée par mot de passe (`essai-reservation.html`), réservée à Sébastien et Marc.
+- [x] Lien « Accès propriétaires (essai) » sur la page Réservation vers la page de test (affiché seulement quand
+      elle existe) (06/12).
 - [ ] Sébastien : créer le secret GitHub `TEST_PAGE_PASSWORD` (Settings → Secrets and variables → Actions),
-      puis relancer la publication : la page de test apparaît alors.
+      puis relancer la publication : la page de test apparaît alors. Claude ne peut pas le faire (accès aux
+      secrets GitHub refusé par son proxy, constaté le 06/12).
 - [ ] Test de réservation (et de paiement une fois Stripe en place) par Sébastien ou Marc, une seule demande,
       refusée ensuite dans Nuitrésa.
 - [ ] À la bascule : `booking_online: true`.

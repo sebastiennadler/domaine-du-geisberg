@@ -226,8 +226,10 @@ async def main():
         # 4 bis. page de test de la réservation (protégée par mot de passe) : générée seulement si TEST_PAGE_PASSWORD est défini
         test_page = ROOT / 'dist' / TEST_PAGE
         if not ONLINE:
-            hits = [str(f.relative_to(ROOT / 'dist')) for f in (ROOT / 'dist').rglob('*') if f.is_file() and f.suffix in ('.html', '.xml', '.txt') and f.name != TEST_PAGE and TEST_PAGE in f.read_text(encoding='utf-8', errors='ignore')]
-            ok('page de test : aucun lien depuis le site ni le sitemap', not hits, json.dumps(hits))
+            # un seul lien y mène : « Accès propriétaires » sur les pages Réservation, et seulement si la page d'essai existe ; jamais le sitemap
+            hits = sorted(str(f.relative_to(ROOT / 'dist')) for f in (ROOT / 'dist').rglob('*') if f.is_file() and f.suffix in ('.html', '.xml', '.txt') and f.name != TEST_PAGE and TEST_PAGE in f.read_text(encoding='utf-8', errors='ignore'))
+            expected = sorted(f'{d}reservation.html' for d in DIRS) if test_page.exists() else []
+            ok('page de test : liée seulement depuis les pages Réservation (si elle existe), absente du sitemap', hits == expected, json.dumps(hits))
         if test_page.exists():
             raw = test_page.read_text(encoding='utf-8')
             ok('page de test : non indexée, clé Nuitrésa absente du code de la page', 'noindex' in raw and KEY not in raw and 'nuit-resa-widget' not in raw)
@@ -238,6 +240,12 @@ async def main():
             await page.locator('#test-msg', has_text='incorrect').wait_for(timeout=20000)  # (pas de wait_for_function : la CSP interdit eval)
             ok('page de test : mauvais mot de passe refusé, rien ne s\'ouvre', await page.locator('.nuit-resa-widget').count() == 0)
             pw = os.environ.get('TEST_PAGE_PASSWORD', '')
+            for d in DIRS:
+                await page.goto(f'{BASE}/{d}reservation.html', wait_until='domcontentloaded')
+                await page.click('#demande .owners-link a')
+                await page.wait_for_selector('#test-gate')
+                ok(f'{d}réservation : « Accès propriétaires » mène à la page d\'essai, qui demande le mot de passe', page.url.endswith('/' + TEST_PAGE) and await page.locator('.nuit-resa-widget').count() == 0)
+            await page.goto(f'{BASE}/{TEST_PAGE}', wait_until='domcontentloaded')
             if pw:
                 await page.fill('#test-pw', pw)
                 await page.click('#test-gate button')

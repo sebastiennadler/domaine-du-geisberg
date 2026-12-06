@@ -358,7 +358,8 @@
     "widget_ko": "If the form does not appear, write to us at",
     "form_off_h": "Online booking: coming soon",
     "form_off_p": "Online booking will open soon. In the meantime, check availability above and contact us by phone or e-mail: we reply within 24 hours.",
-    "form_off_mail": "Write to us:"
+    "form_off_mail": "Write to us:",
+    "form_off_test": "Owners' access (test)"
   },
   "legal": {
     "h1": "Legal notice",

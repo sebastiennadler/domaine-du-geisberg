@@ -358,7 +358,8 @@
     "widget_ko": "Wird das Formular nicht angezeigt, schreiben Sie uns an",
     "form_off_h": "Online-Buchung: in Kürze",
     "form_off_p": "Die Online-Buchung wird in Kürze freigeschaltet. Bis dahin sehen Sie oben die freien Termine und erreichen uns telefonisch oder per E-Mail: Wir antworten innerhalb von 24 Stunden.",
-    "form_off_mail": "Schreiben Sie uns:"
+    "form_off_mail": "Schreiben Sie uns:",
+    "form_off_test": "Zugang für Eigentümer (Test)"
   },
   "legal": {
     "h1": "Impressum",

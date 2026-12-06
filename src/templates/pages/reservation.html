@@ -53,6 +53,8 @@
     {% for who, tel, href in s.phones %}<div><small>{{ who }}</small><a href="tel:{{ href }}">{{ tel }}</a></div>{% endfor %}
     <div><small>{{ r.form_off_mail }}</small><a href="mailto:{{ s.email }}">{{ s.email }}</a></div>
   </div>
+  {# Lien discret vers la page d'essai protégée par mot de passe (Marc et Sébastien) : seulement si elle a été générée. #}
+  {% if test_page %}<p class="note owners-link" style="margin-top:14px"><a href="{{ rel }}{{ test_page }}" rel="nofollow">{{ r.form_off_test }}</a></p>{% endif %}
   {% endif %}
 </section>
 

@@ -346,7 +346,8 @@
     "widget_ko": "Se o formulário não aparecer, escreva-nos para",
     "form_off_h": "Reserva online: em breve",
     "form_off_p": "A reserva online abrirá em breve. Entretanto, consulte as disponibilidades acima e contacte-nos por telefone ou por e-mail: respondemos em 24 horas.",
-    "form_off_mail": "Escreva-nos:"
+    "form_off_mail": "Escreva-nos:",
+    "form_off_test": "Acesso dos proprietários (teste)"
   },
   "legal": {
     "h1": "Informações legais",

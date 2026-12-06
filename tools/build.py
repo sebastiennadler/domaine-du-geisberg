@@ -63,7 +63,7 @@ PAGE_TEMPLATE = {
     "gites-saint-avold-sarrebruck": "pages/landing.html",
 }
 NO_SITEMAP = {"mentions-legales"}
-TEST_PAGE = "essai-reservation.html"  # page de test protégée (voir plus bas) : hors PAGES, hors sitemap, sans lien
+TEST_PAGE = "essai-reservation.html"  # page de test protégée (voir plus bas) : hors PAGES, hors sitemap ; un seul lien discret depuis Réservation
 
 
 def langs_for(page):
@@ -231,6 +231,11 @@ def main():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html, encoding="utf-8")
 
+    # Page d'essai de la réservation (voir plus bas) : générée seulement sur le site de travail, si le mot de passe est fourni
+    test_js = DIST / "js" / "test-reservation.js"
+    test_pw = os.environ.get("TEST_PAGE_PASSWORD", "")
+    test_on = bool(test_pw) and not opts.prod
+
     built = 0
     for code, name, flag, prefix in LANGS:
         c = deep_merge(fr, contents.get(code, {}))  # repli sur le français si une clé manque
@@ -250,6 +255,7 @@ def main():
             marc_notes=marc_notes,
             prod=opts.prod,
             csp=csp,
+            test_page=(TEST_PAGE if test_on and not shared.get("booking_online", True) else ""),  # lien « Accès propriétaires »
             nr_lang={"fr": "FR", "en": "EN", "de": "DE", "es": "ES"}.get(code, "EN"),  # langues des cadres Nuitrésa
             **image_helpers(rel),
         )
@@ -281,9 +287,7 @@ def main():
     # Page de test de la réservation, réservée à Sébastien et Marc (site de travail seulement, jamais livrée).
     # Le mot de passe vient de la variable d'environnement TEST_PAGE_PASSWORD (secret GitHub du même nom) : il n'est
     # ni dans le dépôt ni dans la page. Le réglage du formulaire est chiffré avec une clé dérivée de ce mot de passe.
-    test_js = DIST / "js" / "test-reservation.js"
-    test_pw = os.environ.get("TEST_PAGE_PASSWORD", "")
-    if test_pw and not opts.prod:
+    if test_on:
         from cryptography.hazmat.primitives import hashes
         from cryptography.hazmat.primitives.ciphers.aead import AESGCM
         from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC

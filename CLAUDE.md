@@ -247,8 +247,8 @@ sont des interprétations en attente de validation.
   `shared.json` → `booking_online: false`. La page Réservation garde les calendriers et affiche un message
   « bientôt » avec les coordonnées ; le formulaire Nuitrésa n'est chargé nulle part. À la bascule : passer
   `booking_online` à `true` (`tools/package.py` refuse de livrer sinon).
-- **Page de test réservée à Sébastien et Marc** : `essai-reservation.html`, sans lien, hors sitemap, non
-  indexée, protégée par mot de passe (réglage du formulaire chiffré, AES-GCM / PBKDF2). Le mot de passe est le
+- **Page de test réservée à Sébastien et Marc** : `essai-reservation.html`, hors sitemap, non indexée, accessible
+  par un lien discret « Accès propriétaires (essai) » sous le message de la page Réservation (Sébastien, 06/12), protégée par mot de passe (réglage du formulaire chiffré, AES-GCM / PBKDF2). Le mot de passe est le
   secret GitHub `TEST_PAGE_PASSWORD` (jamais dans le dépôt) ; sans lui, la page n'est pas générée. Jamais
   livrée à l'hébergeur. Les tests de réservation et de paiement sont faits **par Sébastien ou Marc**, jamais
   par Claude.

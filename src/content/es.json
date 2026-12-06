@@ -346,7 +346,8 @@
     "widget_ko": "Si el formulario no aparece, escríbanos a",
     "form_off_h": "Reserva en línea: próximamente",
     "form_off_p": "La reserva en línea estará disponible próximamente. Mientras tanto, consulte la disponibilidad más arriba y contáctenos por teléfono o por correo electrónico: respondemos en 24 horas.",
-    "form_off_mail": "Escríbanos:"
+    "form_off_mail": "Escríbanos:",
+    "form_off_test": "Acceso propietarios (prueba)"
   },
   "legal": {
     "h1": "Aviso legal",
