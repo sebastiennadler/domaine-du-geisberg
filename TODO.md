@@ -140,6 +140,14 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       phrase « annulation sans frais en cas de restrictions de déplacement » : à remettre si Marc le souhaite.
 - [ ] Contrat type : moyens de paiement cités = virement, chèque, chèques-vacances, espèces (pas de carte),
       alors que le site annonce CB / Visa / MasterCard — à aligner selon la décision sur Stripe.
+- [x] Formulaire Nuitrésa testé le 06/12 jusqu'à l'étape 4 (sans envoi) puis ajusté : couleurs au bordeaux du
+      site, texte d'intro par défaut masqué, champs « Bon cadeau » et « Code promotionnel » masqués,
+      hébergements renommés « n° 1 » et « n° 2 » (Nuitrésa affiche le type devant : « Gîte n° 1 »).
+- [ ] Constats du test à trancher par Marc (PDF) : la taxe de séjour est ajoutée au total et à l'acompte (le site
+      dit « réglée sur place ») ; le formulaire affiche « 1-5 personnes » ; la caution n'apparaît pas dans les
+      étapes 1 à 4 ; 3 nuits en semaine acceptées à 350 €.
+- [ ] La page d'essai ne ferme que l'entrée depuis le site : le formulaire reste joignable par son adresse
+      publique Nuitrésa (clé publique). Fermeture complète = couper « Réservation » par gîte dans Nuitrésa.
 - [ ] Bons cadeaux Nuitrésa : la fonction ne sera pas utilisée (Sébastien, 06/12). Elle est encore cochée sur
       les deux gîtes et dans les réglages du formulaire : à décocher sur accord explicite.
 - [ ] Suivi des paiements : 8 réservations en « acompte en attente » (dont des séjours terminés), 7 factures

@@ -46,6 +46,7 @@
       box.appendChild(s);
       box.hidden = false;
       gate.hidden = true;
+      gate.style.display = 'none'; // le style en ligne (display:flex) l'emporte sur l'attribut hidden
       msg.textContent = 'Formulaire ouvert. Une seule demande test, au nom de Marc, puis la refuser dans Nuitrésa.';
     }).catch(function () {
       msg.textContent = 'Mot de passe incorrect.';
