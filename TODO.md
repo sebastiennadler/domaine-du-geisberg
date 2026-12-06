@@ -129,8 +129,19 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Nuits minimum = 2 (06/12).
 - [x] Caution : 300 € sur les deux fiches (06/12). Empreinte bancaire : seulement avec Stripe (ci-dessous).
 - [x] Descriptif du Gîte 1 : « 4/5 personnes » → « De 1 à 5 personnes » (06/12).
-- [ ] Descriptif du Gîte 2 : il commence par « Gîte 1 » (à corriger par Marc ou sur accord). Aucune photo dans
-      les fiches : à ajouter (les mêmes que le site).
+- [x] Descriptifs : Gîte 1 « De 1 à 4 personnes » (capacité affichée voulue par Marc) ; Gîte 2 : la ligne
+      « Gîte 1 » en tête est retirée (06/12).
+- [ ] Aucune photo dans les deux fiches : à ajouter (les mêmes que le site) si Marc est d'accord.
+- [ ] Arrivée possible tous les jours et minimum unique de 2 nuits : Nuitrésa ne distingue pas week-end
+      (arrivée le vendredi) et semaine (4 nuits minimum) — Marc filtre à l'acceptation, ou revenir à 4 nuits.
+- [ ] Taxe de séjour : Nuitrésa applique 1,50 € par personne et par nuit — à confirmer par Marc, puis à
+      afficher sur le site.
+- [ ] Contrat type : contient encore les mesures Covid ; moyens de paiement cités = virement, chèque,
+      chèques-vacances, espèces (pas de carte), alors que le site annonce CB / Visa / MasterCard — à aligner
+      selon la décision sur Stripe.
+- [ ] Suivi des paiements : 8 réservations en « acompte en attente » (dont des séjours terminés), 7 factures
+      émises (3 255 € sur 2026), 19 à éditer — à pointer par Marc s'il veut suivre les paiements dans Nuitrésa.
+- [ ] Points à valider remis à Marc : `Points-a-valider-Marc-2026-12-06.pdf` (préparé le 06/12).
 - [ ] **Grille tarifaire — à trancher avec Marc** : sa grille dans Nuitrésa (1 à 5 nuits 300 €, 6 nuits 360 €,
       7 nuits 420 €, puis 60 € par nuit) contredit celle du 20/10 affichée sur le site (2 nuits 300 €, 3 nuits
       350 €, 4 nuits 300 €, 5 à 7 nuits 420 €). Les réservations existantes suivent la grille de Nuitrésa.
