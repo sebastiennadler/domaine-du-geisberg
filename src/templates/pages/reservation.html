@@ -25,7 +25,8 @@
       <h2 style="margin-bottom:6px">{{ r.prices_h }}</h2>
       <p class="note" style="margin:0 0 14px">{{ r.prices_p }}</p>
       <div class="prices">{% for key, price in s.prices %}<div><span>{{ r.prices[key] }}</span><b>{{ price }}</b></div>{% endfor %}</div>
-      <p class="note" style="margin-top:14px">{{ r.prices_note }}</p>
+      <p class="note" style="margin-top:14px">{{ r.prices_example }}</p>
+      <p class="note" style="margin-top:6px">{{ r.prices_note }}</p>
     </div>
     <div class="incl"{{ note('included') }}>
       <h3>{{ r.included_h }}</h3><ul class="list">{% for x in r.included %}<li>{{ x }}</li>{% endfor %}</ul>

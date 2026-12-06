@@ -17,11 +17,11 @@
       "Aviso legal y política de privacidad."
     ],
     "avis": [
-      "Opiniones y sellos – Domaine du Geisberg",
+      "Opiniones de huéspedes y sellos – Gîtes Domaine du Geisberg",
       "Las opiniones de nuestros huéspedes en Gîtes de France, Airbnb, Abritel y Clévacances, nuestros sellos y dónde reservar."
     ],
     "medias": [
-      "En imágenes – Domaine du Geisberg",
+      "Fotos, vídeos y visita virtual de los gîtes – Domaine du Geisberg",
       "La finca y los gîtes en imágenes: diaporama con canto de pájaros, vídeos grabados in situ, visita virtual en 360°."
     ],
     "questions": [
@@ -322,6 +322,7 @@
       "week": "5, 6 o 7 noches"
     },
     "prices_note": "Entre semana, 4 noches como mínimo. Anticipo del 25 % al reservar, fianza de 300 €, tasa turística aparte. Se aceptan tarjetas, Visa, MasterCard y cheques vacaciones ANCV.",
+    "prices_example": "Ejemplos: de viernes a domingo, 300 €; de lunes a viernes, 300 €; una semana completa, 420 €.",
     "included_h": "Incluido en el precio",
     "included": [
       "Camas hechas a la llegada, sábanas incluidas",

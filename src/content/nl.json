@@ -17,11 +17,11 @@
       "Juridische informatie en privacybeleid."
     ],
     "avis": [
-      "Beoordelingen en labels – Domaine du Geisberg",
+      "Beoordelingen van gasten en labels – Gîtes Domaine du Geisberg",
       "De beoordelingen van onze gasten op Gîtes de France, Airbnb, Abritel en Clévacances, onze labels en waar u kunt boeken."
     ],
     "medias": [
-      "In beeld – Domaine du Geisberg",
+      "Foto's, video's en virtuele rondleiding – Domaine du Geisberg",
       "Het landgoed en de gîtes in beeld: diavoorstelling met vogelzang, ter plaatse gefilmde video's, virtuele 360°-rondleiding."
     ],
     "questions": [
@@ -322,6 +322,7 @@
       "week": "5, 6 of 7 nachten"
     },
     "prices_note": "Doordeweeks minimaal 4 nachten. Aanbetaling van 25 % bij reservering, borg van € 300, toeristenbelasting apart. Bankkaarten, Visa, MasterCard en Franse ANCV-vakantiecheques worden aanvaard.",
+    "prices_example": "Voorbeelden: vrijdag tot zondag € 300; maandag tot vrijdag € 300; een hele week € 420.",
     "included_h": "Inbegrepen in de prijs",
     "included": [
       "Bedden opgemaakt bij aankomst, lakens inbegrepen",

@@ -17,11 +17,11 @@
       "Mentions légales et politique de confidentialité."
     ],
     "avis": [
-      "Avis et labels – Domaine du Geisberg",
+      "Avis des hôtes et labels – Gîtes du Domaine du Geisberg, Varsberg",
       "Les avis de nos hôtes sur Gîtes de France, Airbnb, Abritel et Clévacances, nos labels et où nous réserver."
     ],
     "medias": [
-      "En images – Domaine du Geisberg",
+      "Photos, vidéos et visite virtuelle des gîtes – Domaine du Geisberg",
       "Le domaine et les gîtes en images : diaporama avec les chants d'oiseaux, vidéos prises sur place, visite virtuelle à 360°."
     ],
     "questions": [
@@ -334,6 +334,7 @@
       "week": "5, 6 ou 7 nuits"
     },
     "prices_note": "En semaine, 4 nuits minimum. Acompte de 25 % à la réservation, caution de 300 €, taxe de séjour en sus. CB, Visa, MasterCard et chèques-vacances ANCV acceptés.",
+    "prices_example": "Exemples : du vendredi au dimanche, 300 € ; du lundi au vendredi, 300 € ; une semaine entière, 420 €.",
     "included_h": "Inclus dans le prix",
     "included": [
       "Lits faits à l'arrivée, draps fournis",

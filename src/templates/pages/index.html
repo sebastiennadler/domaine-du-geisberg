@@ -19,7 +19,7 @@
   <div class="wrap">
     <div class="copies">
       <div class="copy copy-hosts" data-copy="hosts"><p class="title">{{ h.hosts_h }}</p><p>{{ h.hero_hosts_p }}</p></div>
-      <div class="copy on" data-copy="gites"><h1{{ note('h1') }}>{{ h.h1 }}</h1><p>{{ h.lead }}</p></div>
+      <div class="copy on" data-copy="gites"><h1{{ note('h1') }}><span class="h1-kw">{{ ui.tagline }}</span> {{ h.h1 }}</h1>{# la ligne « Gîtes ruraux · Varsberg · Moselle » fait partie du titre : mots-clés pour Google, accroche de Marc intacte #}<p>{{ h.lead }}</p></div>
     </div>
     <div class="cta"><a class="btn btn-p" href="reservation.html#demande">{{ h.cta1 }}</a><a class="btn btn-light" href="#gites">{{ h.cta2 }}</a></div>
   </div>

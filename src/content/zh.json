@@ -17,11 +17,11 @@
       "法律声明与隐私政策。"
     ],
     "avis": [
-      "评价与认证 – Domaine du Geisberg",
+      "住客评价与认证 – Domaine du Geisberg 度假公寓，瓦尔斯贝格",
       "客人在 Gîtes de France、Airbnb、Abritel 和 Clévacances 上的评价、我们的认证以及预订渠道。"
     ],
     "medias": [
-      "影像 – Domaine du Geisberg",
+      "度假公寓照片、视频与虚拟导览 – Domaine du Geisberg",
       "用影像认识庄园与公寓：伴有鸟鸣的幻灯片、现场拍摄的视频、360° 虚拟导览。"
     ],
     "questions": [
@@ -322,6 +322,7 @@
       "week": "5、6 或 7 晚"
     },
     "prices_note": "工作日至少入住 4 晚。预订时支付 25% 定金，押金 300 欧元，旅游税另计。接受银行卡、Visa、MasterCard 及法国 ANCV 度假券。",
+    "prices_example": "示例：周五至周日 300 欧元；周一至周五 300 欧元；整周 420 欧元。",
     "included_h": "价格包含",
     "included": [
       "入住时床已铺好，提供床单",

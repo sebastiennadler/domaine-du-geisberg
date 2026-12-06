@@ -100,6 +100,8 @@ for page in pages:
 
 # images présentes mais jamais utilisées
 for f in sorted((ROOT / "img").rglob("*")):
+    if f.name == "partage.jpg":  # image de partage (balises og:image / twitter:image, adresse absolue du site définitif)
+        continue
     if f.is_file() and f.suffix.lower() in IMG_EXT and f.resolve() not in used_files:
         warnings.append(f"image inutilisée : {f.relative_to(ROOT)} ({f.stat().st_size // 1024} Ko)")
 

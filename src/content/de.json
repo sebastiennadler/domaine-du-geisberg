@@ -17,11 +17,11 @@
       "Impressum und Datenschutz."
     ],
     "avis": [
-      "Bewertungen und Labels – Domaine du Geisberg",
+      "Gästebewertungen und Labels – Ferienwohnungen Domaine du Geisberg",
       "Gästebewertungen auf Gîtes de France, Airbnb, Abritel und Clévacances, unsere Labels und wo Sie buchen können."
     ],
     "medias": [
-      "In Bildern – Domaine du Geisberg",
+      "Fotos, Videos und virtueller Rundgang – Domaine du Geisberg",
       "Anwesen und Ferienwohnungen in Bildern: Diashow mit Vogelgesang, vor Ort gedrehte Videos, virtueller 360°-Rundgang."
     ],
     "questions": [
@@ -334,6 +334,7 @@
       "week": "5, 6 oder 7 Nächte"
     },
     "prices_note": "Unter der Woche mindestens 4 Nächte. 25 % Anzahlung bei der Buchung, 300 € Kaution, Kurtaxe zusätzlich. Kreditkarten, Visa, MasterCard und französische ANCV-Urlaubsschecks werden angenommen.",
+    "prices_example": "Beispiele: Freitag bis Sonntag 300 €; Montag bis Freitag 300 €; eine ganze Woche 420 €.",
     "included_h": "Im Preis enthalten",
     "included": [
       "Betten bei Anreise bezogen, Bettwäsche inklusive",

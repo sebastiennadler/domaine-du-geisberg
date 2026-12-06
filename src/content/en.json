@@ -17,11 +17,11 @@
       "Legal notice and privacy policy."
     ],
     "avis": [
-      "Reviews and labels – Domaine du Geisberg",
+      "Guest reviews and labels – Domaine du Geisberg gîtes, Varsberg",
       "Our guests' reviews on Gîtes de France, Airbnb, Abritel and Clévacances, our labels and where to book."
     ],
     "medias": [
-      "In pictures – Domaine du Geisberg",
+      "Photos, videos and virtual tour of the gîtes – Domaine du Geisberg",
       "The estate and the gîtes in pictures: slideshow with birdsong, videos filmed on site, 360° virtual tour."
     ],
     "questions": [
@@ -334,6 +334,7 @@
       "week": "5, 6 or 7 nights"
     },
     "prices_note": "Midweek, 4 nights minimum. 25% deposit on booking, €300 security deposit, tourist tax extra. Credit cards, Visa, MasterCard and ANCV holiday vouchers accepted.",
+    "prices_example": "Examples: Friday to Sunday, €300; Monday to Friday, €300; a full week, €420.",
     "included_h": "Included in the price",
     "included": [
       "Beds made on arrival, sheets provided",

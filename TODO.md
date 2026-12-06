@@ -175,6 +175,18 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       refusée ensuite dans Nuitrésa.
 - [ ] À la bascule : `booking_online: true`.
 
+## 5 ter. Finitions après relecture critique du 06/12
+
+- [x] Titre principal de l'accueil : la ligne « Gîtes ruraux · Varsberg · Moselle » fait partie du `<h1>`
+      (mots-clés), l'accroche de Marc est inchangée.
+- [x] Titres des pages En images et Avis enrichis (7 langues) ; image de partage en JPEG 1200 × 630
+      (`assets/img/partage.jpg`) ; exemple de tarifs sous la grille ; prix insécables sur mobile.
+- [ ] FAQ « Comment réserver et payer ? » : dit « solde sur place » (le contrat Nuitrésa dit 30 jours avant),
+      renvoie au formulaire (fermé) et annonce la carte bancaire — à réécrire selon les réponses de Marc.
+- [ ] Mention « Superhôte Airbnb » (page Avis) : à retirer si Marc le confirme (§ 4 `{ratings}`).
+- [ ] Pages de fond (≈ 250 mots chacune) : à étoffer ; synthèse des avis sur l'accueil ; pied de page à alléger ;
+      notes des plateformes à rafraîchir puis à transmettre à Google (`aggregateRating`).
+
 ## 6. À demander à DECLIC (l'entreprise de l'ami de Marc, qui hébergera le site)
 
 - [ ] Quelle société et quel hébergeur exactement (raison sociale, adresse, téléphone) pour les mentions légales

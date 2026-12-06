@@ -1525,6 +1525,20 @@ html[data-theme='dark'] .list li::before {
 .prices b {
   font-family: var(--display);
   font-size: 24px;
+  white-space: nowrap; /* « 300 € » ne se coupe jamais en deux lignes (mobile) */
+  flex-shrink: 0;
+  margin-left: 12px;
+}
+/* Accueil : ligne de mots-clés intégrée au titre principal, au-dessus de l'accroche */
+.h1-kw {
+  display: block;
+  font-family: var(--body, inherit);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  opacity: 0.92;
 }
 .note {
   font-size: 14.5px;

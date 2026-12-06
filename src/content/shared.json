@@ -420,6 +420,7 @@
   "logo": "logos/geisberg",
   "logo_dark": "logos/geisberg-sombre",
   "share_image": "hero/maison-prairie",
+  "share_jpeg": "partage.jpg",
   "capacity_min": 1,
   "prices": [
     [
