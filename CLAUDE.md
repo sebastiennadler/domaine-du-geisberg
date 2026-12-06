@@ -62,8 +62,8 @@ sont des interprétations en attente de validation.
   Tout le reste (capacité, nuits minimum, tarifs, caution, TVA, photos…) est **à faire par Marc** ; le site
   se contente de le signaler dans les notes.
   **Exception du 06/12 (accord explicite de Sébastien)** : Claude a réglé lui-même, sur les deux gîtes, la
-  capacité (1 à 5), les bébés (3, en supplément), les nuits minimum (2), la caution (300 €) et le descriptif
-  du Gîte 1 (« De 1 à 5 personnes »). **Non touchés** : la grille tarifaire (celle de Marc dans Nuitrésa
+  capacité (1 à 5), les bébés (3, en supplément), les nuits minimum (2), la caution (300 €) et les descriptifs
+  (Gîte 1 : « De 1 à 4 personnes » ; Gîte 2 : ligne « Gîte 1 » retirée). **Non touchés** : la grille tarifaire (celle de Marc dans Nuitrésa
   contredit celle du 20/10 — à trancher avec lui, `TODO.md` § 5), le paiement (Stripe à créer), la TVA, les
   réservations existantes, et la **synchronisation des calendriers** des plateformes (Airbnb, Belvilla, Gîtes
   de France, déjà reliées par Marc) : **ne relier ni délier aucune plateforme** (Sébastien, 06/12).

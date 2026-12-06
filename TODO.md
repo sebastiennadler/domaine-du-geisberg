@@ -128,7 +128,6 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Bébés : 3 maximum par gîte, en supplément de la capacité (06/12).
 - [x] Nuits minimum = 2 (06/12).
 - [x] Caution : 300 € sur les deux fiches (06/12). Empreinte bancaire : seulement avec Stripe (ci-dessous).
-- [x] Descriptif du Gîte 1 : « 4/5 personnes » → « De 1 à 5 personnes » (06/12).
 - [x] Descriptifs : Gîte 1 « De 1 à 4 personnes » (capacité affichée voulue par Marc) ; Gîte 2 : la ligne
       « Gîte 1 » en tête est retirée (06/12).
 - [ ] Aucune photo dans les deux fiches : à ajouter (les mêmes que le site) si Marc est d'accord.
