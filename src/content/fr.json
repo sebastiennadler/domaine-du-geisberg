@@ -355,7 +355,10 @@
       "En train : gare de Saint-Avold à 15 km (TER Metz–Forbach)."
     ],
     "gps": "Coordonnées GPS",
-    "widget_ko": "Si le formulaire ne s'affiche pas, écrivez-nous à"
+    "widget_ko": "Si le formulaire ne s'affiche pas, écrivez-nous à",
+    "form_off_h": "Réservation en ligne : bientôt",
+    "form_off_p": "La réservation en ligne ouvrira prochainement. En attendant, consultez les disponibilités ci-dessus et contactez-nous par téléphone ou par e-mail : nous vous répondons sous 24 h.",
+    "form_off_mail": "Nous écrire :"
   },
   "legal": {
     "h1": "Mentions légales",

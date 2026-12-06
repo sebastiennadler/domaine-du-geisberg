@@ -16,8 +16,10 @@ chargement différé).
 """
 
 import argparse
+import base64
 import hashlib
 import json
+import os
 import shutil
 from pathlib import Path
 
@@ -61,6 +63,7 @@ PAGE_TEMPLATE = {
     "gites-saint-avold-sarrebruck": "pages/landing.html",
 }
 NO_SITEMAP = {"mentions-legales"}
+TEST_PAGE = "essai-reservation.html"  # page de test protégée (voir plus bas) : hors PAGES, hors sitemap, sans lien
 
 
 def langs_for(page):
@@ -274,6 +277,30 @@ def main():
         for old, (target, label_key) in REDIRECTS.items():
             html = env.get_template("partials/_redirect.html").render(target=target, label=c["nav"][label_key], **common)
             write(outdir / f"{old}.html", html)
+
+    # Page de test de la réservation, réservée à Sébastien et Marc (site de travail seulement, jamais livrée).
+    # Le mot de passe vient de la variable d'environnement TEST_PAGE_PASSWORD (secret GitHub du même nom) : il n'est
+    # ni dans le dépôt ni dans la page. Le réglage du formulaire est chiffré avec une clé dérivée de ce mot de passe.
+    test_js = DIST / "js" / "test-reservation.js"
+    test_pw = os.environ.get("TEST_PAGE_PASSWORD", "")
+    if test_pw and not opts.prod:
+        from cryptography.hazmat.primitives import hashes
+        from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+        from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+        iterations = 600_000
+        salt, iv = os.urandom(16), os.urandom(12)
+        key = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=salt, iterations=iterations).derive(test_pw.encode("utf-8"))
+        plain = json.dumps({"key": shared["nuitresa_key"], "script": shared["nuitresa_script"], "lang": "FR"}).encode("utf-8")
+        b64 = lambda b: base64.b64encode(b).decode("ascii")
+        box = {"salt": b64(salt), "iv": b64(iv), "ct": b64(AESGCM(key).encrypt(iv, plain, None)), "iter": iterations}
+        html = env.get_template("pages/test-reservation.html").render(csp=csp, box=box, assets=dict(assets, test=digest(test_js)))
+        write(DIST / TEST_PAGE, html)
+        print(f"page de test protégée générée : {TEST_PAGE}")
+    else:
+        test_js.unlink(missing_ok=True)  # pas de page de test : son script n'est pas publié non plus
+        if not opts.prod and not shared.get("booking_online", True):
+            print("réservation en ligne fermée et pas de page de test (TEST_PAGE_PASSWORD non défini)")
 
     # sitemap (avec les versions linguistiques de chaque page, pour Google) + robots
     def loc(prefix, page):

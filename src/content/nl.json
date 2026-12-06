@@ -343,7 +343,10 @@
       "Met de trein: station Saint-Avold op 15 km (TER Metz–Forbach)."
     ],
     "gps": "GPS-coördinaten",
-    "widget_ko": "Verschijnt het formulier niet, schrijf ons dan op"
+    "widget_ko": "Verschijnt het formulier niet, schrijf ons dan op",
+    "form_off_h": "Online reserveren: binnenkort",
+    "form_off_p": "Online reserveren wordt binnenkort mogelijk. Bekijk intussen hierboven de beschikbaarheid en neem telefonisch of per e-mail contact met ons op: wij antwoorden binnen 24 uur.",
+    "form_off_mail": "Schrijf ons:"
   },
   "legal": {
     "h1": "Juridische informatie",

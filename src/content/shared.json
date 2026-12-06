@@ -378,6 +378,7 @@
       "small": true
     }
   ],
+  "booking_online": false,
   "nuitresa_key": "e8dc8870f783d664870e89ac71801620",
   "nuitresa_script": "https://public.nuit-resa.com/js/nuit-resa-widget-v2.js?v=2026080101",
   "nuitresa_public": "https://public.nuit-resa.com",

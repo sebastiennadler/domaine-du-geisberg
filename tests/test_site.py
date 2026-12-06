@@ -1,6 +1,6 @@
 """Tests fonctionnels du site généré dans dist/ (servi sur 127.0.0.1:8111, voir tests/run.sh).
 Réseau externe coupé : les cadres Nuitrésa, les polices et la visite 360° ne sont pas chargés."""
-import asyncio, json, re, sys
+import asyncio, json, os, re, sys
 from pathlib import Path
 from playwright.async_api import async_playwright
 
@@ -13,6 +13,8 @@ MENU = ['index', 'reservation', 'le-domaine', 'medias', 'avis']
 DIRS = ['', 'en/', 'de/', 'es/', 'pt/', 'nl/', 'zh/']
 NRL = {'': 'FR', 'en/': 'EN', 'de/': 'DE', 'es/': 'ES', 'pt/': 'EN', 'nl/': 'EN', 'zh/': 'EN'}
 KEY = 'e8dc8870f783d664870e89ac71801620'
+ONLINE = json.loads((ROOT / 'src/content/shared.json').read_text(encoding='utf-8')).get('booking_online', True)  # réservation en ligne ouverte ?
+TEST_PAGE = 'essai-reservation.html'  # page de test protégée (tools/build.py)
 REDIRECTS = {'gites': 'index.html#gites', 'gite-1': 'index.html#gites', 'gite-2': 'index.html#gites', 'autour': 'le-domaine.html#alentours',
              'diaporama': 'medias.html#diaporama', 'videos': 'medias.html#videos', 'visite': 'medias.html#visite'}
 results = []
@@ -204,7 +206,12 @@ async def main():
             srcs = await page.evaluate("[...document.querySelectorAll('#dispo iframe.nr-cal')].map(f=>f.getAttribute('src'))")
             ok(f'{d}réservation : 2 calendriers Nuitrésa (gîtes 1100 et 1101) en {NRL[d]}', len(srcs) == 2 and '/calendrier-multiple-1100-' + KEY in srcs[0] and '/calendrier-multiple-1101-' + KEY in srcs[1] and all(f'?l={NRL[d]}&nb_mois=2&id=nr-cal-' in x for x in srcs), json.dumps(srcs))
             w = await page.locator('.nuit-resa-widget').count()
-            ok(f'{d}réservation : un seul formulaire Nuitrésa, langue {NRL[d]}, estimation globale', w == 1 and await page.get_attribute('.nuit-resa-widget', 'data-nr-lang') == NRL[d] and await page.get_attribute('.nuit-resa-widget', 'data-nr-aggregate-availability') == '1')
+            if ONLINE:
+                ok(f'{d}réservation : un seul formulaire Nuitrésa, langue {NRL[d]}, estimation globale', w == 1 and await page.get_attribute('.nuit-resa-widget', 'data-nr-lang') == NRL[d] and await page.get_attribute('.nuit-resa-widget', 'data-nr-aggregate-availability') == '1')
+            else:  # réservation en ligne fermée (shared.json → booking_online: false) : ni formulaire ni chargeur, un message et les coordonnées
+                loader = await page.locator('script[src*="nuit-resa-widget"]').count()
+                ok(f'{d}réservation fermée : aucun formulaire Nuitrésa ni son script', w == 0 and loader == 0)
+                ok(f'{d}réservation fermée : message, téléphones et e-mail', await page.locator('#demande h2').count() == 1 and await page.locator('#demande .booking-off a[href^="tel:"]').count() >= 1 and await page.locator('#demande .booking-off a[href^="mailto:"]').count() == 1)
             prices = await page.evaluate("[...document.querySelectorAll('#tarifs .prices b')].map(b=>b.textContent)")
             ok(f'{d}réservation : grille 300 / 350 / 300 / 420 €', prices == ['300 €', '350 €', '300 €', '420 €'], json.dumps(prices))
             ok(f'{d}réservation : inclus (4) et non fourni (2)', await page.locator('.incl .list:not(.minus) li').count() == 4 and await page.locator('.incl .list.minus li').count() == 2)
@@ -215,6 +222,29 @@ async def main():
         await page.wait_for_timeout(300)
         ok('réservation : un message de hauteur venant d\'ailleurs que Nuitrésa est ignoré', await page.evaluate("document.getElementById('nr-cal-1100').style.height") == '')
         ok('réservation : repli e-mail sous le formulaire', await page.locator('#demande a[href^="mailto:"]').count() == 1)
+
+        # 4 bis. page de test de la réservation (protégée par mot de passe) : générée seulement si TEST_PAGE_PASSWORD est défini
+        test_page = ROOT / 'dist' / TEST_PAGE
+        if not ONLINE:
+            hits = [str(f.relative_to(ROOT / 'dist')) for f in (ROOT / 'dist').rglob('*') if f.is_file() and f.suffix in ('.html', '.xml', '.txt') and f.name != TEST_PAGE and TEST_PAGE in f.read_text(encoding='utf-8', errors='ignore')]
+            ok('page de test : aucun lien depuis le site ni le sitemap', not hits, json.dumps(hits))
+        if test_page.exists():
+            raw = test_page.read_text(encoding='utf-8')
+            ok('page de test : non indexée, clé Nuitrésa absente du code de la page', 'noindex' in raw and KEY not in raw and 'nuit-resa-widget' not in raw)
+            await page.goto(f'{BASE}/{TEST_PAGE}', wait_until='domcontentloaded')
+            ok('page de test : formulaire caché avant le mot de passe', await page.locator('.nuit-resa-widget').count() == 0 and not await page.is_visible('#test-widget'))
+            await page.fill('#test-pw', 'mauvais-mot-de-passe')
+            await page.click('#test-gate button')
+            await page.locator('#test-msg', has_text='incorrect').wait_for(timeout=20000)  # (pas de wait_for_function : la CSP interdit eval)
+            ok('page de test : mauvais mot de passe refusé, rien ne s\'ouvre', await page.locator('.nuit-resa-widget').count() == 0)
+            pw = os.environ.get('TEST_PAGE_PASSWORD', '')
+            if pw:
+                await page.fill('#test-pw', pw)
+                await page.click('#test-gate button')
+                await page.wait_for_selector('.nuit-resa-widget', state='attached', timeout=20000)
+                ok('page de test : bon mot de passe → formulaire Nuitrésa (clé et estimation globale)', await page.get_attribute('.nuit-resa-widget', 'data-nr-key') == KEY and await page.get_attribute('.nuit-resa-widget', 'data-nr-aggregate-availability') == '1' and await page.locator('#test-widget script[src*="nuit-resa-widget"]').count() == 1)
+        else:
+            ok('page de test : absente (TEST_PAGE_PASSWORD non défini)', not (ROOT / 'dist/js/test-reservation.js').exists())
         ok('réservation : plus de bloc hôtes (un seul chez-soi : accueil)', await page.locator('.hosts').count() == 0)
 
         # 5. tous les boutons « Réserver » du site pointent vers reservation.html#demande

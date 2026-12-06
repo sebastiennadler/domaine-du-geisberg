@@ -35,6 +35,7 @@
 </section>
 
 <section class="wrap" id="demande" style="padding-top:0"{{ note('widget') }}>
+  {% if s.booking_online %}
   <div class="sec-head"><div><h2>{{ r.form_h }}</h2><p class="lead">{{ r.form_p }}</p></div></div>
   {# Réservation en ligne : widget Nuitrésa (prestataire de Marc). La clé est publique, le script dessine un cadre (iframe).
      data-nr-aggregate-availability : le calendrier du formulaire colore les dates d'après les deux gîtes (option du générateur Nuitrésa). #}
@@ -44,6 +45,15 @@
     <script async src="{{ s.nuitresa_script }}"></script>
   </div>
   <p class="note" style="margin-top:14px">{{ r.widget_ko }} <a href="mailto:{{ s.email }}">{{ s.email }}</a>.</p>
+  {% else %}
+  {# Réservation en ligne fermée (shared.json → booking_online: false) : le formulaire Nuitrésa n'est pas chargé,
+     aucune demande ne peut partir du site. Il reste disponible sur la page de test protégée (tools/build.py). #}
+  <div class="sec-head"><div><h2>{{ r.form_off_h }}</h2><p class="lead">{{ r.form_off_p }}</p></div></div>
+  <div class="contact-box booking-off">
+    {% for who, tel, href in s.phones %}<div><small>{{ who }}</small><a href="tel:{{ href }}">{{ tel }}</a></div>{% endfor %}
+    <div><small>{{ r.form_off_mail }}</small><a href="mailto:{{ s.email }}">{{ s.email }}</a></div>
+  </div>
+  {% endif %}
 </section>
 
 <section class="wrap" id="acces" style="padding-top:0">

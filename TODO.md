@@ -1,6 +1,6 @@
 # TODO — ce qu'il reste à faire
 
-Mis à jour le 01/11/2026. Mode « Notes pour Marc » retiré du site de travail le 01/11 (réactivable : `build.py --notes`) ; ce fichier reste la référence. Cocher au fur et à mesure ; une ligne terminée reste cochée (historique).
+Mis à jour le 06/12/2026. Mode « Notes pour Marc » retiré du site de travail le 01/11 (réactivable : `build.py --notes`) ; ce fichier reste la référence. Cocher au fur et à mesure ; une ligne terminée reste cochée (historique).
 Règles et décisions : `CLAUDE.md`. Plan complet : `docs/PLAN-DU-SITE.md`.
 
 ## 0. À confirmer par Sébastien (avant de commencer la v2)
@@ -119,17 +119,44 @@ Sans clé, la ligne va dans la vue d'ensemble de l'accueil.
 - [ ] DECLIC : Sébastien n'a pas leur adresse ; il vous a envoyé la liste des points à voir avec votre ami (coordonnées pour les mentions légales, type d'hébergement, accès pour les mises à jour, sauvegarde puis retrait de l'ancien site à la bascule, collaboration possible). À vous de lui écrire à votre façon, avec Sébastien en destinataire direct pour les réponses techniques.
 - [ ] Sécurité de l'ancien site (constaté le 20/10, en lecture seule) : WordPress 5.3 de 2019 avec PHP 7.4 (plus aucun correctif de sécurité depuis novembre 2022), extensions anciennes à failles connues (Slider Revolution 5.4, Contact Form 7 5.1, Photo Gallery 1.5), pas de HTTPS forcé, aucun en-tête de sécurité, Google Analytics sans bandeau de consentement (RGPD). C'est le type de site le plus visé par les piratages automatiques : une raison de plus pour basculer vite, puis de faire retirer l'ancien site de la ligne par DECLIC (en gardant une sauvegarde). Le nouveau site, statique, n'a aucune de ces faiblesses.
 
-## 5. À faire par Marc dans Nuitrésa
+## 5. Nuitrésa
 
-- [ ] Capacité de chaque gîte : **mini 1, maxi 5** (aujourd'hui mini 4 : une personne seule ou un couple ne peut pas réserver). Le formulaire lit ces valeurs dans vos fiches : au-delà de 5 personnes il refusera lui-même (« Capacité acceptée : de 1 à 5 »). Rien à régler côté site (Sébastien, 20/10).
-- [ ] Bébés : **3 maximum par gîte**, en plus des 5 personnes (« Bébés acceptés » = 3, « hors capacité ») — le champ bébés du formulaire se limitera alors à 3 (Sébastien, 20/10).
-- [ ] Nuits minimum = 2, et la grille par durée : 2 nuits 300 €, 3 nuits 350 €, 4 nuits 300 €, 5 à 7 nuits 420 € (arrivée le vendredi pour les week-ends ; 4 nuits minimum en semaine).
-- [ ] Caution : 300 € (0 € aujourd'hui) ; TVA 10 % à vérifier avec le comptable.
-- [ ] Photos et descriptif des fiches (le descriptif dit « 4/5 personnes » et « vitrocéramique »).
-- [ ] **Paiement par carte et empreinte de caution** (vérifié le 01/11 dans le compte, rien modifié) : aujourd'hui le service de paiement est PayPal **sans clé** (donc aucun paiement en ligne ne fonctionne), « Carte bancaire » n'est pas coché, et les cautions bancaires sont **désactivées** — Nuitrésa ne les propose qu'avec **Stripe**. À faire : (1) créer un compte Stripe au nom des gîtes (stripe.com, gratuit, frais par paiement) ; (2) Administration → Comptabilité : service de paiement = Stripe, coller la clé secrète, cocher « Carte bancaire » dans les moyens acceptés, « Gestion des cautions » = activée avec 300 € ; (3) une seule réservation test à votre nom, puis l'annuler. L'abonnement Premium (mensuel, renouvelé le 17 novembre) est déjà en place.
-- [ ] Identifiants Nuitrésa : ils sont dans le Word `Reponses-de-Marc-nouveau-site.docx` (dossier du site sur le Mac de Sébastien, non publié) ; à mettre à jour ou supprimer après le changement de mot de passe.
-- [ ] **Changer le mot de passe Nuitrésa** (Configuration → Mon compte) et le retirer du document Word envoyé par e-mail : obligatoire, il a circulé par mail et un fragment s'est retrouvé dans le dépôt public du site (retiré le 20/10, mais l'historique le garde). Ne jamais transmettre un mot de passe par mail ou dans un document.
-- [ ] Nuitrésa doit être le planning de référence avant la bascule ; l'adresse du site sera changée dans les fiches à ce moment-là.
+État relevé dans le compte le 06/12/2026. Marc s'en sert déjà comme planning (réservations saisies depuis août,
+calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
+
+- [x] Capacité de chaque gîte : mini 1, maxi 5 (fait par Claude le 06/12, accord de Sébastien).
+- [x] Bébés : 3 maximum par gîte, en supplément de la capacité (06/12).
+- [x] Nuits minimum = 2 (06/12).
+- [x] Caution : 300 € sur les deux fiches (06/12). Empreinte bancaire : seulement avec Stripe (ci-dessous).
+- [x] Descriptif du Gîte 1 : « 4/5 personnes » → « De 1 à 5 personnes » (06/12).
+- [ ] Descriptif du Gîte 2 : il commence par « Gîte 1 » (à corriger par Marc ou sur accord). Aucune photo dans
+      les fiches : à ajouter (les mêmes que le site).
+- [ ] **Grille tarifaire — à trancher avec Marc** : sa grille dans Nuitrésa (1 à 5 nuits 300 €, 6 nuits 360 €,
+      7 nuits 420 €, puis 60 € par nuit) contredit celle du 20/10 affichée sur le site (2 nuits 300 €, 3 nuits
+      350 €, 4 nuits 300 €, 5 à 7 nuits 420 €). Les réservations existantes suivent la grille de Nuitrésa.
+      Rien n'a été modifié ; le site et Nuitrésa doivent afficher la même.
+- [ ] TVA 10 % à vérifier avec le comptable (Nuitrésa : non assujetti).
+- [ ] **Paiement par carte et empreinte de caution = Stripe, pas de PayPal** (Sébastien, 06/12). Relevé le
+      06/12 : service de paiement = PayPal sans clé (rien ne fonctionne en ligne), « Stripe » figure dans les
+      moyens acceptés, cautions bancaires désactivées. À faire : (1) Marc ou Sébastien crée un compte Stripe au
+      nom des gîtes ; (2) Configuration → Établissement → Comptabilité : service = Stripe, coller la clé secrète
+      (par Marc ou Sébastien, jamais par Claude), « Gestion des cautions » = activée ; (3) test depuis la page
+      de test du site (§ 5 bis). Acompte demandé : 25 % (déjà réglé).
+- [ ] Identifiants Nuitrésa : ils sont dans le Word de Marc `CONTRIBUTIONS GITE` (dossier Téléchargements du Mac
+      de Sébastien, deux copies), **pas** dans `Reponses-de-Marc-nouveau-site.docx` (questionnaire vide).
+- [ ] **Changer le mot de passe Nuitrésa** (Configuration → Mon compte) et le retirer des documents Word : il a
+      circulé par mail et un fragment est resté dans l'historique du dépôt public. Pas encore fait au 06/12.
+- [ ] Adresse du site dans les fiches : à changer à la bascule seulement.
+
+## 5 bis. Réservation en ligne fermée et page de test (06/12)
+
+- [x] Formulaire Nuitrésa retiré des pages publiques (`booking_online: false`), message « bientôt » en 7 langues.
+- [x] Page de test protégée par mot de passe (`essai-reservation.html`), réservée à Sébastien et Marc.
+- [ ] Sébastien : créer le secret GitHub `TEST_PAGE_PASSWORD` (Settings → Secrets and variables → Actions),
+      puis relancer la publication : la page de test apparaît alors.
+- [ ] Test de réservation (et de paiement une fois Stripe en place) par Sébastien ou Marc, une seule demande,
+      refusée ensuite dans Nuitrésa.
+- [ ] À la bascule : `booking_online: true`.
 
 ## 6. À demander à DECLIC (l'entreprise de l'ami de Marc, qui hébergera le site)
 

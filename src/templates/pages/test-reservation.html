@@ -1,0 +1,34 @@
+<!doctype html>
+{# Page de test du formulaire de réservation Nuitrésa — réservée à Sébastien et Marc.
+   Générée seulement si la variable d'environnement TEST_PAGE_PASSWORD est définie (jamais dans la version à livrer).
+   Aucun lien n'y mène, elle est hors sitemap et non indexée. Le réglage du formulaire est chiffré (AES-GCM, clé dérivée
+   du mot de passe par PBKDF2) : sans le mot de passe, la page n'affiche rien. Le mot de passe n'est ni dans le dépôt
+   ni dans la page. #}
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="{{ csp }}">
+<title>Test de réservation — accès réservé</title>
+<link rel="stylesheet" href="css/style.css?v={{ assets.css }}">
+<link rel="icon" href="img/favicon.png">
+</head>
+<body>
+<main class="wrap test-resa" style="padding-top:48px;padding-bottom:64px;max-width:900px">
+  <h1 style="font-size:1.8rem">Test du formulaire de réservation</h1>
+  <p class="lead">Page réservée à Marc et Sébastien. Les demandes envoyées d'ici arrivent réellement dans Nuitrésa.</p>
+  <form id="test-gate" autocomplete="off" style="margin:24px 0;display:flex;gap:10px;flex-wrap:wrap;align-items:end">
+    <label for="test-pw" style="display:grid;gap:6px">Mot de passe
+      <input id="test-pw" type="password" required autocomplete="current-password" style="padding:10px 12px;border:1px solid currentColor;border-radius:8px;font:inherit;min-width:240px">
+    </label>
+    <button class="btn btn-p" type="submit">Ouvrir le formulaire</button>
+  </form>
+  <p id="test-msg" role="alert" class="note"></p>
+  <div id="test-widget" class="widget" hidden
+       data-salt="{{ box.salt }}" data-iv="{{ box.iv }}" data-ct="{{ box.ct }}" data-iter="{{ box.iter }}"></div>
+</main>
+<script src="js/test-reservation.js?v={{ assets.test }}"></script>
+</body>
+</html>

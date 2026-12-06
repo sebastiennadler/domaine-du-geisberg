@@ -40,6 +40,10 @@ for f in DIST.rglob("*.html"):
         problems.append(f"{f.relative_to(DIST)} : pas de politique de sécurité (CSP)")
     if "<script>" in h or "<script " in h.replace('<script src=', '').replace('<script type="application/ld+json"', '').replace('<script type="application/json"', '').replace('<script async src=', ''):
         problems.append(f"{f.relative_to(DIST)} : script en ligne (interdit par la CSP)")
+if (DIST / "essai-reservation.html").exists() or (DIST / "js" / "test-reservation.js").exists():
+    problems.append("la page de test de la réservation ne doit pas être livrée")
+if "nuit-resa-widget" not in (DIST / "reservation.html").read_text(encoding="utf-8"):
+    problems.append("réservation en ligne fermée (shared.json → booking_online: false) : la passer à true avant de livrer")
 for must in (".htaccess", "404.html", "sitemap.xml", "robots.txt", "fonts"):
     if not (DIST / must).exists():
         problems.append(f"{must} manquant dans dist/")

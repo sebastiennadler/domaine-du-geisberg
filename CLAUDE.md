@@ -61,6 +61,13 @@ sont des interprétations en attente de validation.
   autorisée et faite (18/10) : « réservation tardive » = le jour J jusqu'à 21 h, pour les deux gîtes.
   Tout le reste (capacité, nuits minimum, tarifs, caution, TVA, photos…) est **à faire par Marc** ; le site
   se contente de le signaler dans les notes.
+  **Exception du 06/12 (accord explicite de Sébastien)** : Claude a réglé lui-même, sur les deux gîtes, la
+  capacité (1 à 5), les bébés (3, en supplément), les nuits minimum (2), la caution (300 €) et le descriptif
+  du Gîte 1 (« De 1 à 5 personnes »). **Non touchés** : la grille tarifaire (celle de Marc dans Nuitrésa
+  contredit celle du 20/10 — à trancher avec lui, `TODO.md` § 5), le paiement (Stripe à créer), la TVA, les
+  réservations existantes, et la **synchronisation des calendriers** des plateformes (Airbnb, Belvilla, Gîtes
+  de France, déjà reliées par Marc) : **ne relier ni délier aucune plateforme** (Sébastien, 06/12).
+- **Pas de PayPal** comme moyen de paiement (Sébastien, 06/12) : le paiement par carte passera par Stripe.
 - Laisser le lien vers **l'ancien site** dans les fiches Nuitrésa jusqu'à la bascule.
 - Le **mot de passe** Nuitrésa ne doit apparaître nulle part (notes, dépôt, docs, messages, **tests**) — pas
   même un fragment : un test en contenait un du 18 au 20/10 (dépôt public, historique conservé), d'où le
@@ -233,6 +240,15 @@ sont des interprétations en attente de validation.
   option « estimation globale des disponibilités »), les **calendriers publics** par gîte (ids 1100 et
   1101) et le **livre d'or**. Clé et identifiants dans `src/content/shared.json`.
 - Le site reste **100 % statique** : aucune donnée client, aucun paiement ne transite par lui.
+- **Réservation en ligne fermée tant que le site n'est pas mis en service** (Sébastien, 06/12) :
+  `shared.json` → `booking_online: false`. La page Réservation garde les calendriers et affiche un message
+  « bientôt » avec les coordonnées ; le formulaire Nuitrésa n'est chargé nulle part. À la bascule : passer
+  `booking_online` à `true` (`tools/package.py` refuse de livrer sinon).
+- **Page de test réservée à Sébastien et Marc** : `essai-reservation.html`, sans lien, hors sitemap, non
+  indexée, protégée par mot de passe (réglage du formulaire chiffré, AES-GCM / PBKDF2). Le mot de passe est le
+  secret GitHub `TEST_PAGE_PASSWORD` (jamais dans le dépôt) ; sans lui, la page n'est pas générée. Jamais
+  livrée à l'hébergeur. Les tests de réservation et de paiement sont faits **par Sébastien ou Marc**, jamais
+  par Claude.
 - Réglages Nuitrésa à faire par Marc (`TODO.md` § 5) : capacité 1–5 ; nuits minimum 2 (règle week-end / 4 nuits
   en semaine par la grille tarifaire) ; bébés ; caution ; TVA (avec le comptable) ; photos et descriptif des
   fiches ; adresse du site à la bascule ; **paiement par carte et empreinte de caution = Stripe** (constaté le

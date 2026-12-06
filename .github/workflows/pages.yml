@@ -19,13 +19,18 @@ jobs:
         with: { python-version: "3.12" }
       - name: Dépendances
         run: |
-          pip install -q jinja2 markupsafe pillow playwright
+          pip install -q jinja2 markupsafe pillow playwright cryptography
           python3 -m playwright install --with-deps chromium
       - name: Générer le site de travail (dist/)
+        # TEST_PAGE_PASSWORD (secret du dépôt) : mot de passe de la page de test de la réservation ; sans lui, pas de page de test
+        env:
+          TEST_PAGE_PASSWORD: ${{ secrets.TEST_PAGE_PASSWORD }}
         run: python3 tools/build.py
       - name: Vérifier les pages (liens, images, poids)
         run: python3 tools/check.py
       - name: Tests fonctionnels et balayage des débordements
+        env:
+          TEST_PAGE_PASSWORD: ${{ secrets.TEST_PAGE_PASSWORD }}
         run: bash tests/run.sh
       - uses: actions/configure-pages@v5
         with:
