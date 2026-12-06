@@ -130,7 +130,8 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Caution : 300 € sur les deux fiches (06/12). Empreinte bancaire : seulement avec Stripe (ci-dessous).
 - [x] Descriptifs : Gîte 1 « De 1 à 4 personnes » (capacité affichée voulue par Marc) ; Gîte 2 : la ligne
       « Gîte 1 » en tête est retirée (06/12).
-- [ ] Aucune photo dans les deux fiches : à ajouter (les mêmes que le site) si Marc est d'accord.
+- [x] Photos des fiches : les 8 photos des gîtes du site (1200 × 800) ajoutées aux deux fiches le 06/12 (demande
+      de Sébastien, pour le formulaire de réservation) ; à faire valider par Marc.
 - [ ] Arrivée possible tous les jours et minimum unique de 2 nuits : Nuitrésa ne distingue pas week-end
       (arrivée le vendredi) et semaine (4 nuits minimum) — Marc filtre à l'acceptation, ou revenir à 4 nuits.
 - [ ] Taxe de séjour : Nuitrésa applique 1,50 € par personne et par nuit — à confirmer par Marc, puis à
@@ -167,9 +168,9 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Page de test protégée par mot de passe (`essai-reservation.html`), réservée à Sébastien et Marc.
 - [x] Lien « Accès propriétaires (essai) » sur la page Réservation vers la page de test (affiché seulement quand
       elle existe) (06/12).
-- [ ] Sébastien : créer le secret GitHub `TEST_PAGE_PASSWORD` (Settings → Secrets and variables → Actions),
-      puis relancer la publication : la page de test apparaît alors. Claude ne peut pas le faire (accès aux
-      secrets GitHub refusé par son proxy, constaté le 06/12).
+- [x] Sébastien : créer le secret GitHub `TEST_PAGE_PASSWORD` (Settings → Secrets and variables → Actions),
+      fait le 06/12 : la page de test et son lien sont en ligne. (Claude ne peut pas créer de secret GitHub :
+      accès refusé par son proxy.)
 - [ ] Test de réservation (et de paiement une fois Stripe en place) par Sébastien ou Marc, une seule demande,
       refusée ensuite dans Nuitrésa.
 - [ ] À la bascule : `booking_online: true`.
