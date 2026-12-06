@@ -63,10 +63,13 @@ sont des interprétations en attente de validation.
   se contente de le signaler dans les notes.
   **Exception du 06/12 (accord explicite de Sébastien)** : Claude a réglé lui-même, sur les deux gîtes, la
   capacité (1 à 5), les bébés (3, en supplément), les nuits minimum (2), la caution (300 €) et les descriptifs
-  (Gîte 1 : « De 1 à 4 personnes » ; Gîte 2 : ligne « Gîte 1 » retirée). **Non touchés** : la grille tarifaire (celle de Marc dans Nuitrésa
-  contredit celle du 20/10 — à trancher avec lui, `TODO.md` § 5), le paiement (Stripe à créer), la TVA, les
+  (Gîte 1 : « De 1 à 4 personnes » ; Gîte 2 : ligne « Gîte 1 » retirée). La grille tarifaire de Nuitrésa a été alignée
+  sur celle de Marc du 20/10 (3 nuits 350 €, 5 et 6 nuits 420 €). **Non touchés** : le paiement (Stripe à créer), la TVA, les
   réservations existantes, et la **synchronisation des calendriers** des plateformes (Airbnb, Belvilla, Gîtes
   de France, déjà reliées par Marc) : **ne relier ni délier aucune plateforme** (Sébastien, 06/12).
+- **Les instructions de Marc prévalent** (Sébastien, 06/12) : quand ses directives (réponses du 20/10) et un
+  réglage de Nuitrésa divergent, ce sont ses directives qui font foi, le site et Nuitrésa doivent dire la même
+  chose, et chaque point sensible lui est soumis avec ses options (PDF « Points à valider »).
 - **Pas de PayPal** comme moyen de paiement (Sébastien, 06/12) : le paiement par carte passera par Stripe.
 - Laisser le lien vers **l'ancien site** dans les fiches Nuitrésa jusqu'à la bascule.
 - Le **mot de passe** Nuitrésa ne doit apparaître nulle part (notes, dépôt, docs, messages, **tests**) — pas
@@ -189,7 +192,7 @@ sont des interprétations en attente de validation.
 - Acompte : 25 % (Nuitrésa). Taxe de séjour en sus. CB, Visa, MasterCard, chèques-vacances ANCV.
 - Caution : **300 €** (information de l'ancien site, retenue le 20/10 faute de directive de Marc) ;
   Nuitrésa est à 0 € — Marc choisit le moyen (chèque à l'arrivée ou empreinte bancaire via Nuitrésa).
-- Le site affiche cette grille ; c'est Marc qui la reporte dans Nuitrésa (prix selon la durée).
+- Le site affiche cette grille ; elle est reportée dans Nuitrésa depuis le 06/12 (prix selon la durée).
 
 ### Pages et structure
 - **Menu à 5 entrées** : Accueil · Réservation · Le domaine & alentours · **En images** · Avis, plus le

@@ -140,11 +140,11 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       selon la décision sur Stripe.
 - [ ] Suivi des paiements : 8 réservations en « acompte en attente » (dont des séjours terminés), 7 factures
       émises (3 255 € sur 2026), 19 à éditer — à pointer par Marc s'il veut suivre les paiements dans Nuitrésa.
-- [ ] Points à valider remis à Marc : `Points-a-valider-Marc-2026-12-06.pdf` (préparé le 06/12).
-- [ ] **Grille tarifaire — à trancher avec Marc** : sa grille dans Nuitrésa (1 à 5 nuits 300 €, 6 nuits 360 €,
-      7 nuits 420 €, puis 60 € par nuit) contredit celle du 20/10 affichée sur le site (2 nuits 300 €, 3 nuits
-      350 €, 4 nuits 300 €, 5 à 7 nuits 420 €). Les réservations existantes suivent la grille de Nuitrésa.
-      Rien n'a été modifié ; le site et Nuitrésa doivent afficher la même.
+- [x] **Grille tarifaire alignée sur les directives de Marc du 20/10** (décision de Sébastien le 06/12 : « la
+      grille donnée par mon papa prévaut, et doit être la même dans Nuitrésa ») : dans Nuitrésa, 3 nuits
+      300 → 350 €, 5 nuits 300 → 420 €, 6 nuits 360 → 420 € sur les deux gîtes ; inchangés : 2 nuits 300 €,
+      4 nuits 300 €, 7 nuits 420 €, puis 60 € par nuit. Limite : Nuitrésa ne distingue pas week-end et semaine.
+- [ ] Marc valide la grille et les autres options dans `Points-a-valider-Marc-2026-12-06.pdf` (cases à cocher).
 - [ ] TVA 10 % à vérifier avec le comptable (Nuitrésa : non assujetti).
 - [ ] **Paiement par carte et empreinte de caution = Stripe, pas de PayPal** (Sébastien, 06/12). Relevé le
       06/12 : service de paiement = PayPal sans clé (rien ne fonctionne en ligne), « Stripe » figure dans les
