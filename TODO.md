@@ -135,9 +135,12 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       (arrivée le vendredi) et semaine (4 nuits minimum) — Marc filtre à l'acceptation, ou revenir à 4 nuits.
 - [ ] Taxe de séjour : Nuitrésa applique 1,50 € par personne et par nuit — à confirmer par Marc, puis à
       afficher sur le site.
-- [ ] Contrat type : contient encore les mesures Covid ; moyens de paiement cités = virement, chèque,
-      chèques-vacances, espèces (pas de carte), alors que le site annonce CB / Visa / MasterCard — à aligner
-      selon la décision sur Stripe.
+- [x] Contrat type : passage sur les mesures Covid retiré (06/12, demande de Sébastien). Il contenait aussi la
+      phrase « annulation sans frais en cas de restrictions de déplacement » : à remettre si Marc le souhaite.
+- [ ] Contrat type : moyens de paiement cités = virement, chèque, chèques-vacances, espèces (pas de carte),
+      alors que le site annonce CB / Visa / MasterCard — à aligner selon la décision sur Stripe.
+- [ ] Bons cadeaux Nuitrésa : la fonction ne sera pas utilisée (Sébastien, 06/12). Elle est encore cochée sur
+      les deux gîtes et dans les réglages du formulaire : à décocher sur accord explicite.
 - [ ] Suivi des paiements : 8 réservations en « acompte en attente » (dont des séjours terminés), 7 factures
       émises (3 255 € sur 2026), 19 à éditer — à pointer par Marc s'il veut suivre les paiements dans Nuitrésa.
 - [x] **Grille tarifaire alignée sur les directives de Marc du 20/10** (décision de Sébastien le 06/12 : « la
