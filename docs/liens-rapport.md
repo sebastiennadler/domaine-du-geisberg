@@ -1,4 +1,4 @@
-# Rapport des liens externes — 2026-11-30 19:41 UTC
+# Rapport des liens externes — 2026-12-07 20:08 UTC
 
 | Code | Lien |
 |---|---|
@@ -33,7 +33,7 @@
 | 200 | https://www.ccwarndt.fr/ |
 | 200 | https://ccwarndt.fr/ |
 | 000ERR | https://www.tourisme-warndt.fr/ |
-| 000ERR | https://www.saint-avold.fr/ |
+| 200 | https://www.saint-avold.fr/ |
 | 000ERR | https://mairie-saint-avold.fr/ |
 | 200 | https://www.saarschleife.de/ |
 | 200 | https://www.mettlach.de/ |
