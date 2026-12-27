@@ -170,12 +170,23 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Photos des fiches : les 8 photos des gîtes du site (1200 × 800) ajoutées aux deux fiches le 06/12 (demande
       de Sébastien, pour le formulaire de réservation) ; à faire valider par Marc.
 - [ ] **Règle week-end** : Marc veut que 2 et 3 nuits ne soient possibles qu'avec une arrivée le vendredi, 4 nuits
-      minimum sinon, et demande que Nuitrésa adapte son logiciel (27/12). Relevé le 27/12 dans la fiche d'un
-      gîte : « Arrivée possible… » se règle par jour de la semaine, mais pour tous les séjours à la fois ; un
-      seul minimum de nuits ; un seul mode de calcul du prix (ici « selon la durée du séjour ») ; aucune saison
-      configurée. → demande à l'assistance Nuitrésa (menu Assistance → Nous contacter), points à aborder :
-      durée minimale selon le jour d'arrivée, prix selon la durée ET le jour d'arrivée. En attendant : 2 nuits
+      minimum sinon, et demande que Nuitrésa adapte son logiciel (27/12). **Limites de Nuitrésa relevées le 27/12**
+      (fiche d'un gîte et centre d'aide du compte) : un seul minimum de nuits par gîte ; « Arrivée possible… » se
+      règle par jour de la semaine, mais pour tous les séjours à la fois ; d'après l'aide, minimum de nuits et
+      jours d'arrivée peuvent varier par saison (période de l'année ; aucune saison n'est configurée), pas par
+      jour de la semaine ; un seul mode de calcul du prix par gîte, et l'aide précise : « jour de semaine ou date
+      + autre critère : ces deux modes s'utilisent seuls » (donc pas de prix selon la durée ET le jour
+      d'arrivée) ; remises seulement selon le nombre de nuits, une saison ou une période. → demande au concepteur
+      (menu Assistance → Nous contacter) : durée minimale selon le jour d'arrivée ; prix selon la durée et le
+      jour d'arrivée ; à défaut, une astuce (une « saison » posée sur chaque vendredi ?). En attendant : 2 nuits
       minimum, arrivée tous les jours, Marc filtre.
+- [ ] Autres limites de Nuitrésa relevées le 27/12 : bébés de 0 à 10 (pas d'« illimité ») ; enfants de 2 à 17 ans
+      comptés dans la capacité ; acompte et caution réglés par gîte, identiques pour tous les clients du
+      formulaire (montants modifiables à la main sur une réservation saisie par Marc) ; caution bancaire avec
+      Stripe seulement, autorisation de 7 jours ; contrat type unique, en français (EN, DE, ES vides) ;
+      formulaire en FR, EN, DE, ES (les pages PT, NL, ZH du site l'affichent en anglais).
+- [ ] Relance automatique du solde (Configuration → Emails types) : désactivée ; réglable de 1 à 31 jours avant
+      l'arrivée → à mettre à 15 jours si Marc et Sébastien sont d'accord.
 - [x] Taxe de séjour : 1,50 € confirmé par Marc (27/12), encaissée avec le séjour (réglage Nuitrésa : « recouvrée
       au réel, s'ajoute au prix de la nuitée ») ; le site l'affiche « par adulte et par nuit, ajoutée au total ».
 - [ ] Taxe de séjour : vérifier que Nuitrésa ne compte que les adultes (les mineurs sont exonérés, art.
