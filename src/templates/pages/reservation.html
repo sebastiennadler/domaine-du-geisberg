@@ -33,7 +33,10 @@
     <div class="incl"{{ note('included') }}>
       <h3>{{ r.included_h }}</h3><ul class="list">{% for x in r.included %}<li>{{ x }}</li>{% endfor %}</ul>
       <h3 style="margin-top:18px">{{ r.not_included_h }}</h3><ul class="list minus">{% for x in r.not_included %}<li>{{ x }}</li>{% endfor %}</ul>
-      <p class="note leave-note" style="margin-top:16px">{{ r.leave_note }}</p>
+      {# Taxe de séjour : sa propre rubrique (Sébastien, 27/12). Ni « inclus » ni « non fourni » : des puces neutres. #}
+      <h3 style="margin-top:18px">{{ r.tax_h }}</h3><ul class="list dot">{% for x in r.tax_items %}<li>{{ x }}</li>{% endfor %}</ul>
+      {# Consigne de fin de séjour : un encadré, un peu plus en évidence qu'une simple note (Sébastien, 27/12). #}
+      <p class="leave-note"><strong>{{ r.leave_note }}</strong> {{ r.leave_more }}</p>
     </div>
   </div>
 </section>
@@ -41,8 +44,12 @@
 <section class="wrap" id="demande" style="padding-top:0"{{ note('widget') }}>
   {% if s.booking_online %}
   <div class="sec-head"><div><h2>{{ r.form_h }}</h2><p class="lead">{{ r.form_p }}</p></div></div>
-  {# Séjours hors formulaire (week-ends, 4 nuits, arrivée dans moins de 48 h) : les téléphones juste sous le texte, avant le formulaire. #}
-  <p class="note form-call" style="margin:0 0 18px"><b>{{ ui.call }}</b> {% for who, tel, href in s.phones %}<a href="tel:{{ href }}">{{ tel }}</a> ({{ who }}){% if not loop.last %} · {% endif %}{% endfor %}</p>
+  {# Appeler, mis en avant (Sébastien, 27/12), surtout sur téléphone : deux grands boutons juste au-dessus du formulaire,
+     pour les séjours qui se règlent de vive voix (arrivée dans moins de 48 h, question, préférence). #}
+  <div class="callbox form-call">
+    <p class="callbox-h">{{ r.call_h }}</p>
+    <div class="callbox-btns">{% for who, tel, href in s.phones %}<a class="btn btn-g" href="tel:{{ href }}">{{ tel_icon(22) }}<span><small>{{ who }}</small><b>{{ tel }}</b></span></a>{% endfor %}</div>
+  </div>
   {# Réservation en ligne : widget Nuitrésa (prestataire de Marc). La clé est publique, le script dessine un cadre (iframe).
      data-nr-aggregate-availability : le calendrier du formulaire colore les dates d'après les deux gîtes (option du générateur Nuitrésa). #}
   <div class="widget">

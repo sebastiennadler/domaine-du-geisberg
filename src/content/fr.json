@@ -222,7 +222,13 @@
     "medias_h": "Visite virtuelle, photos et vidéos",
     "medias_p": "La visite à 360° des gîtes, le diaporama avec les chants d'oiseaux et trois vidéos prises sur place.",
     "more": "Découvrir",
-    "hero_hosts_p": "Depuis 2007, dans leur maison en lisière de forêt à Varsberg — avec Urielle, la chienne de la maison."
+    "hero_hosts_p": "Depuis 2007, dans leur maison en lisière de forêt à Varsberg — avec Urielle, la chienne de la maison.",
+    "sent": {
+      "h": "Votre demande est bien envoyée",
+      "p": "Merci ! Nous vous répondons sous 48 h, puis la réservation se finalise avec nous, par téléphone ou par e-mail.",
+      "call": "Une arrivée dans moins de 48 h ? Appelez-nous :",
+      "ok": "Continuer la visite"
+    }
   },
   "domaine": {
     "h1": "Le domaine & alentours",
@@ -340,10 +346,11 @@
       "week": "5, 6 ou 7 nuits",
       "extra": "Nuit supplémentaire, au-delà de 7 nuits"
     },
-    "prices_note": "En semaine, 4 nuits minimum. Acompte de 25 % à la réservation, solde 15 jours avant l'arrivée. Une caution de 300 € peut être demandée. Taxe de séjour payable sur place : elle apparaît sur la facture et s'ajoute au montant de la location. Règlement par virement, chèque, chèques-vacances ANCV ou espèces ; pas de paiement en ligne.",
+    "prices_note": "En semaine, 4 nuits minimum. Acompte de 25 % à la réservation, solde 15 jours avant l'arrivée. Une caution de 300 € peut être demandée. Règlement par virement, chèque, chèques-vacances ANCV ou espèces ; pas de paiement en ligne.",
     "prices_example": "Exemples : du vendredi au dimanche, 300 € ; du vendredi au lundi, 350 € ; du lundi au vendredi, 300 € ; une semaine entière, 420 € ; dix nuits, 600 €.",
     "rule_big": "Moins de 4 nuits : uniquement le week-end",
     "leave_note": "À la fin du séjour, le gîte doit être rendu propre, vaisselle lavée, séchée et rangée.",
+    "leave_more": "Nous réalisons néanmoins un ménage de finition après toute prestation.",
     "included_h": "Inclus dans le prix",
     "included": [
       "Lits faits à l'arrivée, draps fournis",
@@ -353,12 +360,17 @@
     ],
     "not_included_h": "Non fourni",
     "not_included": [
-      "Serviettes de bain",
-      "Taxe de séjour : 1,50 € par adulte et par nuit, ajoutée au total de la réservation (touristes adultes uniquement)",
+      "Serviettes de bain"
+    ],
+    "tax_h": "Taxe de séjour",
+    "tax_items": [
+      "1,50 € par adulte et par nuit, ajoutée au total de la réservation (touristes adultes uniquement)",
+      "Payable sur place : elle apparaît sur la facture et s'ajoute au montant de la location",
       "Pour les professionnels en déplacement, la taxe de séjour ne s'applique pas (justificatif de l'employeur à fournir)"
     ],
     "form_h": "Demande de réservation",
     "form_p": "Ce formulaire envoie une simple demande, sans paiement : indiquez vos dates et le nombre de personnes, nous vous répondons sous 48 h et la réservation se finalise avec nous, par téléphone ou par e-mail. Un séjour de 2 ou 3 nuits est un week-end, au tarif week-end ci-dessus (arrivée le vendredi ou le samedi pour 2 nuits, le vendredi pour 3 nuits) ; en semaine, le séjour minimum est de 4 nuits. Pour une arrivée dans moins de 48 h, appelez-nous directement.",
+    "call_h": "Vous préférez nous appeler ?",
     "access_h": "Venir au Domaine du Geisberg",
     "access": [
       "Varsberg se trouve entre Saint-Avold et Creutzwald, à 40 minutes de Metz et 30 minutes de Sarrebruck.",

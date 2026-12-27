@@ -1,3 +1,5 @@
 {# Macros communes aux gabarits. #}
 {# note(k) : accroche une « note pour Marc » (texte venu de TODO.md) à l'élément, en FR et hors version --prod. #}
 {% macro note(k) %}{% if notes and marc_notes.get(k) %} data-note="{{ marc_notes[k] }}"{% endif %}{% endmacro %}
+{# tel_icon(size) : le combiné des boutons « Appeler » (en-tête, barre du bas sur téléphone, page Réservation). Dessin maison. #}
+{% macro tel_icon(size=20) %}<svg class="tel-ico" width="{{ size }}" height="{{ size }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3.6l1.6 4.6-1.9 1.6c1.3 2.8 3.7 5.2 6.5 6.5l1.6-1.9 4.6 1.6V19a2 2 0 0 1-2 2C10.2 21 3 13.8 3 5a2 2 0 0 1 2-2Z"/></svg>{% endmacro %}

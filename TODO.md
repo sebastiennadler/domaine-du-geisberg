@@ -102,7 +102,7 @@ Sans clé, la ligne va dans la vue d'ensemble de l'accueil.
 - [ ] {review} Quel avis mettre en avant sur l'accueil (parmi les six de la page Avis) ? Celui de Nicolas est affiché en attendant.
 - [ ] {hosts} Votre texte « Depuis 2007 » est en place avec la photo d'Agnès, Marc et Urielle. Coordonnées affichées : Marc 07 89 56 74 91, Agnès 06 73 42 05 89, gitevarsberg@hotmail.com — à vérifier.
 - [ ] {prices} Tarifs : 300 € (week-end 2 nuits), 350 € (3 nuits), 300 € (4 nuits en semaine), 420 € (5 à 7 nuits), d'après vos réponses du 20/10. Y a-t-il des tarifs par saison (Noël, été) ? Montant de la taxe de séjour ? Caution : chèque à l'arrivée ou empreinte bancaire via Nuitrésa ?
-- [x] {included} Inclus / non fourni : corrigé par Marc le 27/12 — « Ménage de finition offert » tout court ; sous « Non fourni » : serviettes de bain, taxe de séjour (touristes adultes uniquement ; pas pour les professionnels en déplacement, sur justificatif de l'employeur), puis « À la fin du séjour, le gîte doit être rendu propre, vaisselle lavée, séchée et rangée. »
+- [x] {included} Inclus / non fourni : corrigé par Marc le 27/12 — « Ménage de finition offert » tout court ; sous « Non fourni » : serviettes de bain, taxe de séjour (touristes adultes uniquement ; pas pour les professionnels en déplacement, sur justificatif de l'employeur), puis « À la fin du séjour, le gîte doit être rendu propre, vaisselle lavée, séchée et rangée. » Depuis le 27/12 (nuit, Sébastien) : la taxe de séjour a sa propre rubrique, à côté de « Inclus dans le prix » et « Non fourni », et la consigne, dans un encadré, est complétée par « Nous réalisons néanmoins un ménage de finition après toute prestation. »
 - [ ] {access} Itinéraire correct ? Une consigne d'arrivée (clés, stationnement) à ajouter ?
 - [ ] {domaine_txt} Texte « Le domaine » repris de l'ancien site, dernier paragraphe adapté (plus d'équitation, chevaux à la retraite). Garder, raccourcir, réécrire ?
 - [ ] {around} Distances : zoo d'Amnéville 55 km, Sainte-Croix 60 km, boucle de la Sarre 80 km restent à confirmer. Vos 4 incontournables ?
@@ -169,6 +169,16 @@ Remarques de Marc du 27/12 (soir), après relecture du site, et ce qui en a ét�
       vendredi et du samedi 300 € ; du samedi et du dimanche 300 €. Corrigé sur le site dans les 7 langues
       (grille, exemples, texte du formulaire, FAQ, fiche de l'accueil) et dans le document pour Marc (§ 4 ter,
       section 1 et question 2). Rien à changer dans Nuitrésa (prix selon la durée : 3 nuits = 350 €).
+- [x] Sébastien (27/12, nuit) — page Réservation : rubrique « Taxe de séjour » à part, comme « Inclus dans le prix »
+      et « Non fourni » ; consigne de fin de séjour « légèrement plus en évidence » (encadré) et complétée :
+      « Nous réalisons néanmoins un ménage de finition après toute prestation. » Fait dans les 7 langues.
+- [x] Sébastien (27/12, nuit) — « la possibilité d'appeler mon papa sur le téléphone peut être mieux mise en avant,
+      surtout sur mobile » : bouton rond vert « Appeler » dans l'en-tête de toutes les pages, barre du bas « Réserver »
+      et « Appeler » à égalité, deux grands boutons (Marc, Agnès) au-dessus du formulaire, téléphones cliquables en
+      pied de page.
+- [x] Sébastien (27/12, nuit) — après l'envoi d'une demande, « revenir à l'état initial du site (avec un popup
+      éventuellement) » : côté site, la fenêtre « Votre demande est bien envoyée » de l'accueil est en place (7 langues) ;
+      elle s'ouvre au retour du formulaire, une fois réglée la redirection dans Nuitrésa (§ 5).
 - [x] Sébastien (27/12 soir) — taxe de séjour : « applique ce que je t'ai confirmé » (le texte de la communauté
       de communes du Warndt n'a pas été trouvé en ligne).
 
@@ -277,8 +287,18 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       « Nouvelles demandes ». Pour mémoire, relevé le même jour : le paiement en ligne de Nuitrésa se fait sur le
       formulaire, au moment de la demande (l'acompte ou la totalité), sans condition de durée ; les e-mails types
       n'ont pas de lien de paiement de l'acompte, seulement `[PAIEMENT_SOLDE_LIEN]` et `[CAUTION_LIEN]`.
+- [ ] **Redirection après envoi d'une demande** (Configuration → Formulaires → Personnalisation, onglet des liens) :
+      champ vide au 27/12. Constat après l'essai de Sébastien (§ 5 bis) : sans redirection, le formulaire se vide et
+      n'affiche sa confirmation (« Votre demande a bien été envoyée… ») que dans une petite fenêtre au milieu du
+      cadre, souvent hors de l'écran — d'où « une page blanche avec un formulaire vide ». La demande, elle, est bien
+      enregistrée. Réglage proposé, **sur accord de Sébastien** :
+      `https://sebastiennadler.github.io/domaine-du-geisberg/index.html#demande-envoyee` (le site ouvre alors sa
+      fenêtre de confirmation sur l'accueil, dans la langue du visiteur). Autres champs de l'onglet, tous vides et
+      laissés tels quels : page contenant le formulaire, redirection après paiement, pages par hébergement, contrat,
+      cadeaux, questionnaires.
 - [ ] Non vérifié : une demande en attente bloque-t-elle les dates sur les calendriers publics ? Que reçoit le
-      voyageur après l'envoi de sa demande ? (À regarder lors de l'essai de Sébastien ou Marc, § 5 bis.)
+      voyageur après l'envoi de sa demande ? (Sébastien, 27/12 : « le mail a bien été envoyé à la fin de la
+      procédure » ; les e-mails types de Nuitrésa ne montrent pas d'accusé de réception automatique au voyageur.)
 - [x] Alertes (relevé le 27/12, Configuration → Établissement → Notifications) : deux canaux, e-mail et
       notification ; pas de SMS. « Nouvelle réservation » : les deux sont activés, l'e-mail part à l'adresse
       principale de l'établissement. « Paiement en ligne reçu » et « Contrat signé » : notification seulement.
@@ -359,8 +379,12 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Sébastien : créer le secret GitHub `TEST_PAGE_PASSWORD` (Settings → Secrets and variables → Actions),
       fait le 06/12 : la page de test et son lien sont en ligne. (Claude ne peut pas créer de secret GitHub :
       accès refusé par son proxy.)
-- [ ] Essai d'une demande par Sébastien ou Marc (sans paiement : il n'y en a plus), une seule, refusée ensuite
-      dans Nuitrésa ; regarder au passage ce que reçoit le voyageur et si les dates sont bloquées en attendant.
+- [x] Essai d'une demande fait le 27/12 (nuit) depuis le site de travail : la demande arrive bien dans « Nouvelles
+      demandes » (n° 52, au nom « NADLER TEST », janvier 2028, 441 € taxe de séjour comprise pour 2 adultes) et un
+      e-mail part. Constat : après l'envoi, « une page blanche avec un formulaire vide » → redirection à régler (§ 5).
+- [ ] À refuser puis supprimer dans Nuitrésa, par Marc ou Sébastien : les deux demandes d'essai « NADLER TEST » de
+      « Nouvelles demandes » (n° 51, plus ancienne, pour octobre 2026, et n° 52). Regarder au passage si une demande
+      en attente bloque les dates sur les calendriers publics.
 - [x] 27/12 (Sébastien) : formulaire de nouveau affiché sur la page Réservation (`booking_online: true`), pour
       essayer sans mot de passe. La page de test protégée n'est plus générée tant que la réservation est
       ouverte. Retour arrière : `booking_online: false`. À garder à `true` à la bascule.
@@ -401,6 +425,9 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       (HTTPS, langues, formulaire, calendriers, redirections, 404).
 - [ ] **Plus tard** : le mail à DECLIC pour la livraison (Sébastien, 20/10) — pas avant que le site soit prêt.
 - [ ] Adresse du nouveau site dans Nuitrésa (fiches des gîtes) et sur les plateformes.
+- [ ] Nuitrésa, « Redirection après envoi d'une demande » (Configuration → Formulaires → Personnalisation) : remplacer
+      l'adresse du site de travail par `https://www.domainedugeisberg.fr/index.html#demande-envoyee`, puis vérifier
+      que la fenêtre de confirmation s'ouvre sur l'accueil après une demande.
 - [ ] Site de travail GitHub : `noindex` ou conservation en préproduction (décider).
 - [ ] Mettre à jour `docs/PLAN-DU-SITE.md` (registre) et archiver la v2 (tag `v2-<date>`).
 
@@ -442,3 +469,6 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       Nuitrésa laissée ouverte à la demande de Sébastien. Week-end corrigé sur le site (7 langues) et dans le
       document : 3 nuits = nuits du vendredi, du samedi et du dimanche (350 €), 2 nuits = vendredi et samedi, ou
       samedi et dimanche (300 €) ; la combinaison samedi-dimanche-lundi est retirée.
+- [x] 27/12 (nuit) — Page Réservation : rubrique « Taxe de séjour » à part, consigne de fin de séjour en encadré et
+      complétée ; boutons « Appeler » mis en avant (en-tête, barre du bas, au-dessus du formulaire, pied de page) ;
+      accueil : fenêtre « Votre demande est bien envoyée » pour le retour du formulaire Nuitrésa, dans les 7 langues.

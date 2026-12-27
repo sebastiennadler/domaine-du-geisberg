@@ -210,7 +210,13 @@
     "medias_h": "Rondleiding, foto's en video's",
     "medias_p": "De 360°-rondleiding door de gîtes, de diavoorstelling met vogelzang en drie ter plaatse gefilmde video's.",
     "more": "Ontdekken",
-    "hero_hosts_p": "Sinds 2007, in hun huis aan de bosrand in Varsberg — met Urielle, de hond des huizes."
+    "hero_hosts_p": "Sinds 2007, in hun huis aan de bosrand in Varsberg — met Urielle, de hond des huizes.",
+    "sent": {
+      "h": "Uw aanvraag is verzonden",
+      "p": "Dank u wel! Wij antwoorden binnen 48 uur en ronden de reservering daarna telefonisch of per e-mail met u af.",
+      "call": "Komt u binnen 48 uur aan? Bel ons:",
+      "ok": "Verder kijken"
+    }
   },
   "domaine": {
     "h1": "Het landgoed & de omgeving",
@@ -328,10 +334,11 @@
       "week": "5, 6 of 7 nachten",
       "extra": "Extra nacht, vanaf de 8e nacht"
     },
-    "prices_note": "Doordeweeks minimaal 4 nachten. Aanbetaling van 25 % bij reservering, restbedrag 15 dagen voor aankomst. Er kan een borg van € 300 worden gevraagd. Toeristenbelasting ter plaatse te betalen: ze staat op de factuur en komt boven op de huurprijs. Betaling per overschrijving, cheque, Franse ANCV-vakantiecheques of contant; geen online betaling.",
+    "prices_note": "Doordeweeks minimaal 4 nachten. Aanbetaling van 25 % bij reservering, restbedrag 15 dagen voor aankomst. Er kan een borg van € 300 worden gevraagd. Betaling per overschrijving, cheque, Franse ANCV-vakantiecheques of contant; geen online betaling.",
     "prices_example": "Voorbeelden: vrijdag tot zondag € 300; vrijdag tot maandag € 350; maandag tot vrijdag € 300; een hele week € 420; tien nachten € 600.",
     "rule_big": "Minder dan 4 nachten: alleen in het weekend",
     "leave_note": "Aan het einde van uw verblijf moet de gîte schoon worden achtergelaten, met de afwas gedaan, afgedroogd en opgeborgen.",
+    "leave_more": "Wij doen niettemin na elk verblijf een eindschoonmaak.",
     "included_h": "Inbegrepen in de prijs",
     "included": [
       "Bedden opgemaakt bij aankomst, lakens inbegrepen",
@@ -341,12 +348,17 @@
     ],
     "not_included_h": "Niet inbegrepen",
     "not_included": [
-      "Badhanddoeken",
-      "Toeristenbelasting: € 1,50 per volwassene per nacht, opgeteld bij het totaal van de reservering (alleen volwassen toeristen)",
+      "Badhanddoeken"
+    ],
+    "tax_h": "Toeristenbelasting",
+    "tax_items": [
+      "€ 1,50 per volwassene per nacht, opgeteld bij het totaal van de reservering (alleen volwassen toeristen)",
+      "Ter plaatse te betalen: ze staat op de factuur en komt boven op de huurprijs",
       "Voor zakelijke reizigers geldt de toeristenbelasting niet (bewijs van de werkgever vereist)"
     ],
     "form_h": "Reserveringsaanvraag",
     "form_p": "Dit formulier verstuurt een eenvoudige aanvraag, zonder betaling: vul uw data en het aantal personen in; wij antwoorden binnen 48 uur en ronden de reservering daarna telefonisch of per e-mail met u af. Een verblijf van 2 of 3 nachten is een weekend, tegen het weekendtarief hierboven (aankomst op vrijdag of zaterdag voor 2 nachten, op vrijdag voor 3 nachten); doordeweeks is het minimumverblijf 4 nachten. Komt u binnen 48 uur aan, bel ons dan rechtstreeks.",
+    "call_h": "Belt u ons liever?",
     "access_h": "Naar het Domaine du Geisberg",
     "access": [
       "Varsberg ligt tussen Saint-Avold en Creutzwald, 40 minuten van Metz en 30 minuten van Saarbrücken.",

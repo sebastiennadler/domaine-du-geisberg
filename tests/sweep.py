@@ -7,7 +7,8 @@ from playwright.async_api import async_playwright
 
 BASE = 'http://127.0.0.1:8111/domaine-du-geisberg'  # serveur local sur dist/ (voir tests/run.sh)
 PAGES = ['index', 'reservation', 'le-domaine', 'le-domaine#diaporama', 'le-domaine#videos', 'le-domaine#domaine', 'le-domaine#alentours',
-         'avis', 'mentions-legales', 'questions']  # « Le domaine & alentours » : ses cinq onglets, un par un
+         'avis', 'mentions-legales', 'questions',  # « Le domaine & alentours » : ses cinq onglets, un par un
+         'index#demande-envoyee']  # l'accueil avec la fenêtre « demande envoyée » ouverte (après « reservation », qui fixe la langue)
 
 
 def url_of(pg):

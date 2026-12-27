@@ -1,6 +1,6 @@
 {% set m = t.meta[page] if page != '404' else [t.notfound.h1 + ' – ' + s.name, t.notfound.p] %}
 {% set ui = t.ui %}
-{% from "partials/_macros.html" import note with context %}
+{% from "partials/_macros.html" import note, tel_icon with context %}
 <!DOCTYPE html>
 <html lang="{{ lang }}" data-theme="light" class="no-js">
 <head>
@@ -105,6 +105,9 @@
     <div class="bar">
       <a class="brand" href="{{ prefix and rel + prefix or rel }}index.html" aria-label="{{ s.name }}">{{ pic(s.logo, s.name, '(min-width: 700px) 150px, 112px', eager=True, cls='logo logo-light') }}{{ pic(s.logo_dark, '', '(min-width: 700px) 150px, 112px', eager=True, cls='logo logo-dark') }}<span class="brand-txt"><b>{{ s.name }}</b><span>{{ ui.tagline }}</span></span></a>
       <div class="ctl">
+        {# Appeler Marc : toujours sous la main, sur toutes les pages (Sébastien, 27/12 : mieux mis en avant, surtout sur
+           téléphone). Un rond vert ; sur très grand écran, le numéro s'affiche à côté du combiné. #}
+        <a class="ibtn tel" href="tel:{{ s.phones[0][2] }}" aria-label="{{ ui.call }} ({{ s.phones[0][0] }}) {{ s.phones[0][1] }}">{{ tel_icon(21) }}<span class="tel-num">{{ s.phones[0][1] }}</span></a>
         <button class="ibtn" id="theme" type="button" aria-label="{{ ui.theme }}">
           <svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
           <svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
@@ -130,10 +133,12 @@
 <main id="main">
 {% block main %}{% endblock %}
 </main>
-{% if page != 'reservation' %}<div class="mobile-cta"><a class="btn btn-p" href="reservation.html#demande">{{ t.nav.book }}</a><a class="btn btn-o" href="tel:{{ s.phones[0][2] }}">{{ ui.call }}</a></div>{% endif %}
+{# Barre du bas sur téléphone : Réserver et Appeler à égalité (deux boutons pleins, de même largeur). Pas sur la page
+   Réservation, où le formulaire Nuitrésa pose sa propre barre : l'appel y est dans l'en-tête et au-dessus du formulaire. #}
+{% if page != 'reservation' %}<div class="mobile-cta"><a class="btn btn-p" href="reservation.html#demande">{{ t.nav.book }}</a><a class="btn btn-g" href="tel:{{ s.phones[0][2] }}">{{ tel_icon(18) }}{{ ui.call }}</a></div>{% endif %}
 <footer class="site-footer">
   <div class="wrap">
-    <div>{{ pic(s.logo, s.name, '140px', cls='logo logo-light') }}{{ pic(s.logo_dark, '', '140px', cls='logo logo-dark') }}<b>{{ s.name }}</b>{{ s.address }}<br>{{ s.phones[0][0] }} · {{ s.phones[0][1] }} · {{ s.phones[1][0] }} · {{ s.phones[1][1] }}<br><a href="mailto:{{ s.email }}">{{ s.email }}</a></div>
+    <div>{{ pic(s.logo, s.name, '140px', cls='logo logo-light') }}{{ pic(s.logo_dark, '', '140px', cls='logo logo-dark') }}<b>{{ s.name }}</b>{{ s.address }}<br>{% for who, tel, href in s.phones %}{{ who }} · <a href="tel:{{ href }}">{{ tel }}</a>{% if not loop.last %} · {% endif %}{% endfor %}<br><a href="mailto:{{ s.email }}">{{ s.email }}</a></div>
     <div class="logos">{# logos des labels, sans lien : décision de Marc (22/10), aucun lien vers les plateformes #}{% for id, name, link in s.labels %}<span class="label">{{ pic(id, "", "72px") }}<span>{{ name }}</span></span>{% endfor %}</div>
     <div class="foot-links"><a href="questions.html">{{ t.nav.questions }}</a>{% for lp in ['gite-accessible-pmr-moselle', 'gite-lac-de-creutzwald', 'gites-saint-avold-sarrebruck'] %}{% if lang in ['fr', 'en', 'de'] %} · <a href="{{ lp }}.html">{{ t.landing[lp].short }}</a>{% endif %}{% endfor %}<br>{{ ui.copyright }}<br><a href="mentions-legales.html">{{ ui.legal }}</a> · <a href="mailto:sebastien.nadler@gmail.com">{{ ui.dev_credit }}</a></div>
   </div>

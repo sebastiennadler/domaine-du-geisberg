@@ -522,6 +522,48 @@
     if (h > 0 && f && f.classList.contains('nr-cal')) f.style.height = h + 20 + 'px';
   });
 
+  /* ---------- Demande de réservation envoyée ---------- */
+  /* Après l'envoi d'une demande, le formulaire Nuitrésa renvoie le visiteur vers l'adresse réglée dans le compte
+     (« Redirection après envoi d'une demande ») : l'accueil, avec la marque #demande-envoyee (ou ?demande=envoyee).
+     Cette adresse est la même pour toutes les langues : la page Réservation retient donc la langue du visiteur,
+     pour cet onglet seulement, et theme.js s'en sert au retour. La fenêtre de confirmation s'ouvre ici ; quand on la
+     ferme, la marque est retirée de l'adresse, pour qu'un rechargement ne la rouvre pas. */
+  if (document.querySelector('.nuit-resa-widget'))
+    try {
+      sessionStorage.setItem('geisberg-lang', root.lang);
+    } catch (e) {}
+  var sent = document.getElementById('fenetre-demande');
+  if (sent && (location.hash === '#demande-envoyee' || /[?&]demande=envoyee(&|$)/.test(location.search))) {
+    var sentModal = typeof sent.showModal === 'function',
+      sentDone = function () {
+        sent.hidden = true;
+        try {
+          history.replaceState(null, '', location.pathname);
+        } catch (e) {}
+      };
+    sent.hidden = false;
+    if (sentModal) {
+      sent.addEventListener('close', sentDone);
+      sent.showModal();
+    } else {
+      /* navigateur sans fenêtre modale : la même boîte, centrée à l'écran */
+      sent.classList.add('nomodal');
+      sent.setAttribute('open', '');
+    }
+    /* le bouton reçoit le clavier : Entrée ou Espace ferme la fenêtre (Échap aussi, pour une fenêtre modale) */
+    var sentOk = sent.querySelector('[data-close]');
+    if (sentOk) sentOk.focus();
+    sent.addEventListener('click', function (e) {
+      /* le bouton, ou un clic à côté de la boîte (le voile appartient à l'élément dialog) */
+      if (e.target !== sent && !e.target.closest('[data-close]')) return;
+      if (sentModal) sent.close();
+      else {
+        sent.removeAttribute('open');
+        sentDone();
+      }
+    });
+  }
+
   /* ---------- Onglets de la page « Le domaine & alentours » ---------- */
   /* L'ancre choisit l'onglet : #visite, #diaporama, #videos, #domaine, #alentours, ou l'identifiant d'un élément placé
      dans un onglet (un site des alentours, par exemple). Dans la page, aucun panneau n'est masqué : c'est ici qu'on masque

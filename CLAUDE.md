@@ -241,8 +241,11 @@ sont des interprétations en attente de validation.
 - Les équipements **peuvent rester sur la même page** que les photos et la description.
 - Inclus dans le prix : **lits faits à l'arrivée**, draps fournis, **toutes charges incluses** (électricité,
   eau, chauffage au sol), **« Ménage de finition offert »** tout court (Marc, 27/12), **serviettes de bain NON
-  fournies**. Sous la liste « Non fourni », la phrase de Marc : **« À la fin du séjour, le gîte doit être rendu
-  propre, vaisselle lavée, séchée et rangée. »** (`reservation.leave_note` ; reprise dans la FAQ).
+  fournies**. Sous les rubriques, la phrase de Marc : **« À la fin du séjour, le gîte doit être rendu
+  propre, vaisselle lavée, séchée et rangée. »** (`reservation.leave_note` ; reprise dans la FAQ), complétée par
+  Sébastien le 27/12 (nuit) : **« Nous réalisons néanmoins un ménage de finition après toute prestation. »**
+  (`reservation.leave_more`). Le tout dans un encadré, « légèrement plus en évidence » qu'une note (`.leave-note`,
+  première phrase en gras).
 - Texte « gîtes jumeaux » (validé par Sébastien le 20/10) : **« Deux gîtes identiques. Réservez l'un des
   deux, ou les deux pour un groupe. »**
 - Horaires : arrivée à partir de 16 h, départ avant 10 h (comme dans Nuitrésa).
@@ -286,7 +289,10 @@ sont des interprétations en attente de validation.
   Marc l'applique aux touristes, pas aux travailleurs. **Depuis le 27/12 (soir), le site le dit**, avec les
   formules de Marc : « payable sur place : elle apparaît sur la facture et s'ajoute au montant de la location »
   (note des tarifs), « touristes adultes uniquement » et « Pour les professionnels en déplacement, la taxe de
-  séjour ne s'applique pas (justificatif de l'employeur à fournir) » (liste « Non fourni »). Claude a signalé un
+  séjour ne s'applique pas (justificatif de l'employeur à fournir) ». **Depuis le 27/12 (nuit, Sébastien), ces
+  informations ont leur propre rubrique « Taxe de séjour »**, à côté de « Inclus dans le prix » et « Non fourni »
+  (`reservation.tax_h` et `tax_items`, trois lignes à puces neutres) : elles ne sont plus ni dans la note des
+  tarifs ni dans la liste « Non fourni », qui ne garde que les serviettes de bain. Claude a signalé un
   doute : la loi ne prévoit que quatre exonérations (mineurs, saisonniers employés dans la commune, hébergement
   d'urgence, loyer inférieur à un seuil), pas les salariés en déplacement. Sébastien a confirmé (« c'est exonéré
   dans la communauté de communes du Warndt », puis « applique ce que je t'ai confirmé ») ; le texte de la
@@ -317,6 +323,13 @@ sont des interprétations en attente de validation.
   360° » à côté du titre « Deux gîtes identiques » et le premier des deux aperçus du bas de page. Le cadre
   hdmedia n'est chargé **qu'au clic** (rien n'est demandé à hdmedia.fr avant ; la page le dit) ; sans
   JavaScript, le bouton est un lien vers la visite. Navigation « ergonomique, simple et claire » (Sébastien).
+- **Appeler, mieux mis en avant, surtout sur téléphone** (Sébastien, 27/12, nuit : « la possibilité d'appeler mon
+  papa sur le téléphone peut être mieux mise en avant, surtout sur mobile ») : un bouton rond vert « Appeler » (le
+  numéro de Marc) dans l'en-tête de toutes les pages, avec le numéro affiché à côté à partir de 1400 px ; sur
+  téléphone, la barre du bas met « Réserver » et « Appeler » à égalité (deux boutons pleins de même largeur) ; sur la
+  page Réservation, où le formulaire Nuitrésa pose sa propre barre, la question « Vous préférez nous appeler ? »
+  (`reservation.call_h`) et deux grands boutons (Marc, Agnès) au-dessus du formulaire ; téléphones cliquables en
+  pied de page. Le combiné est la macro `tel_icon()` de `partials/_macros.html` (dessin maison).
 - **Accueil** : d'abord la photo d'Agnès, Marc et Urielle (environ 4 secondes, « à voir »), puis les photos
   de la maison, puis les **photos et la description des gîtes sur la même page** ; les équipements peuvent
   y rester. → **Validé par Sébastien le 20/10** : l'accueil devient la page de présentation
@@ -389,10 +402,25 @@ sont des interprétations en attente de validation.
   réponse sous 48 h, la réservation se finalise par téléphone ou par e-mail ; 2 ou 3 nuits = un week-end
   (arrivée le vendredi, ou le samedi pour 2 nuits) au tarif week-end, 4 nuits minimum en semaine ; en grand, « Moins de
   4 nuits : uniquement le week-end » ; arrivée dans moins de 48 h : appeler
-  directement ; les deux téléphones sont affichés juste au-dessus du formulaire ; la grille a une ligne « Nuit
+  directement ; juste au-dessus du formulaire, la question « Vous préférez nous appeler ? » et deux grands boutons
+  (Marc, Agnès) ; la grille a une ligne « Nuit
   supplémentaire, au-delà de 7 nuits : 60 € » (`shared.json` → `prices`, clé `extra`) ; acompte de 25 %, solde
   15 jours avant l'arrivée, règlement par virement, chèque, chèques-vacances ANCV ou espèces, pas de paiement
   en ligne ; caution de 300 € « peut être demandée ». La FAQ dit la même chose.
+- **Après l'envoi d'une demande : retour à l'accueil, avec une fenêtre de confirmation** (Sébastien, 27/12, nuit :
+  « revenir à l'état initial du site après la demande de réservation (avec un popup éventuellement) »). Constat du
+  27/12, après l'essai de Sébastien : dans Nuitrésa, « Redirection après envoi d'une demande » était vide ; dans ce
+  cas le formulaire se vide et n'affiche sa confirmation que dans une petite fenêtre au milieu du cadre, souvent
+  hors de l'écran (la demande, elle, est bien enregistrée). Mécanisme mis en place : ce réglage Nuitrésa
+  (Configuration → Formulaires → Personnalisation, onglet des liens) reçoit l'adresse de l'accueil suivie de la
+  marque `#demande-envoyee` (`?demande=envoyee` marche aussi) ; `site.js` ouvre alors la fenêtre
+  `<dialog id="fenetre-demande">` de `index.html` (textes `home.sent` : « Votre demande est bien envoyée », réponse
+  sous 48 h, téléphones, bouton « Continuer la visite ») et retire la marque à la fermeture. La fenêtre porte
+  `hidden` : sans la marque, ou sans JavaScript, elle ne s'affiche jamais (on n'annonce pas un envoi qui n'a pas eu
+  lieu). Nuitrésa n'a qu'une adresse de retour pour toutes les langues : la page Réservation retient la langue du
+  visiteur (`sessionStorage`, clé `geisberg-lang`, pour l'onglet seulement) et `theme.js` renvoie l'accueil français
+  vers l'accueil de cette langue. **À la bascule : remplacer dans Nuitrésa l'adresse du site de travail par celle du
+  site définitif** (`TODO.md` § 7).
 - Réglages Nuitrésa (`TODO.md` § 5) : capacité 1–5 ; nuits minimum 2 ; bébés ; caution ; TVA (avec le
   comptable) ; photos et descriptif des fiches ; adresse du site à la bascule. Paiement par carte et empreinte
   de caution (Stripe) : **abandonnés le 27/12** (constaté ce jour-là : PayPal sans clé, cautions désactivées).

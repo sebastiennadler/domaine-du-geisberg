@@ -222,7 +222,13 @@
     "medias_h": "Virtual tour, photos and videos",
     "medias_p": "The 360° tour of the gîtes, the slideshow with birdsong and three videos filmed on site.",
     "more": "Discover",
-    "hero_hosts_p": "Since 2007, in their house on the edge of the forest in Varsberg — with Urielle, the family dog."
+    "hero_hosts_p": "Since 2007, in their house on the edge of the forest in Varsberg — with Urielle, the family dog.",
+    "sent": {
+      "h": "Your request has been sent",
+      "p": "Thank you! We reply within 48 hours, and the booking is then finalised with us by phone or e-mail.",
+      "call": "Arriving in less than 48 hours? Call us:",
+      "ok": "Continue browsing"
+    }
   },
   "domaine": {
     "h1": "The estate & surroundings",
@@ -340,10 +346,11 @@
       "week": "5, 6 or 7 nights",
       "extra": "Extra night, beyond 7 nights"
     },
-    "prices_note": "Midweek, 4 nights minimum. 25% deposit on booking, balance due 15 days before arrival. A €300 security deposit may be requested. Tourist tax payable on site: it appears on the invoice and is added to the rental amount. Payment by bank transfer, cheque, French ANCV holiday vouchers or cash; no online payment.",
+    "prices_note": "Midweek, 4 nights minimum. 25% deposit on booking, balance due 15 days before arrival. A €300 security deposit may be requested. Payment by bank transfer, cheque, French ANCV holiday vouchers or cash; no online payment.",
     "prices_example": "Examples: Friday to Sunday, €300; Friday to Monday, €350; Monday to Friday, €300; a full week, €420; ten nights, €600.",
     "rule_big": "Stays of fewer than 4 nights: weekends only",
     "leave_note": "At the end of your stay, the gîte must be left clean, with the dishes washed, dried and put away.",
+    "leave_more": "We nevertheless carry out a final cleaning after every stay.",
     "included_h": "Included in the price",
     "included": [
       "Beds made on arrival, sheets provided",
@@ -353,12 +360,17 @@
     ],
     "not_included_h": "Not provided",
     "not_included": [
-      "Bath towels",
-      "Tourist tax: €1.50 per adult per night, added to the booking total (adult tourists only)",
+      "Bath towels"
+    ],
+    "tax_h": "Tourist tax",
+    "tax_items": [
+      "€1.50 per adult per night, added to the booking total (adult tourists only)",
+      "Payable on site: it appears on the invoice and is added to the rental amount",
       "For professionals travelling for work, the tourist tax does not apply (proof from the employer required)"
     ],
     "form_h": "Booking request",
     "form_p": "This form sends a simple request, with no payment: enter your dates and the number of guests, we reply within 48 hours, and the booking is then finalised with us by phone or e-mail. A stay of 2 or 3 nights is a weekend, at the weekend rate shown above (arrival on Friday or Saturday for 2 nights, on Friday for 3 nights); midweek, the minimum stay is 4 nights. If you are arriving in less than 48 hours, please call us directly.",
+    "call_h": "Prefer to call us?",
     "access_h": "Getting to the Domaine du Geisberg",
     "access": [
       "Varsberg lies between Saint-Avold and Creutzwald, 40 minutes from Metz and 30 minutes from Saarbrücken.",

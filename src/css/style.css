@@ -386,6 +386,43 @@ html[data-theme='dark'] .ibtn .sun {
 html[data-theme='dark'] .ibtn .moon {
   display: block;
 }
+/* Appeler : un rond vert dans l'en-tête de toutes les pages ; le numéro s'affiche à côté sur très grand écran */
+.ibtn.tel {
+  width: 40px;
+  height: 40px;
+  margin-right: 2px;
+  border-radius: 999px;
+  background: var(--green);
+  color: var(--green-ink);
+  text-decoration: none;
+}
+.ibtn.tel:hover,
+.ibtn.tel:focus-visible {
+  background: var(--green-2);
+  color: var(--green-ink);
+}
+.ibtn.tel:focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: 2px;
+}
+.tel-num {
+  display: none;
+}
+@media (min-width: 1400px) {
+  .ibtn.tel {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: auto;
+    padding: 0 16px 0 13px;
+    font-weight: 800;
+    font-size: 14.5px;
+    white-space: nowrap;
+  }
+  .tel-num {
+    display: inline;
+  }
+}
 .mbtn {
   display: inline-flex;
   align-items: center;
@@ -549,9 +586,9 @@ body.menu-open {
   min-height: 48px;
   font-size: 16px;
 }
-.mobile-cta .btn-o {
-  flex: 0 0 auto;
-  padding: 0 20px;
+/* Réserver et Appeler à égalité : deux boutons pleins de même largeur (l'appel n'est plus un bouton secondaire) */
+.mobile-cta .btn {
+  padding: 0 12px;
 }
 body {
   padding-bottom: 78px;
@@ -1559,9 +1596,51 @@ html[data-theme='dark'] .list li::before {
   line-height: 1.25;
   text-align: center;
 }
-/* Téléphones au-dessus du formulaire de réservation : un numéro ne se coupe pas en fin de ligne */
-.form-call a {
-  white-space: nowrap;
+/* Appeler, sur la page Réservation : deux grands boutons au-dessus du formulaire (mis en avant, surtout sur téléphone) */
+.callbox {
+  margin: 0 0 22px;
+  padding: 16px 18px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--bg2);
+}
+.callbox-h {
+  margin: 0 0 12px;
+  font-size: 17px;
+  font-weight: 800;
+}
+.callbox-btns {
+  display: grid;
+  gap: 10px;
+}
+@media (min-width: 620px) {
+  .callbox-btns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.callbox .btn {
+  justify-content: flex-start;
+  gap: 13px;
+  min-height: 60px;
+  padding: 8px 20px;
+  text-align: left;
+  white-space: nowrap; /* un numéro ne se coupe pas en fin de ligne */
+}
+.callbox .btn span {
+  display: grid;
+  line-height: 1.2;
+}
+.callbox .btn small {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.callbox .btn b {
+  font-size: 18px;
+}
+.tel-ico {
+  flex: none;
 }
 .contact-box {
   display: grid;
@@ -2527,8 +2606,102 @@ html[data-theme='dark'] .list.minus li::before {
   transform: none;
   top: 13px;
 }
+/* Rubrique « Taxe de séjour » : ni inclus (coche) ni non fourni (tiret), une puce neutre */
+.list.dot li::before,
+html[data-theme='dark'] .list.dot li::before {
+  content: '';
+  left: 3px;
+  top: 10px;
+  width: 7px;
+  height: 7px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--copper);
+  transform: none;
+}
 .incl h3 {
   margin: 0 0 10px;
+}
+/* Consigne de fin de séjour : un encadré, un peu plus en évidence qu'une note */
+.leave-note {
+  margin: 22px 0 0;
+  padding: 13px 16px 14px;
+  border-left: 4px solid var(--copper);
+  border-radius: 0 var(--r) var(--r) 0;
+  background: var(--bg2);
+  color: var(--fg);
+  font-size: 15.5px;
+  line-height: 1.5;
+}
+
+/* ---------- Fenêtre « demande envoyée » (accueil, au retour du formulaire Nuitrésa) ---------- */
+.sent {
+  width: min(520px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r);
+  background: var(--bg2);
+  color: var(--fg);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+  overflow: auto;
+}
+.sent[hidden] {
+  display: none;
+}
+.sent::backdrop {
+  background: rgba(15, 20, 17, 0.62);
+}
+.sent-in {
+  padding: 30px 26px 26px;
+  text-align: center;
+}
+.sent-ico {
+  display: block;
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 12px;
+  color: var(--green);
+}
+html[data-theme='dark'] .sent-ico {
+  color: var(--copper);
+}
+.sent h2 {
+  margin: 0 0 10px;
+  font-size: clamp(23px, 4.4vw, 30px);
+  line-height: 1.2;
+}
+.sent p {
+  margin: 0 0 14px;
+  text-wrap: balance; /* lignes de longueur voisine : pas de mot seul en fin de paragraphe */
+}
+.sent .note {
+  margin-bottom: 22px;
+}
+/* les deux numéros : chacun entier, côte à côte s'il y a la place, sinon l'un sous l'autre */
+.sent .tels {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 18px;
+  margin-top: 6px;
+  font-size: 15.5px;
+}
+.sent .tels span {
+  white-space: nowrap;
+}
+.sent .btn {
+  min-width: min(220px, 100%);
+}
+/* navigateur sans fenêtre modale (dialog.showModal) : la même boîte, centrée à l'écran */
+.sent.nomodal {
+  display: block;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  z-index: 3000;
+  transform: translate(-50%, -50%);
 }
 
 /* Un seul avis sur l'accueil */

@@ -9,6 +9,9 @@ ROOT = Path(__file__).resolve().parent.parent
 PAGES = ['index', 'reservation', 'le-domaine', 'avis', 'mentions-legales', 'questions']
 # la page « Le domaine & alentours » a cinq onglets : les quatre autres vues à contrôler aussi (accessibilité, contrastes)
 TAB_VIEWS = ['le-domaine#diaporama', 'le-domaine#videos', 'le-domaine#domaine', 'le-domaine#alentours']
+# l'accueil avec la fenêtre « demande envoyée » ouverte (retour du formulaire Nuitrésa) : à contrôler aussi. À garder en
+# fin de liste : la page Réservation, visitée avant, a fixé la langue retenue (sinon l'accueil français renverrait ailleurs).
+POPUP_VIEWS = ['index#demande-envoyee']
 
 
 def url_of(pg):
@@ -92,6 +95,7 @@ async def main():
                 nav = await page.evaluate("[...document.querySelectorAll('nav.nav > a:not(.book)')].map(a=>a.getAttribute('href'))")
                 ok(f'{d}{pg}: menu 4 entrées', nav == [m + '.html' for m in MENU], json.dumps(nav))
                 ok(f'{d}{pg}: bouton Réserver du menu', await page.get_attribute('nav.nav > a.book', 'href') == 'reservation.html#demande')
+                ok(f'{d}{pg}: bouton Appeler dans l\'en-tête (rond vert, Marc), téléphones cliquables en pied de page', await page.evaluate("(()=>{const a=document.querySelectorAll('.site-header a.ibtn.tel');if(a.length!==1)return false;const r=a[0].getBoundingClientRect();return a[0].getAttribute('href')==='tel:+33789567491' && a[0].getAttribute('aria-label').includes('+33 7 89 56 74 91') && r.width>=40 && r.height>=40 && !!a[0].querySelector('svg') && document.querySelectorAll('.site-footer a[href^=\"tel:\"]').length===2})()"))
                 if pg in MENU:
                     cur = await page.locator('nav.nav > a[aria-current="page"]').count()
                     ok(f'{d}{pg}: entrée de menu active', cur == 1, f'{cur}')
@@ -209,7 +213,63 @@ async def main():
         await page.wait_for_timeout(400)
         ok('menu mobile : se ferme', 'open' not in (await page.get_attribute('#nav', 'class')))
         ok('barre Réserver / Appeler visible sur mobile', await page.is_visible('.mobile-cta'))
+        ok('barre du bas : Appeler à égalité avec Réserver (bouton plein, même largeur, combiné)', await page.evaluate("(()=>{const b=[...document.querySelectorAll('.mobile-cta .btn')];if(b.length!==2)return false;const w=b.map(e=>e.getBoundingClientRect().width);return b[1].getAttribute('href')==='tel:+33789567491' && b[1].classList.contains('btn-g') && !!b[1].querySelector('svg') && Math.abs(w[0]-w[1])<2 && w[1]>140})()"))
+        ok('en-tête sur mobile : le bouton Appeler est visible à côté du menu', await page.is_visible('.site-header a.ibtn.tel') and await page.evaluate("getComputedStyle(document.querySelector('.tel-num')).display") == 'none')
+        await page.set_viewport_size({'width': 1440, 'height': 800})
+        ok('en-tête sur très grand écran : le numéro s\'affiche à côté du combiné', await page.is_visible('.site-header .tel-num') and (await page.inner_text('.site-header .tel-num')).strip() == '+33 7 89 56 74 91')
         await page.set_viewport_size({'width': 1280, 'height': 800})
+
+        # 3 bis. fenêtre « demande envoyée » : ouverte au retour du formulaire Nuitrésa (accueil + marque), jamais sinon
+        SENT_STATE = "(()=>{const d=document.getElementById('fenetre-demande');return {open: !!d && d.open, hidden: !d || d.hidden, lang: document.documentElement.lang, h: d ? d.querySelector('h2').textContent.trim() : '', key: sessionStorage.getItem('geisberg-lang')}})()"
+        await page.goto(f'{BASE}/index.html', wait_until='domcontentloaded')
+        await page.evaluate("sessionStorage.removeItem('geisberg-lang')")
+        ok('demande envoyée : la fenêtre existe mais reste fermée sur l\'accueil normal', await page.evaluate("(()=>{const d=document.getElementById('fenetre-demande');return !!d && d.hidden && !d.open && getComputedStyle(d).display==='none'})()"))
+        for mark in ['#demande-envoyee', '?demande=envoyee']:
+            await page.goto('about:blank')
+            await page.goto(f'{BASE}/index.html{mark}', wait_until='domcontentloaded')
+            await page.wait_for_timeout(150)
+            ok(f'demande envoyée ({mark}) : fenêtre modale ouverte, titre, deux téléphones, bouton actif', await page.evaluate("(()=>{const d=document.getElementById('fenetre-demande');return d.open && !d.hidden && d.matches(':modal') && d.querySelector('h2').textContent.trim().length>10 && d.querySelectorAll('a[href^=\"tel:\"]').length===2 && document.activeElement===d.querySelector('[data-close]')})()"))
+            await page.click('#fenetre-demande [data-close]')
+            await page.wait_for_timeout(100)
+            st = await page.evaluate(SENT_STATE)
+            ok(f'demande envoyée ({mark}) : le bouton ferme la fenêtre et retire la marque de l\'adresse', not st['open'] and st['hidden'] and page.url.endswith('/index.html'), page.url)
+        await page.goto('about:blank')
+        await page.goto(f'{BASE}/index.html#demande-envoyee', wait_until='domcontentloaded')
+        await page.wait_for_timeout(150)
+        await page.keyboard.press('Escape')
+        await page.wait_for_timeout(100)
+        st = await page.evaluate(SENT_STATE)
+        ok('demande envoyée : Échap ferme la fenêtre', not st['open'] and st['hidden'] and page.url.endswith('/index.html'), page.url)
+        await page.reload(wait_until='domcontentloaded')
+        ok('demande envoyée : un rechargement ne la rouvre pas', not (await page.evaluate(SENT_STATE))['open'])
+        # Nuitrésa n'a qu'une adresse de retour, l'accueil français : la page Réservation retient la langue du visiteur
+        # et l'accueil français renvoie vers l'accueil de cette langue, où la fenêtre s'ouvre
+        sent_titles = set()
+        for d in DIRS[1:]:
+            lang = d.strip('/')
+            await page.goto(f'{BASE}/{d}reservation.html', wait_until='domcontentloaded')
+            stored = await page.evaluate("sessionStorage.getItem('geisberg-lang')")
+            try:
+                await page.goto(f'{BASE}/index.html#demande-envoyee', wait_until='domcontentloaded')
+            except Exception:
+                pass  # la page se remplace elle-même par celle de la langue : la première navigation est interrompue
+            try:
+                await page.wait_for_url(re.compile(rf'/{lang}/index\.html#demande-envoyee$'), timeout=5000)
+                await page.wait_for_load_state('domcontentloaded')
+            except Exception:
+                pass
+            await page.wait_for_timeout(150)
+            st = await page.evaluate(SENT_STATE)
+            ok(f'demande envoyée : {d}reservation.html retient la langue ; l\'accueil français renvoie vers {d}index.html, fenêtre ouverte', stored == lang and page.url.endswith(f'/{lang}/index.html#demande-envoyee') and st['open'] and st['lang'] == lang and st['key'] is None, json.dumps(st, ensure_ascii=False) + ' ' + page.url)
+            sent_titles.add(st['h'])
+        await page.goto(f'{BASE}/reservation.html', wait_until='domcontentloaded')
+        await page.goto(f'{BASE}/index.html#demande-envoyee', wait_until='domcontentloaded')
+        await page.wait_for_timeout(150)
+        st = await page.evaluate(SENT_STATE)
+        ok('demande envoyée : en français, on reste sur l\'accueil français', page.url.endswith('/domaine-du-geisberg/index.html#demande-envoyee') and st['open'] and st['lang'] == 'fr', page.url)
+        sent_titles.add(st['h'])
+        ok('demande envoyée : un texte par langue (7 titres différents)', len(sent_titles) == 7 and all(len(x) > 5 for x in sent_titles), json.dumps(sorted(sent_titles), ensure_ascii=False))
+        await page.keyboard.press('Escape')
 
         # 4. réservation : deux calendriers (langue du cadre), tarifs, inclus / non fourni, widget unique, accès
         for d in DIRS:
@@ -219,15 +279,17 @@ async def main():
             w = await page.locator('.nuit-resa-widget').count()
             if ONLINE:
                 ok(f'{d}réservation : un seul formulaire Nuitrésa, langue {NRL[d]}, estimation globale', w == 1 and await page.get_attribute('.nuit-resa-widget', 'data-nr-lang') == NRL[d] and await page.get_attribute('.nuit-resa-widget', 'data-nr-aggregate-availability') == '1')
-                ok(f'{d}réservation : téléphones au-dessus du formulaire (séjours hors formulaire)', await page.locator('#demande .form-call a[href^="tel:"]').count() >= 1)
+                ok(f'{d}réservation : appel mis en avant au-dessus du formulaire (question + deux grands boutons, Marc et Agnès)', await page.locator('#demande .form-call a.btn[href^="tel:"]').count() == 2 and len((await page.inner_text('#demande .callbox-h')).strip()) >= 6 and await page.evaluate("[...document.querySelectorAll('#demande .callbox .btn')].every(b=>b.getBoundingClientRect().height>=56 && !!b.querySelector('svg') && b.querySelector('b').textContent.trim().startsWith('+33'))") and await page.evaluate("(()=>{const c=document.querySelector('#demande .callbox'), w=document.querySelector('#demande .widget');return c.compareDocumentPosition(w) & Node.DOCUMENT_POSITION_FOLLOWING})()") != 0)
+                ok(f'{d}réservation : pas de barre du bas (le formulaire Nuitrésa a la sienne), l\'appel reste dans l\'en-tête', await page.locator('.mobile-cta').count() == 0 and await page.locator('.site-header a.ibtn.tel').count() == 1)
             else:  # réservation en ligne fermée (shared.json → booking_online: false) : ni formulaire ni chargeur, un message et les coordonnées
                 loader = await page.locator('script[src*="nuit-resa-widget"]').count()
                 ok(f'{d}réservation fermée : aucun formulaire Nuitrésa ni son script', w == 0 and loader == 0)
                 ok(f'{d}réservation fermée : message, téléphones et e-mail', await page.locator('#demande h2').count() == 1 and await page.locator('#demande .booking-off a[href^="tel:"]').count() >= 1 and await page.locator('#demande .booking-off a[href^="mailto:"]').count() == 1)
             prices = await page.evaluate("[...document.querySelectorAll('#tarifs .prices b')].map(b=>b.textContent)")
             ok(f'{d}réservation : grille 300 / 350 / 300 / 420 €, puis 60 € par nuit supplémentaire', prices == ['300 €', '350 €', '300 €', '420 €', '60 €'], json.dumps(prices))
-            ok(f'{d}réservation : inclus (4) et non fourni (3 : serviettes, taxe de séjour, professionnels)', await page.locator('.incl .list:not(.minus) li').count() == 4 and await page.locator('.incl .list.minus li').count() == 3)
-            ok(f'{d}réservation : encart « moins de 4 nuits : uniquement le week-end » et consigne de fin de séjour', await page.locator('#tarifs .callout').count() == 1 and await page.locator('.incl .leave-note').count() == 1)
+            ok(f'{d}réservation : inclus (4), non fourni (1 : serviettes) et rubrique « Taxe de séjour » à part (3 lignes)', await page.locator('.incl .list:not(.minus):not(.dot) li').count() == 4 and await page.locator('.incl .list.minus li').count() == 1 and await page.locator('.incl .list.dot li').count() == 3 and await page.locator('.incl h3').count() == 3)
+            ok(f'{d}réservation : la taxe de séjour n\'est plus dans la note des tarifs (elle a sa rubrique)', await page.evaluate("(()=>{const h=document.querySelectorAll('.incl h3')[2].textContent.trim();return h.length>2 && !document.querySelector('#tarifs .cols > div:first-child').textContent.includes(h)})()"))
+            ok(f'{d}réservation : encart « moins de 4 nuits : uniquement le week-end » ; consigne de fin de séjour en encadré, en deux phrases', await page.locator('#tarifs .callout').count() == 1 and await page.locator('.incl p.leave-note strong').count() == 1 and await page.evaluate("(()=>{const p=document.querySelector('.incl .leave-note'), s=p.querySelector('strong');return p.textContent.trim().length > s.textContent.trim().length + 15 && getComputedStyle(p).borderLeftWidth === '4px'})()"))
             ok(f'{d}réservation : ordre des sections', await page.evaluate("[...document.querySelectorAll('main section[id]')].map(s=>s.id)") == ['dispo', 'tarifs', 'demande', 'acces'])
         await page.goto(f'{BASE}/reservation.html', wait_until='domcontentloaded')
         ok('réservation : calendriers côte à côte sur ordinateur', await page.evaluate("(()=>{const b=[...document.querySelectorAll('.cal-box')].map(e=>e.getBoundingClientRect());return b.length===2 && Math.abs(b[0].top-b[1].top)<2 && b[1].left>b[0].right})()"))
@@ -314,6 +376,8 @@ async def main():
         await npage.goto(f'{BASE}/le-domaine.html', wait_until='domcontentloaded')
         vis = [await npage.locator('.panel').nth(i).is_visible() for i in range(5)]
         ok('sans JavaScript : les cinq panneaux sont visibles, la visite est un lien', vis == [True] * 5 and (await npage.get_attribute('#visite [data-tour-start]', 'href') or '').startswith('https://www.hdmedia.fr/'), json.dumps(vis))
+        await npage.goto(f'{BASE}/index.html#demande-envoyee', wait_until='domcontentloaded')
+        ok('sans JavaScript : la fenêtre « demande envoyée » ne s\'affiche pas (rien n\'est annoncé à tort)', await npage.locator('#fenetre-demande').count() == 1 and not await npage.locator('#fenetre-demande').is_visible())
         await nctx.close()
 
         # 8. avis : notes, 6 avis, labels, plateformes ; plus de livre d'or Nuitrésa (vide, retiré le 27/12)
@@ -371,7 +435,7 @@ async def main():
         axe = str(ROOT / 'tests/vendor/axe.min.js')
         for theme in ['light', 'dark']:
             for d in ['', 'de/']:
-                for pg in PAGES + TAB_VIEWS + LANDING + (['404'] if d == '' else []):
+                for pg in PAGES + TAB_VIEWS + LANDING + (['404'] if d == '' else []) + POPUP_VIEWS:
                     if '#' in pg:  # l'ancre seule ne recharge pas la page : repartir d'une page vide
                         await apage.goto('about:blank')
                     await apage.goto(f'{BASE}/{d}{url_of(pg)}', wait_until='load')
@@ -400,7 +464,7 @@ async def main():
           return bad;
         })()"""
         for theme in ['light', 'dark']:
-            for pg in PAGES + TAB_VIEWS + LANDING + ['404']:
+            for pg in PAGES + TAB_VIEWS + LANDING + ['404'] + POPUP_VIEWS:
                 if '#' in pg:  # l'ancre seule ne recharge pas la page : repartir d'une page vide
                     await page.goto('about:blank')
                 await page.goto(f'{BASE}/{url_of(pg)}', wait_until='domcontentloaded')

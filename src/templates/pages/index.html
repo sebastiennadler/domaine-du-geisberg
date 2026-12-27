@@ -84,4 +84,20 @@
     <a class="teaser" href="le-domaine.html#domaine">{{ pic('domaine/chemin-collines', t.domaine.captions[0], '(min-width: 860px) 540px, 100vw') }}<div class="in"><h3>{{ h.domaine_h }}</h3><p>{{ h.domaine_p }}</p><span class="more">{{ h.more }} →</span></div></a>
   </div>
 </section>
+
+{# Fenêtre « demande envoyée ». Après l'envoi d'une demande, le formulaire Nuitrésa renvoie le visiteur sur l'accueil
+   avec la marque #demande-envoyee (réglage « Redirection après envoi d'une demande » du compte ; ?demande=envoyee
+   convient aussi). site.js l'ouvre alors, dans la langue de la page. Elle porte « hidden » : sans cette marque, ou
+   sans JavaScript, elle ne s'affiche jamais — on n'annonce pas un envoi qui n'a pas eu lieu. Son identifiant diffère
+   exprès de la marque : sinon le navigateur, en « allant à l'ancre », lui donnerait le clavier à la place du bouton. #}
+<dialog id="fenetre-demande" class="sent" aria-labelledby="sent-h" hidden>
+  <div class="sent-in">
+    <svg class="sent-ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="21"/><path d="M14.5 24.5l6.5 6.5 12.5-13"/></svg>
+    <h2 id="sent-h">{{ h.sent.h }}</h2>
+    {# « 48 h » ne se coupe pas en fin de ligne (espace insécable posée ici, les fichiers de textes gardent des espaces simples) #}
+    <p>{{ h.sent.p | replace('48 h', '48\u00a0h') }}</p>
+    <p class="note">{{ h.sent.call | replace('48 h', '48\u00a0h') }}<span class="tels">{% for who, tel, href in s.phones %}<span><a href="tel:{{ href }}">{{ tel }}</a> ({{ who }})</span>{% endfor %}</span></p>
+    <button type="button" class="btn btn-p" data-close autofocus>{{ h.sent.ok }}</button>
+  </div>
+</dialog>
 {% endblock %}

@@ -210,7 +210,13 @@
     "medias_h": "Visita virtual, fotos e vídeos",
     "medias_p": "A visita a 360° dos gîtes, o diaporama com canto dos pássaros e três vídeos filmados no local.",
     "more": "Descobrir",
-    "hero_hosts_p": "Desde 2007, na sua casa à beira da floresta, em Varsberg — com a Urielle, a cadela da casa."
+    "hero_hosts_p": "Desde 2007, na sua casa à beira da floresta, em Varsberg — com a Urielle, a cadela da casa.",
+    "sent": {
+      "h": "O seu pedido foi enviado",
+      "p": "Obrigado! Respondemos em 48 h e a reserva é depois concluída connosco, por telefone ou por e-mail.",
+      "call": "Chega em menos de 48 h? Telefone-nos:",
+      "ok": "Continuar a visita"
+    }
   },
   "domaine": {
     "h1": "A quinta e os arredores",
@@ -328,10 +334,11 @@
       "week": "5, 6 ou 7 noites",
       "extra": "Noite adicional, a partir da oitava"
     },
-    "prices_note": "Durante a semana, mínimo de 4 noites. Sinal de 25 % na reserva, restante 15 dias antes da chegada. Pode ser pedida uma caução de 300 €. Taxa turística paga no local: consta da fatura e acresce ao valor do aluguer. Pagamento por transferência, cheque, cheques-férias ANCV franceses ou em numerário; sem pagamento online.",
+    "prices_note": "Durante a semana, mínimo de 4 noites. Sinal de 25 % na reserva, restante 15 dias antes da chegada. Pode ser pedida uma caução de 300 €. Pagamento por transferência, cheque, cheques-férias ANCV franceses ou em numerário; sem pagamento online.",
     "prices_example": "Exemplos: de sexta a domingo, 300 €; de sexta a segunda, 350 €; de segunda a sexta, 300 €; uma semana inteira, 420 €; dez noites, 600 €.",
     "rule_big": "Menos de 4 noites: apenas ao fim de semana",
     "leave_note": "No fim da estadia, o gîte deve ser entregue limpo, com a loiça lavada, seca e guardada.",
+    "leave_more": "Ainda assim, fazemos uma limpeza final depois de cada estadia.",
     "included_h": "Incluído no preço",
     "included": [
       "Camas feitas à chegada, lençóis incluídos",
@@ -341,12 +348,17 @@
     ],
     "not_included_h": "Não incluído",
     "not_included": [
-      "Toalhas de banho",
-      "Taxa turística: 1,50 € por adulto e por noite, somada ao total da reserva (apenas turistas adultos)",
+      "Toalhas de banho"
+    ],
+    "tax_h": "Taxa turística",
+    "tax_items": [
+      "1,50 € por adulto e por noite, somada ao total da reserva (apenas turistas adultos)",
+      "Paga no local: consta da fatura e acresce ao valor do aluguer",
       "Para os profissionais em deslocação de trabalho, a taxa turística não se aplica (é necessário um comprovativo da entidade patronal)"
     ],
     "form_h": "Pedido de reserva",
     "form_p": "Este formulário envia um simples pedido, sem pagamento: indique as datas e o número de pessoas; respondemos em 48 h e a reserva é concluída connosco, por telefone ou por e-mail. Uma estadia de 2 ou 3 noites é um fim de semana, à tarifa de fim de semana indicada acima (chegada à sexta-feira ou ao sábado para 2 noites, à sexta-feira para 3 noites); durante a semana, a estadia mínima é de 4 noites. Se chegar em menos de 48 h, telefone-nos diretamente.",
+    "call_h": "Prefere telefonar-nos?",
     "access_h": "Como chegar ao Domaine du Geisberg",
     "access": [
       "Varsberg fica entre Saint-Avold e Creutzwald, a 40 minutos de Metz e 30 minutos de Saarbrücken.",
