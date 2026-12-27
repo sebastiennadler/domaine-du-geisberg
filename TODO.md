@@ -45,7 +45,7 @@ Règles et décisions : `CLAUDE.md`. Plan complet : `docs/PLAN-DU-SITE.md`.
 - [x] Traductions des 6 langues faites et relues ; test « aucune clé ne retombe sur le français ».
 - [x] Modes clair et sombre vérifiés page par page (test de contraste ≥ 4,5:1).
 - [x] 543 tests verts, balayage sans débordement, mise en ligne sur GitHub. Pas de mail à Marc.
-- [ ] Photos envoyées par Marc (séjour, façade en été) : à intégrer quand elles arrivent.
+- [x] Photos reçues le 27/12 (nuit) et intégrées : deux chambres, le coin salon, la douche (deux vues), le jardin au printemps, la forêt à l'automne. Reste souhaitée : une façade en été.
 - [ ] Vérifier les effets du bandeau (zoom, inclinaison, parallaxe) sur un vrai écran ; garder ou non
       l'inclinaison (`hero_tilt` dans `shared.json`, une ligne).
 
@@ -97,7 +97,7 @@ Sans clé, la ligne va dans la vue d'ensemble de l'accueil.
 
 - [ ] {hero} Le bandeau commence par votre photo (7 s) avec « Agnès et Marc vous accueillent » (fait le 22/10), puis la maison depuis la prairie, les chevaux au soir, le coucher de soleil avec l'accroche des gîtes. Cet ordre vous convient-il ? Avez-vous une photo récente de la façade en été ?
 - [x] {facts} Le site affiche « de 1 à 4 personnes » ; la fiche dit, avec la formule de Marc du 27/12 : « Une chauffeuse est transformable en lit de 90 cm dans le séjour ».
-- [ ] {gites} 7 photos communes aux deux gîtes (la « chambre à deux lits » a été retirée le 27/12, à la demande de Marc). Manque une photo récente du séjour ; les photos envoyées le 18/10 sont-elles toutes intégrées ?
+- [ ] {gites} 13 photos communes aux deux gîtes depuis le 27/12 (nuit) : deux chambres à deux lits (nouvelle literie), le séjour (trois vues), la cuisine, la salle d'eau (quatre vues), le jardin au printemps et la terrasse le soir. Deux anciennes photos font double emploi (l'ancienne chambre, l'ancienne vue de la salle d'eau) : à retirer ? Les photos envoyées le 18/10 sont-elles toutes intégrées ?
 - [ ] {fiche} Fiche de l'essentiel : vérifiez chaque ligne (induction, Wi-Fi fibre, horaires 16 h / 10 h, 2 animaux maximum, boulangerie 300 m, restaurant 1 km, supérette 3 km).
 - [ ] {review} Quel avis mettre en avant sur l'accueil (parmi les six de la page Avis) ? Celui de Nicolas est affiché en attendant.
 - [ ] {hosts} Votre texte « Depuis 2007 » est en place avec la photo d'Agnès, Marc et Urielle. Coordonnées affichées : Marc 07 89 56 74 91, Agnès 06 73 42 05 89, gitevarsberg@hotmail.com — à vérifier.
@@ -115,7 +115,7 @@ Sans clé, la ligne va dans la vue d'ensemble de l'accueil.
 - [ ] {legal} Qui a créé le logo (Synchro, 2014 ?) pour le créditer dans les mentions légales ? Forme juridique à préciser (le SIRET 478 447 790 00013 et le code APE 5520Z sont affichés depuis le 27/12). L'hébergeur affiché est DECLIC : ses coordonnées exactes sont à obtenir (voir section 6).
 - [ ] {faq} Page « Questions fréquentes » : 12 réponses écrites d'après vos directives et l'ancien site (animaux, bébés, horaires, caution 300 €, acompte 25 %, Wi-Fi, commerces). À relire et corriger.
 - [ ] {landing} Trois pages de fond pour Google (gîte accessible PMR, lac de Creutzwald, entre Saint-Avold et Sarrebruck), en français, anglais et allemand : à relire ; signalez toute inexactitude (distances, activités, labels).
-- [ ] Photos : une photo du séjour et une de la façade en été seraient bienvenues.
+- [ ] Photos : une photo de la façade en été serait bienvenue (séjour, chambres, douche et jardin reçus le 27/12).
 - [ ] DECLIC : Sébastien n'a pas leur adresse ; il vous a envoyé la liste des points à voir avec votre ami (coordonnées pour les mentions légales, type d'hébergement, accès pour les mises à jour, sauvegarde puis retrait de l'ancien site à la bascule, collaboration possible). À vous de lui écrire à votre façon, avec Sébastien en destinataire direct pour les réponses techniques.
 - [ ] Sécurité de l'ancien site (constaté le 20/10, en lecture seule) : WordPress 5.3 de 2019 avec PHP 7.4 (plus aucun correctif de sécurité depuis novembre 2022), extensions anciennes à failles connues (Slider Revolution 5.4, Contact Form 7 5.1, Photo Gallery 1.5), pas de HTTPS forcé, aucun en-tête de sécurité, Google Analytics sans bandeau de consentement (RGPD). C'est le type de site le plus visé par les piratages automatiques : une raison de plus pour basculer vite, puis de faire retirer l'ancien site de la ligne par DECLIC (en gardant une sauvegarde). Le nouveau site, statique, n'a aucune de ces faiblesses.
 
@@ -207,6 +207,11 @@ Questions en suspens (reprises dans le récapitulatif pour Marc du 27/12) :
 - [x] Sébastien — session Nuitrésa : « pour l'instant tu ne te déconnectes pas » (27/12 soir). Elle reste ouverte
       dans le navigateur intégré de son Mac.
 - [x] Sébastien — nouvelle date de bascule : **on ne précise pas pour l'instant** (27/12 soir).
+- [ ] Sébastien — anciennes photos à retirer, validation demandée le 27/12 (nuit) : « Chambre, lit double ou deux
+      lits séparés » (ancienne literie) et « La salle d'eau, douche à l'italienne » (ancienne vue). Rien n'est retiré
+      d'ici là.
+- [ ] Sébastien — photo de forêt (`arbre.jpg`) : qui l'a prise, et où ? (crédit, légende plus précise).
+- [ ] Sébastien — fiches Nuitrésa : elles gardent leurs 7 photos d'avant ; y mettre aussi les nouvelles ?
 
 ## 4 ter. Document « Reste à faire » remis à Sébastien pour Marc le 27/12 (soir)
 
@@ -263,6 +268,8 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Photos des fiches : les 8 photos des gîtes du site (1200 × 800) ajoutées aux deux fiches le 06/12 (demande
       de Sébastien, pour le formulaire de réservation) ; à faire valider par Marc. Le 27/12 (soir), la photo
       « chambre à deux lits » en a été retirée, comme sur le site (accord de Sébastien) : 7 photos par gîte.
+      Le 27/12 (nuit), le site passe à 13 photos des gîtes : les fiches gardent les 7 d'avant, leur mise à jour
+      est à décider par Sébastien.
 - [ ] **Règle week-end** : Marc veut que 2 et 3 nuits ne soient possibles qu'avec une arrivée le vendredi (ou le samedi pour 2 nuits, celles du samedi et du dimanche : règle fixée par Sébastien dans la nuit du 27/12), 4 nuits
       minimum sinon, et demande que Nuitrésa adapte son logiciel (27/12). **Limites de Nuitrésa relevées le 27/12**
       (fiche d'un gîte et centre d'aide du compte) : un seul minimum de nuits par gîte ; « Arrivée possible… » se
@@ -486,3 +493,6 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       accueil : fenêtre « Votre demande est bien envoyée » pour le retour du formulaire Nuitrésa, dans les 7 langues.
 - [x] 27/12 (nuit) — Mentions légales : code APE 5520Z ajouté à côté du SIRET (« Éditeur du site », 7 langues) ;
       valeurs de référence dans `shared.json`, test ; question 20 du document pour Marc mise à jour.
+- [x] 27/12 (nuit) — Nouvelles photos en ligne (dix fichiers reçus) : galerie des gîtes 13 photos, diaporama 22,
+      alentours 6 (la forêt à l'automne), douche et barres d'appui sur la page « gîte accessible PMR » ; deux
+      photos déjà en ligne remplacées par leurs versions plus grandes. Aucune ancienne photo retirée.

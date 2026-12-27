@@ -61,12 +61,30 @@
   ]
  },
  {
+  "id": "gites/chambre-lits-jumeaux",
+  "src": "chambre-lits-jumeaux.jpg"
+ },
+ {
+  "id": "gites/chambre-seconde",
+  "src": "chambre-seconde.jpg"
+ },
+ {
   "id": "gites/chambre-lit-double",
   "src": "chambre-lit-double.jpeg"
  },
  {
   "id": "gites/sejour-vue-terrasse",
-  "src": "sejour-vue-terrasse.webp"
+  "src": "sejour-vue-terrasse.jpg"
+ },
+ {
+  "id": "gites/sejour-salon",
+  "src": "sejour-salon.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.84
+  ]
  },
  {
   "id": "gites/sejour-table",
@@ -77,12 +95,41 @@
   "src": "cuisine.webp"
  },
  {
+  "id": "gites/douche-barres-appui",
+  "src": "douche-barres-appui.jpg",
+  "widths": [
+   1200,
+   600
+  ],
+  "pos": "50% 62%"
+ },
+ {
+  "id": "gites/douche-italienne",
+  "src": "douche-italienne.jpg",
+  "widths": [
+   1200,
+   600
+  ],
+  "pos": "50% 80%"
+ },
+ {
   "id": "gites/salle-d-eau",
   "src": "salle-d-eau.webp"
  },
  {
   "id": "gites/salle-d-eau-pmr",
-  "src": "salle-d-eau-pmr.webp"
+  "src": "salle-d-eau-pmr.jpg"
+ },
+ {
+  "id": "gites/terrasse-printemps",
+  "src": "terrasse-printemps.jpg",
+  "crop": [
+   0.29,
+   0.07,
+   1,
+   0.9
+  ],
+  "quality": 66
  },
  {
   "id": "gites/terrasse-soir",
@@ -126,5 +173,10 @@
  {
   "id": "autour/chemin-hiver",
   "src": "autour-chemin-hiver.jpg"
+ },
+ {
+  "id": "autour/foret-automne",
+  "src": "foret-automne.jpg",
+  "quality": 66
  }
 ]

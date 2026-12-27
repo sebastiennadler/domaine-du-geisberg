@@ -18,6 +18,8 @@
     <div>
       <div class="frame" style="aspect-ratio:4/3">{{ pic(l.photo2, l.photo2_alt, '(min-width: 860px) 540px, 100vw') }}</div>
       <dl class="fiche" style="margin-top:18px">{% for k, v in l.facts %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
+      {# Photo complémentaire propre à une page (shared.json → landing_photo3) : la douche et ses barres d'appui sur la page PMR. #}
+      {% set photo3 = s.landing_photo3.get(page) %}{% if photo3 %}<div class="frame" style="margin-top:18px">{{ pic(photo3, t.gites.captions[s.gites.index(photo3)], '(min-width: 860px) 540px, 100vw') }}</div>{% endif %}
     </div>
   </div>
 </section>

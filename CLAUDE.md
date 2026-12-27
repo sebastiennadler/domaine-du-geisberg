@@ -372,6 +372,21 @@ sont des interprétations en attente de validation.
   récentes (à abonder). **Retirées le 27/12 (Marc)** : « Chambre à deux lits » (galerie des gîtes et
   diaporama, soit 7 et 16 photos) et « La grotte de Lourdes de Varsberg » (galerie des alentours ; son crédit
   est retiré des mentions légales). L'original de la première reste dans `assets/photos-sources/`.
+- **Nouvelles photos du 27/12 (nuit ; Sébastien : « mets ces nouvelles photos sur le site aux bons
+  emplacements, en reconnaissant bien de quoi il s'agit »)** : dix fichiers reçus, soit sept photos nouvelles,
+  deux déjà en ligne et un doublon. **Galerie des gîtes** (accueil) et diaporama : deux chambres à deux lits
+  (nouvelle literie), le coin salon et son téléviseur, deux vues de la douche à l'italienne avec ses barres
+  d'appui, le jardin au printemps (salon de jardin et barbecue). **Galerie des alentours** : la forêt à
+  l'automne. **Page « gîte accessible PMR »** : la douche et ses barres d'appui (`shared.json` →
+  `landing_photo3`). « Le séjour, ouvert sur la terrasse » et « Salle d'eau accessible » étaient déjà en ligne :
+  leurs fichiers sont remplacés par les versions reçues, plus grandes, au même rendu. IMG_2828, reçue deux fois,
+  n'est utilisée qu'une fois. Recadrages : salon (premier plan flou), jardin (porte, extincteur et dessous du
+  balcon hors champ). Soit **13 photos des gîtes, 22 au diaporama, 6 aux alentours**.
+  **Aucune ancienne photo n'est retirée sans la validation de Sébastien** (« demande-moi tout de même en
+  validation ce que tu peux supprimer ») : proposées le 27/12, en attente de sa réponse — l'ancienne chambre
+  (« Chambre, lit double ou deux lits séparés ») et l'ancienne vue de la salle d'eau (« La salle d'eau, douche
+  à l'italienne »). Les fiches Nuitrésa gardent leurs 7 photos : rien n'y est changé sans son accord.
+  **[À CONFIRMER : l'auteur et le lieu de la photo de forêt, `arbre.jpg`]**
 - **Ne pas modifier l'itinéraire pour aller à Varsberg** (Sébastien, 27/12) ; la ligne « Gîtes ruraux ·
   Varsberg · Moselle » reste telle quelle (« surtout pas Walsberg »).
 - **Bandeau d'accueil** (Sébastien, 20/10) : d'abord **7 secondes fixes** (4 + 3, Sébastien 22/10) sur la photo d'Agnès, Marc et
