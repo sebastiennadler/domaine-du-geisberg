@@ -141,19 +141,24 @@ Questions en suspens (reprises dans le récapitulatif pour Marc du 27/12) :
 
 - [ ] Marc — enfants : au-delà de 5 personnes dans un gîte (par exemple 2 adultes et 4 enfants), accepte-t-il ?
       Si oui, jusqu'à combien ? Nuitrésa compte les enfants de 2 à 17 ans dans la capacité (1 à 5).
-- [ ] Marc — en attendant la réponse de Nuitrésa sur la règle week-end : garder 2 nuits minimum et refuser
-      lui-même les demandes hors règle ?
+- [ ] Marc — **formule décidée par Sébastien le 27/12** : réservation en ligne à partir de 5 nuits (validée par
+      lui ou Agnès sous 48 h) ; week-ends (2 ou 3 nuits) et séjours de 4 nuits par téléphone ou par e-mail, saisis
+      à la main dans Nuitrésa ; dernière minute (arrivée dans moins de 48 h) par téléphone seulement. Lui
+      convient-elle ? (Elle remplace la question « garder 2 nuits minimum et refuser lui-même les demandes hors
+      règle ».)
 - [ ] Marc — contrat : valider le texte exact des passages sur le solde ; fournir le passage Covid s'il l'a ;
       CGV § 4 bis (un appel téléphonique avant toute réservation en ligne) : à garder ? CGV § 19 (caution versée
       à l'arrivée) : à adapter à l'empreinte bancaire ?
 - [ ] Marc — caution : la formule du site (« peut être demandée, par empreinte bancaire ») lui convient-elle ?
 - [ ] Marc — photos du formulaire (point 8) ; taxe de séjour : le tarif 2027 est-il toujours de 1,50 € ?
 - [ ] Marc et Sébastien — compte Stripe (pièce d'identité, RIB) : quand ? Sans lui, ni carte ni empreinte.
-- [ ] Sébastien et Marc — **acompte après la validation** : Sébastien veut que le voyageur ne puisse payer
-      qu'après l'accord d'un propriétaire, sans remboursement à faire (27/12) ; Marc a répondu « paiement en ligne
-      de l'acompte ». Nuitrésa ne fait payer l'acompte par carte que sur le formulaire, avant la validation (§ 5).
-      À choisir : acompte par virement, chèque ou chèques-vacances (carte pour le solde et la caution), ou demande
-      à Nuitrésa d'un lien de paiement de l'acompte après l'acceptation.
+- [ ] Sébastien et Marc — **paiement en ligne de l'acompte** : Nuitrésa ne fait payer par carte que sur le
+      formulaire, au moment de la demande et pour toutes les durées (§ 5). Formule retenue le 27/12 : le
+      formulaire est limité aux séjours de 5 nuits et plus ; une fois Stripe relié, l'acompte de ces séjours
+      pourra être payé en ligne, la réservation restant à valider sous 48 h (un refus impose un remboursement).
+      À confirmer au branchement de Stripe.
+- [ ] Sébastien — durée maximale : la grille de Nuitrésa s'arrête à 30 nuits ; plafonner les séjours à 30 nuits
+      (aujourd'hui « pas de limitation ») ?
 - [ ] Sébastien — qui écrit à l'assistance Nuitrésa pour la règle week-end : Marc (avec les points à aborder)
       ou lui ?
 - [ ] Sébastien — session Nuitrésa : rester connecté sur son poste, ou se déconnecter en fin de session (règle
@@ -168,7 +173,23 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Capacité de chaque gîte : mini 1, maxi 5 (fait par Claude le 06/12, accord de Sébastien).
 - [x] Bébés : 10 par gîte (le maximum de Nuitrésa, qui n'a pas de choix « illimité »), en supplément de la
       capacité — Marc ne veut pas de limite (27/12 ; c'était 3 depuis le 06/12).
-- [x] Nuits minimum = 2 (06/12).
+- [x] Nuits minimum = 5 sur les deux gîtes (27/12, Sébastien ; c'était 2 depuis le 06/12) : le formulaire
+      n'accepte que les séjours de 5 nuits et plus ; week-ends et séjours de 4 nuits hors formulaire, saisis à la
+      main par Marc ou Agnès.
+- [ ] À vérifier par un essai (Sébastien ou Marc) : Nuitrésa calcule-t-il le prix d'un séjour saisi à la main en
+      dessous du minimum de 5 nuits ? (L'aide « Pourquoi le prix des nuitées reste-t-il à zéro ? » cite les durées
+      minimale et maximale ; sinon, prix à saisir à la main avec « Modification manuelle ».)
+- [x] Réservation tardive : « La veille, jusqu'à 1h00 » sur les deux gîtes (27/12, Sébastien ; c'était « le jour J,
+      jusqu'à 21h00 » depuis le 18/10). C'est le choix le plus strict de Nuitrésa : une demande reste possible
+      jusqu'à environ 39 h avant une arrivée à 16 h, pas 48 h → demande au concepteur : un choix « 2 jours avant ».
+      Les réservations de dernière minute se font par téléphone (le site le dit).
+- [x] Grille n° 1 : 5, 6 ou 7 nuits 420 €, puis 60 € par nuit (déjà en place jusqu'à 16 nuits) ; cases de 17 à
+      30 nuits remplies le 27/12 sur les deux gîtes (1 020 € … 1 800 €). Cases de 1 à 4 nuits inchangées (300,
+      300, 350, 300 €), utiles aux séjours saisis à la main.
+- [ ] Au-delà de 30 nuits, la grille n'a pas de case : plafonner « Nombre de nuits maximum par location » à 30 ?
+      (question à Sébastien, § 4 bis). Grille n° 2 (sans dates de validité, anciens prix : 3 et 5 nuits 300 €,
+      6 nuits 360 €, 17 à 30 nuits à 0 €) : non touchée ; à aligner ou à neutraliser si Nuitrésa s'en sert hors
+      des dates de la grille n° 1 (non vérifié).
 - [x] Caution : 300 € sur les deux fiches (06/12). Empreinte bancaire : seulement avec Stripe (ci-dessous).
 - [x] Descriptifs : Gîte 1 « De 1 à 4 personnes » (capacité affichée voulue par Marc) ; Gîte 2 : la ligne
       « Gîte 1 » en tête est retirée (06/12).
@@ -187,18 +208,24 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       minimum, arrivée tous les jours, Marc filtre. Le prix ne dépend que du nombre de nuits : d'après les
       réglages, 2 nuits du mardi au jeudi passent à 300 € et 4 nuits du vendredi au mardi coûtent 300 €, moins que
       le week-end de 3 nuits à 350 € ; seule la validation par Marc ou Agnès fait respecter la règle.
+      **Contournement retenu le 27/12** : minimum de 5 nuits sur le formulaire (prix identique quel que soit le
+      jour), week-ends et 4 nuits hors formulaire ; la demande au concepteur reste utile pour rouvrir un jour les
+      courts séjours en ligne.
 - [x] **Validation de chaque réservation par un propriétaire** (Sébastien, 27/12) : Configuration → Établissement
       → Comptabilité, « Après paiement, enregistrer la réservation… » = « Une nouvelle demande à accepter »
       (c'était « Validée et acceptée ») ; fait par Claude le 27/12, seul champ modifié. Sans paiement en ligne,
       une demande du formulaire arrive de toute façon dans « Nouvelles demandes ».
-- [ ] **Pas de paiement avant la validation** (Sébastien, 27/12). Relevé le 27/12 : « Activer le paiement pour
-      les… » (acomptes des réservations / réservations / bons et chèques cadeaux) fait payer sur le formulaire, au
-      moment de la demande (aide : « percevoir soit l'acompte, soit la totalité du séjour ») ; rien n'y est coché
-      aujourd'hui → à laisser ainsi, même une fois Stripe relié. Les e-mails types n'ont pas de lien de paiement
-      de l'acompte : seulement `[PAIEMENT_SOLDE_LIEN]` (« Relancer le solde du séjour ») et `[CAUTION_LIEN]`
-      (« Demande de caution bancaire »). → demande au concepteur : un lien de paiement de l'acompte par carte dans
-      l'e-mail « Valider une réservation avec demande d'acompte ». À vérifier une fois Stripe relié (essai par
-      Sébastien ou Marc) : le lien du solde fonctionne-t-il si le paiement n'est pas activé sur le formulaire ?
+- [ ] **Paiement en ligne : seulement pour les séjours de 5 nuits et plus** (Sébastien, 27/12 ; remplace « pas de
+      paiement avant la validation » du même jour). Relevé le 27/12 : « Activer le paiement pour les… » (acomptes
+      des réservations / réservations / bons et chèques cadeaux) fait payer sur le formulaire, au moment de la
+      demande (aide : « percevoir soit l'acompte, soit la totalité du séjour »), sans condition de durée : aucun
+      réglage ne réserve le paiement ou la validation automatique à certains séjours, d'où le minimum de 5 nuits.
+      Rien n'y est coché aujourd'hui. À faire une fois Stripe relié : cocher « Acomptes des réservations »,
+      laisser « Après paiement » sur « Une nouvelle demande à accepter », puis un essai par Sébastien ou Marc.
+      Les e-mails types n'ont pas de lien de paiement de l'acompte : seulement `[PAIEMENT_SOLDE_LIEN]` (« Relancer
+      le solde du séjour ») et `[CAUTION_LIEN]` (« Demande de caution bancaire », envoi automatique possible de
+      1 à 7 jours avant l'arrivée). → demandes au concepteur : paiement en ligne réservé aux séjours d'au moins
+      N nuits ; lien de paiement de l'acompte dans l'e-mail « Valider une réservation avec demande d'acompte ».
 - [x] Alertes (relevé le 27/12, Configuration → Établissement → Notifications) : deux canaux, e-mail et
       notification ; pas de SMS. « Nouvelle réservation » : les deux sont activés, l'e-mail part à l'adresse
       principale de l'établissement. « Paiement en ligne reçu » et « Contrat signé » : notification seulement.
@@ -249,8 +276,9 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       moyens acceptés, cautions bancaires désactivées. À faire : (1) Marc ou Sébastien crée un compte Stripe au
       nom des gîtes ; (2) Configuration → Établissement → Comptabilité : service = Stripe, coller la clé secrète
       (par Marc ou Sébastien, jamais par Claude), « Gestion des cautions » = activée ; (3) test depuis la page
-      de test du site (§ 5 bis). Acompte demandé : 25 % (déjà réglé). Depuis le 27/12 : ne pas cocher « Activer le
-      paiement pour les… » pour les réservations (pas de paiement avant la validation, ci-dessus).
+      de test du site (§ 5 bis). Acompte demandé : 25 % (déjà réglé). Depuis le 27/12 : « Activer le
+      paiement pour les… » = « Acomptes des réservations » seulement après cet essai, le formulaire étant limité
+      aux séjours de 5 nuits et plus (ci-dessus).
 - [ ] Identifiants Nuitrésa : ils sont dans le Word de Marc `CONTRIBUTIONS GITE` (dossier Téléchargements du Mac
       de Sébastien, deux copies), **pas** dans `Reponses-de-Marc-nouveau-site.docx` (questionnaire vide).
 - [ ] **Changer le mot de passe Nuitrésa** (Configuration → Mon compte) et le retirer des documents Word : il a
@@ -325,3 +353,8 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       formulaire rouvert sur la page Réservation, bébés à 10 dans Nuitrésa ; récapitulatif pour Marc.
 - [x] 27/12 — Nuitrésa : chaque réservation est validée par un propriétaire (réglage « Après paiement ») ;
       alertes et paiement avant validation vérifiés (§ 5).
+- [x] 27/12 — Formule « en ligne à partir de 5 nuits » : dans Nuitrésa, minimum de 5 nuits, réservation tardive
+      « la veille, jusqu'à 1h00 », grille complétée de 17 à 30 nuits ; sur le site (7 langues), page Réservation
+      et FAQ réécrites (5 nuits et plus en ligne, confirmation sous 48 h, week-ends et 4 nuits par téléphone ou
+      e-mail, dernière minute par téléphone), téléphones au-dessus du formulaire, ligne « nuit supplémentaire :
+      60 € » dans la grille ; 1041 tests.

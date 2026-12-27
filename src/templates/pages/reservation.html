@@ -38,6 +38,8 @@
 <section class="wrap" id="demande" style="padding-top:0"{{ note('widget') }}>
   {% if s.booking_online %}
   <div class="sec-head"><div><h2>{{ r.form_h }}</h2><p class="lead">{{ r.form_p }}</p></div></div>
+  {# Séjours hors formulaire (week-ends, 4 nuits, arrivée dans moins de 48 h) : les téléphones juste sous le texte, avant le formulaire. #}
+  <p class="note form-call" style="margin:0 0 18px"><b>{{ ui.call }}</b> {% for who, tel, href in s.phones %}<a href="tel:{{ href }}">{{ tel }}</a> ({{ who }}){% if not loop.last %} · {% endif %}{% endfor %}</p>
   {# Réservation en ligne : widget Nuitrésa (prestataire de Marc). La clé est publique, le script dessine un cadre (iframe).
      data-nr-aggregate-availability : le calendrier du formulaire colore les dates d'après les deux gîtes (option du générateur Nuitrésa). #}
   <div class="widget">

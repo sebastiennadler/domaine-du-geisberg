@@ -331,10 +331,11 @@
       "we2": "Week-end, 2 nuits — arrivée le vendredi",
       "we3": "Week-end, 3 nuits — du vendredi au lundi",
       "mid4": "4 nuits en semaine — arrivée du dimanche au jeudi",
-      "week": "5, 6 ou 7 nuits"
+      "week": "5, 6 ou 7 nuits",
+      "extra": "Nuit supplémentaire, au-delà de 7 nuits"
     },
     "prices_note": "En semaine, 4 nuits minimum. Acompte de 25 % à la réservation, solde 15 jours avant l'arrivée. Une caution de 300 € peut être demandée, par empreinte bancaire (sans débit). Taxe de séjour en sus. CB, Visa, MasterCard et chèques-vacances ANCV acceptés.",
-    "prices_example": "Exemples : du vendredi au dimanche, 300 € ; du lundi au vendredi, 300 € ; une semaine entière, 420 €.",
+    "prices_example": "Exemples : du vendredi au dimanche, 300 € ; du lundi au vendredi, 300 € ; une semaine entière, 420 € ; dix nuits, 600 €.",
     "included_h": "Inclus dans le prix",
     "included": [
       "Lits faits à l'arrivée, draps fournis",
@@ -348,7 +349,7 @@
       "Taxe de séjour : 1,50 € par adulte et par nuit, ajoutée au total de la réservation"
     ],
     "form_h": "Réserver en ligne",
-    "form_p": "Choisissez vos dates et le nombre de personnes, le formulaire vous propose le ou les gîtes libres ; laissez vos coordonnées, nous confirmons sous 24 h. Pour une simple question, un e-mail ou un coup de fil suffit.",
+    "form_p": "La réservation en ligne est ouverte aux séjours de 5 nuits et plus : choisissez vos dates et le nombre de personnes, le formulaire vous propose le ou les gîtes libres ; laissez vos coordonnées, nous confirmons sous 48 h. Pour un week-end ou un séjour de 4 nuits, contactez-nous par téléphone ou par e-mail. Une réservation de dernière minute (arrivée dans moins de 48 h) reste possible : appelez-nous directement.",
     "access_h": "Venir au Domaine du Geisberg",
     "access": [
       "Varsberg se trouve entre Saint-Avold et Creutzwald, à 40 minutes de Metz et 30 minutes de Sarrebruck.",
@@ -358,7 +359,7 @@
     "gps": "Coordonnées GPS",
     "widget_ko": "Si le formulaire ne s'affiche pas, écrivez-nous à",
     "form_off_h": "Réservation en ligne : bientôt",
-    "form_off_p": "La réservation en ligne ouvrira prochainement. En attendant, consultez les disponibilités ci-dessus et contactez-nous par téléphone ou par e-mail : nous vous répondons sous 24 h.",
+    "form_off_p": "La réservation en ligne ouvrira prochainement. En attendant, consultez les disponibilités ci-dessus et contactez-nous par téléphone ou par e-mail : nous vous répondons sous 48 h.",
     "form_off_mail": "Nous écrire :",
     "form_off_test": "Accès propriétaires (essai)"
   },
@@ -450,7 +451,7 @@
       ],
       [
         "Peut-on réserver pour un week-end ?",
-        "Oui : 2 nuits (du vendredi au dimanche) pour 300 €, ou 3 nuits (du vendredi au lundi) pour 350 €. En semaine, le séjour minimum est de 4 nuits, avec une arrivée du dimanche au jeudi."
+        "Oui : 2 nuits (du vendredi au dimanche) pour 300 €, ou 3 nuits (du vendredi au lundi) pour 350 €. En semaine, le séjour minimum est de 4 nuits, avec une arrivée du dimanche au jeudi. Les week-ends et les séjours de 4 nuits se réservent par téléphone ou par e-mail ; la réservation en ligne commence à 5 nuits."
       ],
       [
         "Que comprend le prix ?",
@@ -458,7 +459,7 @@
       ],
       [
         "Comment réserver et payer ?",
-        "Le formulaire de la page Réservation vous propose le gîte libre à vos dates ; nous confirmons sous 24 h. Un acompte de 25 % valide la réservation ; le solde se règle 15 jours avant l'arrivée. Nous acceptons les cartes bancaires, Visa, MasterCard et les chèques-vacances ANCV. Une caution de 300 € peut être demandée, par empreinte bancaire : la carte est enregistrée, sans être débitée."
+        "À partir de 5 nuits, le formulaire de la page Réservation vous propose le gîte libre à vos dates ; nous confirmons sous 48 h. Pour un week-end ou un séjour de 4 nuits, appelez-nous ou écrivez-nous. Une réservation de dernière minute (arrivée dans moins de 48 h) reste possible en nous appelant directement. Un acompte de 25 % valide la réservation ; le solde se règle 15 jours avant l'arrivée. Nous acceptons les cartes bancaires, Visa, MasterCard et les chèques-vacances ANCV. Une caution de 300 € peut être demandée, par empreinte bancaire : la carte est enregistrée, sans être débitée."
       ],
       [
         "À quelle heure arrive-t-on et repart-on ?",
@@ -512,7 +513,7 @@
         [
           "Réserver en direct",
           [
-            "Les deux gîtes sont identiques : réservez celui qui est libre à vos dates, ou les deux pour une famille nombreuse. Nous répondons sous 24 h et nous nous adaptons volontiers à vos besoins : dites-nous ce qui vous serait utile."
+            "Les deux gîtes sont identiques : réservez celui qui est libre à vos dates, ou les deux pour une famille nombreuse. Nous répondons sous 48 h et nous nous adaptons volontiers à vos besoins : dites-nous ce qui vous serait utile."
           ]
         ]
       ],

@@ -208,12 +208,13 @@ async def main():
             w = await page.locator('.nuit-resa-widget').count()
             if ONLINE:
                 ok(f'{d}réservation : un seul formulaire Nuitrésa, langue {NRL[d]}, estimation globale', w == 1 and await page.get_attribute('.nuit-resa-widget', 'data-nr-lang') == NRL[d] and await page.get_attribute('.nuit-resa-widget', 'data-nr-aggregate-availability') == '1')
+                ok(f'{d}réservation : téléphones au-dessus du formulaire (séjours hors formulaire)', await page.locator('#demande .form-call a[href^="tel:"]').count() >= 1)
             else:  # réservation en ligne fermée (shared.json → booking_online: false) : ni formulaire ni chargeur, un message et les coordonnées
                 loader = await page.locator('script[src*="nuit-resa-widget"]').count()
                 ok(f'{d}réservation fermée : aucun formulaire Nuitrésa ni son script', w == 0 and loader == 0)
                 ok(f'{d}réservation fermée : message, téléphones et e-mail', await page.locator('#demande h2').count() == 1 and await page.locator('#demande .booking-off a[href^="tel:"]').count() >= 1 and await page.locator('#demande .booking-off a[href^="mailto:"]').count() == 1)
             prices = await page.evaluate("[...document.querySelectorAll('#tarifs .prices b')].map(b=>b.textContent)")
-            ok(f'{d}réservation : grille 300 / 350 / 300 / 420 €', prices == ['300 €', '350 €', '300 €', '420 €'], json.dumps(prices))
+            ok(f'{d}réservation : grille 300 / 350 / 300 / 420 €, puis 60 € par nuit supplémentaire', prices == ['300 €', '350 €', '300 €', '420 €', '60 €'], json.dumps(prices))
             ok(f'{d}réservation : inclus (4) et non fourni (2)', await page.locator('.incl .list:not(.minus) li').count() == 4 and await page.locator('.incl .list.minus li').count() == 2)
             ok(f'{d}réservation : ordre des sections', await page.evaluate("[...document.querySelectorAll('main section[id]')].map(s=>s.id)") == ['dispo', 'tarifs', 'demande', 'acces'])
         await page.goto(f'{BASE}/reservation.html', wait_until='domcontentloaded')

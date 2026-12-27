@@ -1545,6 +1545,10 @@ html[data-theme='dark'] .list li::before {
   color: var(--muted);
   margin-top: 12px;
 }
+/* Téléphones au-dessus du formulaire de réservation : un numéro ne se coupe pas en fin de ligne */
+.form-call a {
+  white-space: nowrap;
+}
 .contact-box {
   display: grid;
   gap: 10px;
