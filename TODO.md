@@ -149,6 +149,11 @@ Questions en suspens (reprises dans le récapitulatif pour Marc du 27/12) :
 - [ ] Marc — caution : la formule du site (« peut être demandée, par empreinte bancaire ») lui convient-elle ?
 - [ ] Marc — photos du formulaire (point 8) ; taxe de séjour : le tarif 2027 est-il toujours de 1,50 € ?
 - [ ] Marc et Sébastien — compte Stripe (pièce d'identité, RIB) : quand ? Sans lui, ni carte ni empreinte.
+- [ ] Sébastien et Marc — **acompte après la validation** : Sébastien veut que le voyageur ne puisse payer
+      qu'après l'accord d'un propriétaire, sans remboursement à faire (27/12) ; Marc a répondu « paiement en ligne
+      de l'acompte ». Nuitrésa ne fait payer l'acompte par carte que sur le formulaire, avant la validation (§ 5).
+      À choisir : acompte par virement, chèque ou chèques-vacances (carte pour le solde et la caution), ou demande
+      à Nuitrésa d'un lien de paiement de l'acompte après l'acceptation.
 - [ ] Sébastien — qui écrit à l'assistance Nuitrésa pour la règle week-end : Marc (avec les points à aborder)
       ou lui ?
 - [ ] Sébastien — session Nuitrésa : rester connecté sur son poste, ou se déconnecter en fin de session (règle
@@ -179,7 +184,26 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       d'arrivée) ; remises seulement selon le nombre de nuits, une saison ou une période. → demande au concepteur
       (menu Assistance → Nous contacter) : durée minimale selon le jour d'arrivée ; prix selon la durée et le
       jour d'arrivée ; à défaut, une astuce (une « saison » posée sur chaque vendredi ?). En attendant : 2 nuits
-      minimum, arrivée tous les jours, Marc filtre.
+      minimum, arrivée tous les jours, Marc filtre. Le prix ne dépend que du nombre de nuits : d'après les
+      réglages, 2 nuits du mardi au jeudi passent à 300 € et 4 nuits du vendredi au mardi coûtent 300 €, moins que
+      le week-end de 3 nuits à 350 € ; seule la validation par Marc ou Agnès fait respecter la règle.
+- [x] **Validation de chaque réservation par un propriétaire** (Sébastien, 27/12) : Configuration → Établissement
+      → Comptabilité, « Après paiement, enregistrer la réservation… » = « Une nouvelle demande à accepter »
+      (c'était « Validée et acceptée ») ; fait par Claude le 27/12, seul champ modifié. Sans paiement en ligne,
+      une demande du formulaire arrive de toute façon dans « Nouvelles demandes ».
+- [ ] **Pas de paiement avant la validation** (Sébastien, 27/12). Relevé le 27/12 : « Activer le paiement pour
+      les… » (acomptes des réservations / réservations / bons et chèques cadeaux) fait payer sur le formulaire, au
+      moment de la demande (aide : « percevoir soit l'acompte, soit la totalité du séjour ») ; rien n'y est coché
+      aujourd'hui → à laisser ainsi, même une fois Stripe relié. Les e-mails types n'ont pas de lien de paiement
+      de l'acompte : seulement `[PAIEMENT_SOLDE_LIEN]` (« Relancer le solde du séjour ») et `[CAUTION_LIEN]`
+      (« Demande de caution bancaire »). → demande au concepteur : un lien de paiement de l'acompte par carte dans
+      l'e-mail « Valider une réservation avec demande d'acompte ». À vérifier une fois Stripe relié (essai par
+      Sébastien ou Marc) : le lien du solde fonctionne-t-il si le paiement n'est pas activé sur le formulaire ?
+- [x] Alertes (relevé le 27/12, Configuration → Établissement → Notifications) : deux canaux, e-mail et
+      notification ; pas de SMS. « Nouvelle réservation » : les deux sont activés, l'e-mail part à l'adresse
+      principale de l'établissement. « Paiement en ligne reçu » et « Contrat signé » : notification seulement.
+      Chaque utilisateur active les notifications sur son appareil (Mon compte → Mes notifications) : un appareil
+      actif pour le compte de Marc ; celui d'Agnès est à vérifier depuis son propre compte.
 - [ ] Autres limites de Nuitrésa relevées le 27/12 : bébés de 0 à 10 (pas d'« illimité ») ; enfants de 2 à 17 ans
       comptés dans la capacité ; acompte et caution réglés par gîte, identiques pour tous les clients du
       formulaire (montants modifiables à la main sur une réservation saisie par Marc) ; caution bancaire avec
@@ -225,7 +249,8 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       moyens acceptés, cautions bancaires désactivées. À faire : (1) Marc ou Sébastien crée un compte Stripe au
       nom des gîtes ; (2) Configuration → Établissement → Comptabilité : service = Stripe, coller la clé secrète
       (par Marc ou Sébastien, jamais par Claude), « Gestion des cautions » = activée ; (3) test depuis la page
-      de test du site (§ 5 bis). Acompte demandé : 25 % (déjà réglé).
+      de test du site (§ 5 bis). Acompte demandé : 25 % (déjà réglé). Depuis le 27/12 : ne pas cocher « Activer le
+      paiement pour les… » pour les réservations (pas de paiement avant la validation, ci-dessus).
 - [ ] Identifiants Nuitrésa : ils sont dans le Word de Marc `CONTRIBUTIONS GITE` (dossier Téléchargements du Mac
       de Sébastien, deux copies), **pas** dans `Reponses-de-Marc-nouveau-site.docx` (questionnaire vide).
 - [ ] **Changer le mot de passe Nuitrésa** (Configuration → Mon compte) et le retirer des documents Word : il a
@@ -298,3 +323,5 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] 06/12 — Réglages Nuitrésa, réservation en ligne fermée, page de test, relecture critique, PDF pour Marc.
 - [x] 27/12 — Réponses de Marc intégrées : textes du site (taxe de séjour, solde, caution) dans les 7 langues,
       formulaire rouvert sur la page Réservation, bébés à 10 dans Nuitrésa ; récapitulatif pour Marc.
+- [x] 27/12 — Nuitrésa : chaque réservation est validée par un propriétaire (réglage « Après paiement ») ;
+      alertes et paiement avant validation vérifiés (§ 5).

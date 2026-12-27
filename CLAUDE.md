@@ -83,6 +83,20 @@ sont des interprétations en attente de validation.
 - **Réglage du 27/12 (accord de Sébastien)** : bébés 3 → 10 sur les deux gîtes, rien d'autre. Le **contrat type**
   n'a pas été touché : ses corrections (solde à 15 jours, passage Covid à remettre, caution, carte bancaire)
   attendent la validation du texte exact par Sébastien et Marc (`TODO.md` § 4 bis).
+- **Chaque réservation est validée par un propriétaire** (Sébastien, 27/12) : aucune réservation n'est acceptée
+  d'office ; toute demande arrive dans « Nouvelles demandes » et c'est Marc ou Agnès qui l'accepte ou la refuse.
+  Réglage fait le 27/12 avec son accord (Configuration → Établissement → Comptabilité) : « Après paiement,
+  enregistrer la réservation… » = « Une nouvelle demande à accepter » (c'était « Validée et acceptée »), rien
+  d'autre. Alertes : « Nouvelle réservation » part par e-mail (adresse principale de l'établissement) et par
+  notification sur les appareils où Nuitrésa est installé ; Nuitrésa n'envoie pas de SMS.
+- **Pas de paiement avant la validation** (Sébastien, 27/12 : pas de paiement suivi d'un remboursement). Dans
+  Nuitrésa, le paiement par carte d'une réservation (« Activer le paiement pour les… » : l'acompte ou la totalité)
+  se fait sur le formulaire, au moment de la demande, donc avant la validation ; aucun lien de paiement de
+  l'acompte n'existe après l'acceptation (seuls existent le lien de paiement du solde et le lien de caution).
+  Conséquence : **ne pas activer le paiement en ligne des réservations sur le formulaire**, même une fois Stripe
+  relié ; l'acompte se règle après l'acceptation (virement, chèque, chèques-vacances). Ceci restreint la réponse
+  de Marc du 27/12 (« paiement en ligne de l'acompte ») **[À CONFIRMER : acompte sans carte, ou demande à
+  Nuitrésa d'un lien de paiement de l'acompte après l'acceptation]**.
 
 ### Sécurité (audit du 20/10, règles permanentes)
 - **Aucun secret dans le dépôt** (public) : ni mot de passe, ni fragment, ni jeton ; les seules valeurs
@@ -205,6 +219,8 @@ sont des interprétations en attente de validation.
   L. 2333-31 du CGCT), d'où « par adulte » **[À CONFIRMER : vérifier que Nuitrésa ne compte que les adultes]**.
 - **Carte bancaire : oui, avec Stripe** (Marc, 27/12 ; compte à créer avec Sébastien). CB, Visa, MasterCard,
   chèques-vacances ANCV. Tant que Stripe n'est pas relié à Nuitrésa, aucun paiement en ligne ne fonctionne.
+  Depuis le 27/12 (Sébastien) : pas de paiement avant la validation (section 2, Nuitrésa) ; la carte servirait
+  donc au solde et à la caution, pas à l'acompte **[À CONFIRMER]**.
 - **Caution : 300 € par empreinte bancaire** (Stripe), **non systématique** (Marc, 27/12). Le site dit « peut
   être demandée » **[À CONFIRMER]**.
 - Le site affiche cette grille ; elle est reportée dans Nuitrésa depuis le 06/12 (prix selon la durée).
@@ -299,5 +315,6 @@ sont des interprétations en attente de validation.
 
 Voir `TODO.md`. Depuis les réponses de Marc du 27/12, restent à trancher (`TODO.md` § 4 bis) : le texte exact
 des corrections du contrat type Nuitrésa, la règle week-end (réponse de Nuitrésa), la limite pour les enfants,
+le règlement de l'acompte après la validation (sans carte, ou lien de paiement à demander à Nuitrésa),
 la création du compte Stripe et la date de bascule (objectif initial : fin décembre 2026). Restent aussi les
 questions à Marc de la section 4 du TODO et le verdict sur l'inclinaison 3D du bandeau.
