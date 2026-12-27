@@ -97,7 +97,7 @@ Sans clé, la ligne va dans la vue d'ensemble de l'accueil.
 
 - [ ] {hero} Le bandeau commence par votre photo (7 s) avec « Agnès et Marc vous accueillent » (fait le 22/10), puis la maison depuis la prairie, les chevaux au soir, le coucher de soleil avec l'accroche des gîtes. Cet ordre vous convient-il ? Avez-vous une photo récente de la façade en été ?
 - [x] {facts} Le site affiche « de 1 à 4 personnes » ; la fiche dit, avec la formule de Marc du 27/12 : « Une chauffeuse est transformable en lit de 90 cm dans le séjour ».
-- [ ] {gites} 13 photos communes aux deux gîtes depuis le 27/12 (nuit) : deux chambres à deux lits (nouvelle literie), le séjour (trois vues), la cuisine, la salle d'eau (quatre vues), le jardin au printemps et la terrasse le soir. Deux anciennes photos font double emploi (l'ancienne chambre, l'ancienne vue de la salle d'eau) : à retirer ? Les photos envoyées le 18/10 sont-elles toutes intégrées ?
+- [ ] {gites} 11 photos communes aux deux gîtes depuis le 27/12 (nuit) : deux chambres à deux lits (nouvelle literie), le séjour (trois vues), la cuisine, la salle d'eau (trois vues), le jardin au printemps et la terrasse le soir. L'ancienne chambre et l'ancienne vue de la salle d'eau, qui faisaient double emploi, sont retirées (Sébastien, 27/12). Les photos envoyées le 18/10 sont-elles toutes intégrées ?
 - [ ] {fiche} Fiche de l'essentiel : vérifiez chaque ligne (induction, Wi-Fi fibre, horaires 16 h / 10 h, 2 animaux maximum, boulangerie 300 m, restaurant 1 km, supérette 3 km).
 - [ ] {review} Quel avis mettre en avant sur l'accueil (parmi les six de la page Avis) ? Celui de Nicolas est affiché en attendant.
 - [ ] {hosts} Votre texte « Depuis 2007 » est en place avec la photo d'Agnès, Marc et Urielle. Coordonnées affichées : Marc 07 89 56 74 91, Agnès 06 73 42 05 89, gitevarsberg@hotmail.com — à vérifier.
@@ -207,9 +207,11 @@ Questions en suspens (reprises dans le récapitulatif pour Marc du 27/12) :
 - [x] Sébastien — session Nuitrésa : « pour l'instant tu ne te déconnectes pas » (27/12 soir). Elle reste ouverte
       dans le navigateur intégré de son Mac.
 - [x] Sébastien — nouvelle date de bascule : **on ne précise pas pour l'instant** (27/12 soir).
-- [ ] Sébastien — anciennes photos à retirer, validation demandée le 27/12 (nuit) : « Chambre, lit double ou deux
-      lits séparés » (ancienne literie) et « La salle d'eau, douche à l'italienne » (ancienne vue). Rien n'est retiré
-      d'ici là.
+- [x] Sébastien — anciennes photos à retirer : **validé le 27/12 (nuit)** (« oui, tu peux retirer les deux photos que
+      tu proposes de retirer »). L'ancienne chambre (ancienne literie) et l'ancienne vue de la salle d'eau (« La
+      salle d'eau, douche à l'italienne ») sont retirées de la galerie des gîtes et du diaporama : 11 et 20 photos.
+      La légende « Chambre, lit double ou deux lits séparés » passe sur la nouvelle photo de chambre ; les
+      originaux restent dans `assets/photos-sources/`.
 - [ ] Sébastien — photo de forêt (`arbre.jpg`) : qui l'a prise, et où ? (crédit, légende plus précise).
 - [ ] Sébastien — fiches Nuitrésa : elles gardent leurs 7 photos d'avant ; y mettre aussi les nouvelles ?
 
@@ -268,8 +270,8 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Photos des fiches : les 8 photos des gîtes du site (1200 × 800) ajoutées aux deux fiches le 06/12 (demande
       de Sébastien, pour le formulaire de réservation) ; à faire valider par Marc. Le 27/12 (soir), la photo
       « chambre à deux lits » en a été retirée, comme sur le site (accord de Sébastien) : 7 photos par gîte.
-      Le 27/12 (nuit), le site passe à 13 photos des gîtes : les fiches gardent les 7 d'avant, leur mise à jour
-      est à décider par Sébastien.
+      Le 27/12 (nuit), le site passe à 11 photos des gîtes (6 nouvelles, 2 anciennes retirées) : les fiches gardent
+      les 7 d'avant, dont ces deux anciennes ; leur mise à jour est à décider par Sébastien.
 - [ ] **Règle week-end** : Marc veut que 2 et 3 nuits ne soient possibles qu'avec une arrivée le vendredi (ou le samedi pour 2 nuits, celles du samedi et du dimanche : règle fixée par Sébastien dans la nuit du 27/12), 4 nuits
       minimum sinon, et demande que Nuitrésa adapte son logiciel (27/12). **Limites de Nuitrésa relevées le 27/12**
       (fiche d'un gîte et centre d'aide du compte) : un seul minimum de nuits par gîte ; « Arrivée possible… » se
@@ -495,4 +497,6 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       valeurs de référence dans `shared.json`, test ; question 20 du document pour Marc mise à jour.
 - [x] 27/12 (nuit) — Nouvelles photos en ligne (dix fichiers reçus) : galerie des gîtes 13 photos, diaporama 22,
       alentours 6 (la forêt à l'automne), douche et barres d'appui sur la page « gîte accessible PMR » ; deux
-      photos déjà en ligne remplacées par leurs versions plus grandes. Aucune ancienne photo retirée.
+      photos déjà en ligne remplacées par leurs versions plus grandes. Puis, avec l'accord de Sébastien, deux
+      anciennes photos retirées (ancienne chambre, ancienne vue de la salle d'eau) : 11 photos des gîtes, 20 au
+      diaporama.

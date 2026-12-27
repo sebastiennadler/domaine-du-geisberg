@@ -69,10 +69,6 @@
   "src": "chambre-seconde.jpg"
  },
  {
-  "id": "gites/chambre-lit-double",
-  "src": "chambre-lit-double.jpeg"
- },
- {
   "id": "gites/sejour-vue-terrasse",
   "src": "sejour-vue-terrasse.jpg"
  },
@@ -111,10 +107,6 @@
    600
   ],
   "pos": "50% 80%"
- },
- {
-  "id": "gites/salle-d-eau",
-  "src": "salle-d-eau.webp"
  },
  {
   "id": "gites/salle-d-eau-pmr",

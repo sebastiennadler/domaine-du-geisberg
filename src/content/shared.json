@@ -347,14 +347,12 @@
   "gites": [
     "gites/chambre-lits-jumeaux",
     "gites/chambre-seconde",
-    "gites/chambre-lit-double",
     "gites/sejour-vue-terrasse",
     "gites/sejour-salon",
     "gites/sejour-table",
     "gites/cuisine",
     "gites/douche-barres-appui",
     "gites/douche-italienne",
-    "gites/salle-d-eau",
     "gites/salle-d-eau-pmr",
     "gites/terrasse-printemps",
     "gites/terrasse-soir"

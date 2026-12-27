@@ -381,11 +381,14 @@ sont des interprétations en attente de validation.
   `landing_photo3`). « Le séjour, ouvert sur la terrasse » et « Salle d'eau accessible » étaient déjà en ligne :
   leurs fichiers sont remplacés par les versions reçues, plus grandes, au même rendu. IMG_2828, reçue deux fois,
   n'est utilisée qu'une fois. Recadrages : salon (premier plan flou), jardin (porte, extincteur et dessous du
-  balcon hors champ). Soit **13 photos des gîtes, 22 au diaporama, 6 aux alentours**.
+  balcon hors champ).
   **Aucune ancienne photo n'est retirée sans la validation de Sébastien** (« demande-moi tout de même en
-  validation ce que tu peux supprimer ») : proposées le 27/12, en attente de sa réponse — l'ancienne chambre
-  (« Chambre, lit double ou deux lits séparés ») et l'ancienne vue de la salle d'eau (« La salle d'eau, douche
-  à l'italienne »). Les fiches Nuitrésa gardent leurs 7 photos : rien n'y est changé sans son accord.
+  validation ce que tu peux supprimer »). Deux retraits proposés puis **validés par lui le 27/12 (nuit : « oui,
+  tu peux retirer les deux photos que tu proposes de retirer »)** et faits : l'ancienne chambre (ancienne
+  literie) et l'ancienne vue de la salle d'eau (« La salle d'eau, douche à l'italienne »). La légende
+  « Chambre, lit double ou deux lits séparés » passe sur la nouvelle photo de chambre. Soit **11 photos des
+  gîtes, 20 au diaporama, 6 aux alentours** ; les originaux retirés restent dans `assets/photos-sources/`.
+  Les fiches Nuitrésa gardent leurs 7 photos d'avant : rien n'y est changé sans son accord.
   **[À CONFIRMER : l'auteur et le lieu de la photo de forêt, `arbre.jpg`]**
 - **Ne pas modifier l'itinéraire pour aller à Varsberg** (Sébastien, 27/12) ; la ligne « Gîtes ruraux ·
   Varsberg · Moselle » reste telle quelle (« surtout pas Walsberg »).
