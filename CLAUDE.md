@@ -77,7 +77,9 @@ sont des interprétations en attente de validation.
 - Le **mot de passe** Nuitrésa ne doit apparaître nulle part (notes, dépôt, docs, messages, **tests**) — pas
   même un fragment : un test en contenait un du 18 au 20/10 (dépôt public, historique conservé), d'où le
   changement de mot de passe rendu obligatoire pour Marc (`TODO.md` § 5). Se déconnecter de Nuitrésa en fin
-  de session.
+  de session — **sauf décision contraire de Sébastien : le 27/12 (soir), « pour l'instant tu ne te déconnectes
+  pas de Nuitrésa »** (la session reste ouverte dans le navigateur intégré de son Mac, il n'a plus le mot de
+  passe sous la main). Ne pas se déconnecter tant qu'il ne le demande pas.
 - Le formulaire Nuitrésa est un cadre d'un autre domaine : le site ne peut pas filtrer ses champs (personnes,
   bébés). Les plafonds viennent des fiches de Marc : **1 à 5 personnes** par gîte (enfants de 2 à 17 ans
   compris) ; bébés : **pas de limite voulue par Marc** (27/12) — Nuitrésa n'a pas de choix « illimité », son
@@ -179,6 +181,10 @@ sont des interprétations en attente de validation.
   de fond (FR/EN/DE), 404, sitemap multilingue.
 - Mettre en avant les failles de l'ancien site dans les notes pour Marc, si elles sont plus critiques que
   celles du nouveau — pour accélérer la bascule (Sébastien, 20/10).
+- **Documents pour Marc** : en Word (il les remplit à l'écran) avec une copie PDF, au ton de Sébastien
+  (« Papa », tutoiement, « Biz »), pédagogiques, avec l'adresse complète du site, des cases à cocher et des
+  lignes à compléter ; **ne pas y parler du mot de passe Nuitrésa** (Sébastien, 06/12). Dernier en date :
+  « Reste à faire » du 27/12 (22 questions, voir `TODO.md` § 4 ter).
 - **Remarques de Marc : vérifier sur la version française.** Le 27/12, une partie de ses remarques venait de
   la version allemande du site, retraduite en français par son navigateur (« Walsberg », « Saint-Avorde »,
   « manoir », « VTT disponibles à la location », « cuisine connectée »…) : ces mots n'existent pas dans la

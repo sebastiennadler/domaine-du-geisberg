@@ -187,9 +187,27 @@ Questions en suspens (reprises dans le récapitulatif pour Marc du 27/12) :
 - [x] Sébastien — durée maximale : **ne rien plafonner dans Nuitrésa** (27/12 soir).
 - [ ] Sébastien — qui écrit à l'assistance Nuitrésa pour la règle week-end : Marc (avec les points à aborder)
       ou lui ?
-- [ ] Sébastien — session Nuitrésa : rester connecté sur son poste, ou se déconnecter en fin de session (règle
-      du 20/10) ?
+- [x] Sébastien — session Nuitrésa : « pour l'instant tu ne te déconnectes pas » (27/12 soir). Elle reste ouverte
+      dans le navigateur intégré de son Mac.
 - [x] Sébastien — nouvelle date de bascule : **on ne précise pas pour l'instant** (27/12 soir).
+
+## 4 ter. Document « Reste à faire » remis à Sébastien pour Marc le 27/12 (soir)
+
+Word à remplir (cases à cocher, lignes à compléter) et copie PDF, 7 pages, signé « Biz, Sébastien ». Il rappelle
+ce qui a changé, ce qu'il reste à faire (relire le site ; dans Nuitrésa : 1 nouvelle demande, 7 acomptes en
+attente, 23 factures à éditer, 3 questionnaires à envoyer ; passage Covid et photos à fournir ; DECLIC) et pose
+22 questions. Il ne parle ni du mot de passe Nuitrésa, ni d'une limite pour les enfants, ni d'une date de bascule.
+
+- [ ] Q1 formule de réservation (simple demande, 48 h, téléphone ou e-mail) · Q2 tarifs du week-end tels qu'affichés ·
+      Q3 moyens de paiement · Q4 taxe de séjour 2027 · Q5 tarifs selon la saison · Q6 clients habituels.
+- [ ] Q7 contrat, solde à 15 jours (trois passages) · Q8 passage Covid · Q9 dépôt de garantie, art. 19 ·
+      Q10 appel avant réservation en ligne, art. 4 bis.
+- [ ] Q11 coordonnées · Q12 fiche « L'essentiel » · Q13 avis mis en avant · Q14 trois distances · Q15 liens
+      touristiques · Q16 labels · Q17 texte « Le domaine » · Q18 vidéos · Q19 photos des fiches Nuitrésa ·
+      Q20 mentions légales (logo, SIRET, forme juridique) · Q21 relectures (FAQ, pages pour Google, bandeau).
+- [ ] Q22 qui écrit à l'assistance Nuitrésa pour la règle du week-end.
+- [ ] À la réception des réponses : les reporter ici, dans `CLAUDE.md`, sur le site et, pour le contrat type,
+      seulement après validation écrite de Sébastien.
 
 ## 5. Nuitrésa
 
