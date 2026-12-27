@@ -287,8 +287,9 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [ ] Taxe de séjour : vérifier que Nuitrésa ne compte que les adultes (les mineurs sont exonérés, art.
       L. 2333-31 du CGCT) — sinon le site et le formulaire divergent.
 - [ ] **Contrat type : ne rien modifier sans validation écrite du texte exact par Sébastien** (27/12 soir).
-      Rien n'y a été changé le 27/12 ; un tableau « texte actuel → texte proposé » est à préparer en lecture
-      seule et à faire valider par Sébastien et Marc.
+      Rien n'y a été changé le 27/12. Le tableau « texte actuel → texte proposé » pour le solde à 15 jours
+      (« Modalités de réservation », CGV § 5 et § 26) a été remis à Sébastien le 27/12 (soir) et repris dans le
+      document pour Marc (§ 4 ter, question 7) : en attente de leur validation.
 - [ ] Contrat type : **Marc veut garder le passage Covid** (27/12 : « le covid est encore présent ») ; il a été
       retiré le 06/12 à la demande de Sébastien (« supprime les mesures covid, ce n'est plus d'actualité ») et
       est donc à remettre, **après validation**. Le texte retiré commençait par « MESURES A ADOPTER EN PERIODE DE
