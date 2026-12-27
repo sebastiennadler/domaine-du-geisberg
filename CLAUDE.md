@@ -119,8 +119,9 @@ sont des interprétations en attente de validation.
   de 30 nuits la grille n'a pas de case, et la durée maximale reste « pas de limitation » : **ne rien
   plafonner dans Nuitrésa** (Sébastien, 27/12 soir).
 - **Ménage dans Nuitrésa** (Sébastien, 27/12 soir : « nettoie, et enlève l'histoire des bons cadeaux ») :
-  « Bon cadeau » est **décoché sur les deux gîtes** depuis le 27/12 ; la grille n° 2 (sans dates, anciens prix)
-  est à nettoyer ; le détail de ce qui a été fait est dans `TODO.md` § 5.
+  « Bon cadeau » est **décoché sur les deux gîtes** depuis le 27/12 ; la grille n° 2 (sans dates, « période
+  inactive », non supprimable) a reçu les prix de la grille n° 1 à la place de ses anciens prix (34 cases, les
+  deux gîtes) : les deux grilles sont identiques. Détail dans `TODO.md` § 5.
 - **Contrat type : ne RIEN y modifier sans validation écrite du texte exact par Sébastien** (27/12 soir :
   « Fais absolument valider pour le contrat type, ne fais rien toi-même surtout sans validation ! Surtout si
   quelque chose a déjà été fait ! » ; ceci remplace son « fais ce qui est défini et au mieux » du même soir).

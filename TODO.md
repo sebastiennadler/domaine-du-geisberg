@@ -209,15 +209,19 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Grille n° 1 : 5, 6 ou 7 nuits 420 €, puis 60 € par nuit (déjà en place jusqu'à 16 nuits) ; cases de 17 à
       30 nuits remplies le 27/12 sur les deux gîtes (1 020 € … 1 800 €). Cases de 1 à 4 nuits inchangées (300,
       300, 350, 300 €), utiles aux séjours saisis à la main.
-- [ ] Au-delà de 30 nuits, la grille n'a pas de case : plafonner « Nombre de nuits maximum par location » à 30 ?
-      (question à Sébastien, § 4 bis). Grille n° 2 (sans dates de validité, anciens prix : 3 et 5 nuits 300 €,
-      6 nuits 360 €, 17 à 30 nuits à 0 €) : non touchée ; à aligner ou à neutraliser si Nuitrésa s'en sert hors
-      des dates de la grille n° 1 (non vérifié).
+- [x] Au-delà de 30 nuits, la grille n'a pas de case : **ne rien plafonner** (Sébastien, 27/12 soir) ; « Nombre de
+      nuits maximum par location » reste « Pas de limitation ».
+- [x] **Grille n° 2 nettoyée le 27/12 (soir)** (Sébastien : « nettoie »). Nuitrésa n'a que deux grilles, fixes ; la
+      n° 2 n'a pas de dates (« Période inactive ») et ne se supprime pas. Ses anciens prix (3 nuits 300 €, 5 nuits
+      300 €, 6 nuits 360 €, 17 à 30 nuits à 0 €) ont été remplacés par ceux de la grille n° 1 sur les deux gîtes :
+      34 cases modifiées, vérifié après rechargement, grille n° 1 et dates inchangées. Les deux grilles sont
+      maintenant identiques ; la n° 2 reste sans dates.
 - [x] Caution : 300 € sur les deux fiches (06/12). Empreinte bancaire : seulement avec Stripe (ci-dessous).
 - [x] Descriptifs : Gîte 1 « De 1 à 4 personnes » (capacité affichée voulue par Marc) ; Gîte 2 : la ligne
       « Gîte 1 » en tête est retirée (06/12).
 - [x] Photos des fiches : les 8 photos des gîtes du site (1200 × 800) ajoutées aux deux fiches le 06/12 (demande
-      de Sébastien, pour le formulaire de réservation) ; à faire valider par Marc.
+      de Sébastien, pour le formulaire de réservation) ; à faire valider par Marc. Le 27/12 (soir), la photo
+      « chambre à deux lits » en a été retirée, comme sur le site (accord de Sébastien) : 7 photos par gîte.
 - [ ] **Règle week-end** : Marc veut que 2 et 3 nuits ne soient possibles qu'avec une arrivée le vendredi (ou le samedi, précision du 27/12 soir), 4 nuits
       minimum sinon, et demande que Nuitrésa adapte son logiciel (27/12). **Limites de Nuitrésa relevées le 27/12**
       (fiche d'un gîte et centre d'aide du compte) : un seul minimum de nuits par gîte ; « Arrivée possible… » se
@@ -289,8 +293,12 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       « 1-5 personnes » accepté ; caution par empreinte bancaire ; 3 nuits en semaine à 350 € → règle week-end.
 - [ ] La page d'essai ne ferme que l'entrée depuis le site : le formulaire reste joignable par son adresse
       publique Nuitrésa (clé publique). Fermeture complète = couper « Réservation » par gîte dans Nuitrésa.
-- [ ] Bons cadeaux Nuitrésa : la fonction ne sera pas utilisée (Sébastien, 06/12). Elle est encore cochée sur
-      les deux gîtes et dans les réglages du formulaire : à décocher sur accord explicite.
+- [x] Bons cadeaux Nuitrésa : la fonction ne sera pas utilisée (Sébastien, 06/12 ; « enlève l'histoire des bons
+      cadeaux », 27/12). « Bon cadeau » est décoché sur les deux gîtes depuis le 27/12 (soir), vérifié après
+      rechargement. Dans Configuration → Établissement, aucun paiement n'est activé pour les « Bons & chèques
+      cadeaux » ; le réglage « Cadeaux proposés sur le formulaire client » n'a pas de choix « aucun » et reste sur
+      « Bons cadeaux séjour uniquement », sans effet puisqu'aucun gîte n'en propose. Les champs « Bon cadeau » du
+      formulaire étaient déjà masqués (06/12).
 - [ ] Suivi des paiements : 8 réservations en « acompte en attente » (dont des séjours terminés), 7 factures
       émises (3 255 € sur 2026), 19 à éditer — à pointer par Marc s'il veut suivre les paiements dans Nuitrésa.
 - [x] **Grille tarifaire alignée sur les directives de Marc du 20/10** (décision de Sébastien le 06/12 : « la
@@ -400,4 +408,5 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] 27/12 (soir) — « En images » et « Le domaine & alentours » réunies : menu à 4 entrées, page à cinq onglets
       avec la visite virtuelle en premier (lancée au clic), bouton « Visite virtuelle 360° » sur l'accueil,
       anciennes adresses redirigées, 7 langues. Dans Nuitrésa : photo « chambre à deux lits » retirée des deux
-      fiches, « Bon cadeau » décoché sur les deux gîtes.
+      fiches, « Bon cadeau » décoché sur les deux gîtes, grille n° 2 alignée sur la n° 1 ; rien n'est plafonné ;
+      contrat type non touché (validation écrite exigée).
