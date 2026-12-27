@@ -116,7 +116,7 @@
       <div class="backdrop" id="backdrop" hidden></div>
       <nav class="nav" id="nav" aria-label="{{ ui.menu }}">
         <div class="nav-top"><b>{{ s.name }}</b><button class="xbtn" id="menu-close" type="button" aria-label="{{ ui.close }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
-        {% for p in ['index','reservation','le-domaine','medias','avis'] %}
+        {% for p in ['index','reservation','le-domaine','avis'] %}
         <a href="{{ p }}.html"{% if p == page %} aria-current="page"{% endif %}>{{ t.nav[p] }}</a>
         {% endfor %}
         <a class="btn btn-p book" href="reservation.html#demande">{{ t.nav.book }}</a>

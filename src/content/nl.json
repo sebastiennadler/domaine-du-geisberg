@@ -5,8 +5,8 @@
       "Twee identieke gîtes van 60 m² in Varsberg (Moezel), aan de bosrand: 1 tot 4 personen, rolstoeltoegankelijk, terras, glasvezel-wifi, huisdieren welkom."
     ],
     "le-domaine": [
-      "Het landgoed en de omgeving – Domaine du Geisberg",
-      "Twee hectare weiland aan de bosrand bij Vogelsgesang, en alles wat er in de buurt te zien is: het meer van Creutzwald, het Warndt-bos, Völklingen, Metz."
+      "Rondleiding, foto's, landgoed en omgeving – Domaine du Geisberg",
+      "Virtuele 360°-rondleiding door de gîtes, foto's en video's van het landgoed, en alles wat er in de buurt te zien is: meer van Creutzwald, Warndt, Völklingen."
     ],
     "reservation": [
       "Beschikbaarheid, prijzen en reserveren – Domaine du Geisberg",
@@ -207,14 +207,23 @@
     "teasers_h": "Verder kijken",
     "domaine_h": "Het landgoed & de omgeving",
     "domaine_p": "Twee hectare weiland aan de bosrand, wandelpaden die bij de tuin beginnen en alles wat er binnen een uur te zien is.",
-    "medias_h": "In beeld",
-    "medias_p": "De diavoorstelling met vogelzang, drie ter plaatse gefilmde video's en de virtuele 360°-rondleiding.",
+    "medias_h": "Rondleiding, foto's en video's",
+    "medias_p": "De 360°-rondleiding door de gîtes, de diavoorstelling met vogelzang en drie ter plaatse gefilmde video's.",
     "more": "Ontdekken",
     "hero_hosts_p": "Sinds 2007, in hun huis aan de bosrand in Varsberg — met Urielle, de hond des huizes."
   },
   "domaine": {
     "h1": "Het landgoed & de omgeving",
-    "lead": "Twee hectare weiland aan de bosrand, op een plek die Vogelsgesang heet, en alles wat er binnen een uur te zien is.",
+    "lead": "De virtuele rondleiding door de gîtes, foto's en video's van het landgoed, en alles wat er binnen een uur te zien is.",
+    "tabs": [
+      "Virtuele rondleiding",
+      "Foto's",
+      "Video's",
+      "Het landgoed",
+      "Omgeving"
+    ],
+    "tour_start": "Virtuele rondleiding starten",
+    "tour_note": "De rondleiding staat op hdmedia.fr en wordt pas geladen wanneer u klikt.",
     "p": [
       "Midden op een groot, groen landgoed van twee hectare aan de bosrand liggen onze twee gîtes op de benedenverdieping van een ruim huis, op een bijzondere plek die „Vogelsgesang“ heet.",
       "Typisch voor het Lotharingse landschap biedt de omgeving weelderige natuur en een prachtig panorama, in een sfeer van rust en sereniteit.",
@@ -412,7 +421,7 @@
     "small_note": "klein formaat",
     "visite_lead": "Loop door de gîtes en over het landgoed alsof u er bent: sleep het beeld, knijp om te zoomen, ga van kamer naar kamer.",
     "visite_fallback": "Verschijnt de rondleiding hier niet,",
-    "visite_open": "open hem dan in een nieuw tabblad"
+    "visite_open": "open hem dan rechtstreeks op hdmedia.fr"
   },
   "notfound": {
     "h1": "Pagina niet gevonden",

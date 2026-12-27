@@ -5,8 +5,8 @@
       "Dos gîtes idénticos de 60 m² en Varsberg (Mosela), junto al bosque: 1 a 4 personas, accesibles, terraza, Wi-Fi de fibra, mascotas bienvenidas. Reserva directa."
     ],
     "le-domaine": [
-      "La finca y los alrededores – Domaine du Geisberg",
-      "Dos hectáreas de prados junto al bosque, en el paraje de Vogelsgesang, y todo lo que hay que ver cerca: lago de Creutzwald, bosque del Warndt, Völklingen, Metz."
+      "Visita virtual, fotos, finca y alrededores – Domaine du Geisberg",
+      "Visita virtual en 360° de los gîtes, fotos y vídeos de la finca, y todo lo que hay que ver cerca: lago de Creutzwald, bosque del Warndt, Völklingen."
     ],
     "reservation": [
       "Disponibilidad, tarifas y reserva – Domaine du Geisberg",
@@ -207,14 +207,23 @@
     "teasers_h": "Para saber más",
     "domaine_h": "La finca y alrededores",
     "domaine_p": "Dos hectáreas de prados junto al bosque, senderos que salen del jardín y todo lo que hay que ver a menos de una hora.",
-    "medias_h": "En imágenes",
-    "medias_p": "El diaporama con canto de pájaros, tres vídeos grabados in situ y la visita virtual en 360°.",
+    "medias_h": "Visita virtual, fotos y vídeos",
+    "medias_p": "La visita en 360° de los gîtes, el diaporama con canto de pájaros y tres vídeos grabados in situ.",
     "more": "Descubrir",
     "hero_hosts_p": "Desde 2007, en su casa junto al bosque, en Varsberg — con Urielle, la perra de la casa."
   },
   "domaine": {
     "h1": "La finca y alrededores",
-    "lead": "Dos hectáreas de prados junto al bosque, en el paraje de Vogelsgesang, y todo lo que hay que ver a menos de una hora.",
+    "lead": "La visita virtual de los gîtes, las fotos y los vídeos de la finca, y todo lo que hay que ver a menos de una hora.",
+    "tabs": [
+      "Visita virtual",
+      "Fotos",
+      "Vídeos",
+      "La finca",
+      "Alrededores"
+    ],
+    "tour_start": "Iniciar la visita virtual",
+    "tour_note": "La visita está alojada en hdmedia.fr: solo se carga cuando hace clic.",
     "p": [
       "Situados en el corazón de una gran finca verde de dos hectáreas junto al bosque, nuestros dos gîtes ocupan la planta baja de una casa espaciosa, en un lugar excepcional llamado «Vogelsgesang», el canto de los pájaros.",
       "Típico de los paisajes de Lorena, el entorno ofrece una naturaleza exuberante y un panorama de gran belleza, en un ambiente de calma y serenidad.",
@@ -412,7 +421,7 @@
     "small_note": "formato pequeño",
     "visite_lead": "Pasee por los gîtes y la finca como si estuviera allí: arrastre la imagen, pellizque para ampliar, pase de una habitación a otra.",
     "visite_fallback": "Si la visita no aparece aquí,",
-    "visite_open": "ábrala en una nueva pestaña"
+    "visite_open": "ábrala directamente en hdmedia.fr"
   },
   "notfound": {
     "h1": "Página no encontrada",

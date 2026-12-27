@@ -369,6 +369,9 @@
         if (on) setPlay(false);
         if (ab.getAttribute('aria-pressed') === 'true') setAudio(false);
       },
+      play: function () {
+        if (!on) setPlay(true);
+      },
       open: function () {
         show(0);
         setPlay(true);
@@ -519,40 +522,71 @@
     if (h > 0 && f && f.classList.contains('nr-cal')) f.style.height = h + 20 + 'px';
   });
 
-  /* ---------- Onglets de la page « En images » ---------- */
-  /* L'ancre choisit l'onglet (#diaporama, #videos, #visite) ; la visite 360° (cadre externe) n'est chargée qu'à l'ouverture
-     de son onglet ; les diaporamas se mettent en pause quand on quitte le leur. */
+  /* ---------- Onglets de la page « Le domaine & alentours » ---------- */
+  /* L'ancre choisit l'onglet : #visite, #diaporama, #videos, #domaine, #alentours, ou l'identifiant d'un élément placé
+     dans un onglet (un site des alentours, par exemple). Dans la page, aucun panneau n'est masqué : c'est ici qu'on masque
+     les autres, pour que tout reste lisible sans JavaScript. Le diaporama se met en pause quand on quitte son onglet et
+     reprend quand on y revient. */
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs [role=tab]')),
     panels = Array.prototype.slice.call(document.querySelectorAll('.panel[role=tabpanel]'));
   if (tabs.length && panels.length) {
-    var openTab = function (id, push) {
-      if (!document.getElementById(id)) id = panels[0].id;
-      tabs.forEach(function (t) {
-        t.setAttribute('aria-selected', t.getAttribute('aria-controls') === id);
-      });
-      panels.forEach(function (p) {
-        p.hidden = p.id !== id;
-      });
-      var f = document.querySelector('#visite iframe');
-      if (id === 'visite' && f && !f.src) f.src = f.getAttribute('data-src');
-      if (id !== 'diaporama' && window.geisbergDiapos)
-        window.geisbergDiapos.forEach(function (d) {
-          d.pause();
+    var tablist = tabs[0].parentNode,
+      // l'élément visé par une ancre et le panneau qui le contient (rien si l'ancre vise autre chose, « #main » par exemple)
+      find = function (id) {
+        var el = id ? document.getElementById(id) : null,
+          panel = el ? el.closest('.panel[role=tabpanel]') : null;
+        return panel ? { el: el, panel: panel } : null;
+      },
+      show = function (panel) {
+        tabs.forEach(function (t) {
+          t.setAttribute('aria-selected', t.getAttribute('aria-controls') === panel.id);
         });
-      if (push) history.replaceState(null, '', '#' + id);
-    };
+        panels.forEach(function (p) {
+          p.hidden = p !== panel;
+        });
+        if (window.geisbergDiapos)
+          window.geisbergDiapos.forEach(function (d) {
+            panel.id === 'diaporama' ? d.play() : d.pause();
+          });
+      },
+      // lien venu d'ailleurs (accueil, bouton d'un autre onglet) : on ouvre l'onglet et on se place sur les onglets,
+      // ou sur l'élément précis demandé à l'intérieur (un site des alentours, par exemple)
+      follow = function () {
+        var to = find(location.hash.slice(1));
+        if (!to) return false;
+        show(to.panel);
+        (to.el === to.panel ? tablist : to.el).scrollIntoView();
+        return true;
+      };
     tabs.forEach(function (t) {
       t.addEventListener('click', function (e) {
         e.preventDefault();
-        openTab(t.getAttribute('aria-controls'), true);
+        show(document.getElementById(t.getAttribute('aria-controls')));
+        history.replaceState(null, '', '#' + t.getAttribute('aria-controls'));
         t.focus();
       });
     });
-    window.addEventListener('hashchange', function () {
-      openTab(location.hash.slice(1), false);
-    });
-    openTab(location.hash.slice(1) || panels[0].id, false);
+    window.addEventListener('hashchange', follow);
+    if (follow())
+      window.addEventListener('load', follow, { once: true }); // le navigateur a pu replacer la page entre-temps
+    else show(panels[0]);
+    panels[0].parentNode.classList.add('ready');
   }
+
+  /* ---------- Visite virtuelle : le cadre hdmedia n'est chargé qu'au clic sur « Lancer la visite » ---------- */
+  /* Sans JavaScript, le bouton reste un lien ordinaire vers la visite. */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tour]'), function (tour) {
+    var start = tour.querySelector('[data-tour-start]'),
+      frame = tour.querySelector('iframe');
+    if (!start || !frame) return;
+    start.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (!frame.getAttribute('src')) frame.src = frame.getAttribute('data-src');
+      frame.hidden = false;
+      tour.classList.add('on');
+      frame.focus();
+    });
+  });
 
   /* ---------- Effets discrets ---------- */
 

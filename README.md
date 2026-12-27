@@ -32,7 +32,7 @@ prestataire de Marc), intégré dans la page Réservation.
 │   │   └── images.json           dimensions et tailles de chaque photo (écrit par photos.py, ne pas éditer)
 │   ├── templates/
 │   │   ├── base.html             squelette commun (head, en-tête, pied de page, notes, scripts)
-│   │   ├── pages/                un gabarit Jinja2 par page (index, reservation, le-domaine, medias, avis, mentions-legales,
+│   │   ├── pages/                un gabarit Jinja2 par page (index, reservation, le-domaine, avis, mentions-legales,
 │   │   │                         questions = FAQ, landing.html = les trois pages de fond, 404.html)
 │   │   └── partials/             morceaux réutilisés (_macros.html : notes ; _diapo.html : diaporama ; _redirect.html)
 │   ├── catalog/                  photos.json, videos.json (catalogues), credits.json, liens-candidats.txt
@@ -168,7 +168,7 @@ navigateurs rechargent toujours la dernière version.
   Les deux renvoient un code d'erreur en cas d'échec (c'est ce qui bloque la publication dans le workflow GitHub).
 - `tests/test_site.py` : tests fonctionnels Playwright (Chromium), réseau externe coupé (≈ 1 000 tests) :
   contenu et traductions, chaque page dans chaque langue (menu, hreflang, CSP, aucun script ni police externe,
-  longueur des titres et descriptions), accueil, réservation, En images, avis, notes, langues, contrastes
+  longueur des titres et descriptions), accueil, réservation, Le domaine & alentours (cinq onglets), avis, notes, langues, contrastes
   clair/sombre, FAQ (données structurées), pages de fond, sitemap, 404, et un audit d'accessibilité
   **axe-core** (WCAG 2.1 A/AA + bonnes pratiques) sur chaque page en clair et en sombre, FR et DE —
   zéro violation exigée (`tests/vendor/axe.min.js`, licence MPL 2.0).

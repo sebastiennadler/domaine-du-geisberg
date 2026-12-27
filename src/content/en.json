@@ -5,8 +5,8 @@
       "Two identical 60 m² gîtes in Varsberg (Moselle), on the edge of the forest: 1 to 4 guests, wheelchair accessible, terrace, fibre Wi-Fi, pets welcome. Book now."
     ],
     "le-domaine": [
-      "The estate and surroundings – Domaine du Geisberg",
-      "Two hectares of meadows on the edge of the forest at Vogelsgesang, and everything to see nearby: Creutzwald lake, the Warndt forest, Völklingen, Metz, the Saar."
+      "Virtual tour, photos, estate and surroundings – Domaine du Geisberg",
+      "360° virtual tour of the gîtes, photos and videos of the estate, and everything to see nearby: Creutzwald lake, the Warndt forest, Völklingen, Metz."
     ],
     "reservation": [
       "Availability, rates and booking – Domaine du Geisberg",
@@ -219,14 +219,23 @@
     "teasers_h": "Going further",
     "domaine_h": "The estate & surroundings",
     "domaine_p": "Two hectares of meadows on the edge of the forest, walking trails that start from the garden, and everything there is to see within an hour.",
-    "medias_h": "In pictures",
-    "medias_p": "The slideshow with birdsong, three videos filmed on site and the 360° virtual tour.",
+    "medias_h": "Virtual tour, photos and videos",
+    "medias_p": "The 360° tour of the gîtes, the slideshow with birdsong and three videos filmed on site.",
     "more": "Discover",
     "hero_hosts_p": "Since 2007, in their house on the edge of the forest in Varsberg — with Urielle, the family dog."
   },
   "domaine": {
     "h1": "The estate & surroundings",
-    "lead": "Two hectares of meadows on the edge of the forest, at a place called Vogelsgesang, and everything there is to see within an hour.",
+    "lead": "The virtual tour of the gîtes, photos and videos of the estate, and everything there is to see within an hour.",
+    "tabs": [
+      "Virtual tour",
+      "Photos",
+      "Videos",
+      "The estate",
+      "Nearby"
+    ],
+    "tour_start": "Start the virtual tour",
+    "tour_note": "The tour is hosted by hdmedia.fr: it only loads when you click.",
     "p": [
       "Set in a vast, green two-hectare estate on the edge of the forest, our two gîtes occupy the lower floor of a spacious house in an exceptional spot known as “Vogelsgesang” — birdsong.",
       "Typical of the Lorraine countryside, the surroundings offer lush nature and a beautiful panorama, in an atmosphere of calm and serenity.",
@@ -424,7 +433,7 @@
     "small_note": "small format",
     "visite_lead": "Walk through the gîtes and the estate as if you were there: drag the picture, pinch to zoom, move from room to room.",
     "visite_fallback": "If the tour does not appear here,",
-    "visite_open": "open it in a new tab"
+    "visite_open": "open it directly on hdmedia.fr"
   },
   "notfound": {
     "h1": "Page not found",

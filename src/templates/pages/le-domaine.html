@@ -1,46 +1,110 @@
 {% extends "base.html" %}
 {% set d = t.domaine %}
+{% set v = t.medias %}
 {% block main %}
-<div class="page-hero">{{ pic('hero/chevaux-soir', '', '100vw', eager=True, cls='bg') }}
-  <div class="wrap"><div class="eyebrow" style="color:#E7C59A">{{ ui.tagline }}</div><h1>{{ d.h1 }}</h1><p class="lead">{{ d.lead }}</p></div>
-</div>
-<section class="wrap" id="domaine">
-  <div class="cols">
-    <div class="frame">{{ pic('domaine/chien-prairie', d.captions[5], '(min-width: 860px) 540px, 100vw') }}</div>
-    <div{{ note('domaine_txt') }}>
-      {% for p in d.p %}<p class="lead" style="max-width:none;margin:0 0 14px">{{ p }}</p>{% endfor %}
-      <div class="cta"><a class="btn btn-g" href="medias.html">{{ t.nav.medias }}</a><a class="btn btn-o" href="#alentours">{{ d.around_h }}</a></div>
-    </div>
-  </div>
-</section>
-<section class="wrap" style="padding-top:0">
-  <div class="sec-head"><h2>{{ d.gallery_h }}</h2></div>
-  <div class="gallery"{{ note('domaine_gal') }}>
-    {% for id in s.domaine %}<a href="{{ src(id) }}" data-cap="{{ d.captions[loop.index0] }}">{{ pic(id, d.captions[loop.index0], '(min-width: 700px) 360px, 45vw') }}</a>{% endfor %}
+{# Une seule page pour « Le domaine & alentours » et l'ancienne page « En images » (Sébastien, 27/12) : cinq onglets, la
+   visite virtuelle en premier. L'onglet ouvert suit l'ancre (#visite, #diaporama, #videos, #domaine, #alentours, ou
+   l'identifiant d'un élément situé dans un onglet). Aucun panneau n'est masqué dans le gabarit : c'est site.js (section
+   « Onglets ») qui masque les autres ; sans JavaScript, les cinq blocs se lisent à la suite et les onglets servent de
+   sommaire. Les textes du diaporama, des vidéos et de la visite restent dans t.medias. #}
+<section class="wrap hub-head">
+  <div class="eyebrow">{{ ui.tagline }}</div>
+  <h1 style="font-size:clamp(30px,5vw,46px)">{{ d.h1 }}</h1>
+  <p class="lead">{{ d.lead }}</p>
+  <div class="tabs" role="tablist" aria-label="{{ ui.tabs }}">
+    {% for id in ['visite', 'diaporama', 'videos', 'domaine', 'alentours'] %}<a role="tab" id="tab-{{ id }}" href="#{{ id }}" aria-controls="{{ id }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ d.tabs[loop.index0] }}</a>{% endfor %}
   </div>
 </section>
 
-<div class="page-hero small" id="alentours">{{ pic('autour/panorama-geisberg', '', '100vw', cls='bg') }}
-  <div class="wrap"><h2>{{ d.around_h }}</h2><p class="lead">{{ d.around_lead }}</p></div>
-</div>
-<section class="wrap">
-  <div class="sec-head"><h2>{{ d.sites_h }}</h2></div>
-  <div class="grid3"{{ note('around') }}>
-    {% for key, km, url in s.sites %}{% set si = d.sites[key] %}
-    <a class="tile" id="{{ key }}" href="{{ url }}">{% if key in s.site_imgs %}<div class="ph">{{ pic(s.site_imgs[key], si[0], "(min-width: 980px) 360px, (min-width: 640px) 50vw, 100vw") }}</div>{% else %}<div class="ph empty">{{ km }}</div>{% endif %}<div class="in"><b>{{ si[0] }}</b><span>{{ si[1] }}</span><br><span class="km">{{ km }}</span></div></a>
-    {% endfor %}
+<div class="tabbed">
+  {# 1. Visite virtuelle à 360° (hdmedia, 2015) : le cadre externe n'est chargé qu'au clic sur « Lancer la visite »
+     (rien n'est demandé à hdmedia.fr avant). Sans JavaScript, le bouton est un simple lien vers la visite. #}
+  <div class="panel" id="visite" role="tabpanel" aria-labelledby="tab-visite">
+    <section class="wrap">
+      <h2>{{ ui.virtual_tour }}</h2>
+      <p class="lead" style="max-width:none;margin-top:8px">{{ v.visite_lead }}</p>
+      <div class="visite" data-tour{{ note('visite') }}>
+        {{ pic('gites/sejour-vue-terrasse', '', '(min-width: 1180px) 1104px, 100vw', cls='poster') }}
+        <a class="tour-start" href="{{ s.virtual_tour_https }}" data-tour-start><span class="tour-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>{{ d.tour_start }}</span></a>
+        <iframe data-src="{{ s.virtual_tour_https }}" title="{{ ui.virtual_tour }}" allowfullscreen allow="fullscreen; gyroscope; accelerometer" hidden></iframe>
+      </div>
+      <p class="note" style="margin-top:14px">{{ d.tour_note }} {{ v.visite_fallback }} <a href="{{ s.virtual_tour_https }}">{{ v.visite_open }}</a></p>
+    </section>
   </div>
-</section>
-<section class="wrap" style="padding-top:0">
-  <h2 style="margin-bottom:18px">{{ d.around_gallery_h }}</h2>
-  <div class="gallery"{{ note('around_gal') }}>{% for id in s.around_gallery %}<a href="{{ src(id) }}" data-cap="{{ d.around_gallery_caps[loop.index0] }}">{{ pic(id, d.around_gallery_caps[loop.index0], "(min-width: 700px) 360px, 45vw") }}</a>{% endfor %}</div>
-</section>
-<section class="wrap" style="padding-top:0">
-  <h2 style="margin-bottom:18px">{{ d.leisure_h }}</h2>
-  <ul class="chips"{{ note('leisure') }}>{% for key, km in s.leisure %}<li>{{ d.leisure[key] }}<small>{{ d.on_site if km == '0' else km }}</small></li>{% endfor %}</ul>
-</section>
-<section class="wrap" style="padding-top:0">
-  <h2 style="margin-bottom:18px"{{ note('links') }}>{{ d.links_h }}</h2>
-  <ul class="chips">{% for name, url in s.links %}<li><a href="{{ url }}">{{ name }}</a></li>{% endfor %}</ul>
-</section>
+
+  {# 2. Photos : le diaporama (même composant que la superposition de l'accueil) #}
+  <div class="panel" id="diaporama" role="tabpanel" aria-labelledby="tab-diaporama">
+    <section class="wrap">
+      <h2>{{ v.tabs[0] }}</h2>
+      <p class="lead" style="max-width:none;margin-top:8px">{{ v.diapo_lead }}</p>
+      {% set note_attr = note('diapo') %}{% include 'partials/_diapo.html' %}
+    </section>
+  </div>
+
+  {# 3. Vidéos #}
+  <div class="panel" id="videos" role="tabpanel" aria-labelledby="tab-videos">
+    <section class="wrap">
+      <h2>{{ v.tabs[1] }}</h2>
+      <p class="lead" style="max-width:none;margin-top:8px">{{ v.videos_lead }}</p>
+      <div class="videos"{{ note('videos') }}>
+        {% for vid in s.videos %}{% set tx = v.clips[loop.index0] %}
+        <figure class="video{{ ' small' if vid.get('small') }}">
+          <video controls preload="none" playsinline poster="{{ src(vid.poster) }}" width="{{ vid.w }}" height="{{ vid.h }}"{% if vid.get('small') %} style="max-width:{{ vid.w * 2 }}px"{% endif %}>
+            <source src="{{ rel }}videos/{{ vid.id }}.mp4" type="video/mp4">
+            <a href="{{ rel }}videos/{{ vid.id }}.mp4">{{ v.download }}</a>
+          </video>
+          <figcaption><b>{{ tx[0] }}</b><span>{{ tx[1] }}</span><small>{{ vid.duration }}{% if vid.get('small') %} · {{ v.small_note }}{% endif %}</small></figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+
+  {# 4. Le domaine : texte et galerie #}
+  <div class="panel" id="domaine" role="tabpanel" aria-labelledby="tab-domaine">
+    <section class="wrap">
+      <h2 style="margin-bottom:22px">{{ d.tabs[3] }}</h2>
+      <div class="cols">
+        <div class="frame">{{ pic('domaine/chien-prairie', d.captions[5], '(min-width: 860px) 540px, 100vw') }}</div>
+        <div{{ note('domaine_txt') }}>
+          {% for p in d.p %}<p class="lead" style="max-width:none;margin:0 0 14px">{{ p }}</p>{% endfor %}
+          <div class="cta"><a class="btn btn-g" href="#diaporama">{{ d.tabs[1] }}</a><a class="btn btn-o" href="#alentours">{{ d.tabs[4] }}</a></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap" style="padding-top:0">
+      <div class="sec-head"><h2>{{ d.gallery_h }}</h2></div>
+      <div class="gallery"{{ note('domaine_gal') }}>
+        {% for id in s.domaine %}<a href="{{ src(id) }}" data-cap="{{ d.captions[loop.index0] }}">{{ pic(id, d.captions[loop.index0], '(min-width: 700px) 360px, 45vw') }}</a>{% endfor %}
+      </div>
+    </section>
+  </div>
+
+  {# 5. Aux alentours : sites à voir, photos, loisirs, liens #}
+  <div class="panel" id="alentours" role="tabpanel" aria-labelledby="tab-alentours">
+    <div class="page-hero small">{{ pic('autour/panorama-geisberg', '', '100vw', cls='bg') }}
+      <div class="wrap"><h2>{{ d.around_h }}</h2><p class="lead">{{ d.around_lead }}</p></div>
+    </div>
+    <section class="wrap">
+      <div class="sec-head"><h2>{{ d.sites_h }}</h2></div>
+      <div class="grid3"{{ note('around') }}>
+        {% for key, km, url in s.sites %}{% set si = d.sites[key] %}
+        <a class="tile" id="{{ key }}" href="{{ url }}">{% if key in s.site_imgs %}<div class="ph">{{ pic(s.site_imgs[key], si[0], "(min-width: 980px) 360px, (min-width: 640px) 50vw, 100vw") }}</div>{% else %}<div class="ph empty">{{ km }}</div>{% endif %}<div class="in"><b>{{ si[0] }}</b><span>{{ si[1] }}</span><br><span class="km">{{ km }}</span></div></a>
+        {% endfor %}
+      </div>
+    </section>
+    <section class="wrap" style="padding-top:0">
+      <h2 style="margin-bottom:18px">{{ d.around_gallery_h }}</h2>
+      <div class="gallery"{{ note('around_gal') }}>{% for id in s.around_gallery %}<a href="{{ src(id) }}" data-cap="{{ d.around_gallery_caps[loop.index0] }}">{{ pic(id, d.around_gallery_caps[loop.index0], "(min-width: 700px) 360px, 45vw") }}</a>{% endfor %}</div>
+    </section>
+    <section class="wrap" style="padding-top:0">
+      <h2 style="margin-bottom:18px">{{ d.leisure_h }}</h2>
+      <ul class="chips"{{ note('leisure') }}>{% for key, km in s.leisure %}<li>{{ d.leisure[key] }}<small>{{ d.on_site if km == '0' else km }}</small></li>{% endfor %}</ul>
+    </section>
+    <section class="wrap" style="padding-top:0">
+      <h2 style="margin-bottom:18px"{{ note('links') }}>{{ d.links_h }}</h2>
+      <ul class="chips">{% for name, url in s.links %}<li><a href="{{ url }}">{{ name }}</a></li>{% endfor %}</ul>
+    </section>
+  </div>
+</div>
 {% endblock %}

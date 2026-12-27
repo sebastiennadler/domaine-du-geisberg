@@ -5,8 +5,8 @@
       "Dois gîtes idênticos de 60 m² em Varsberg (Mosela), à beira da floresta: 1 a 4 pessoas, acessíveis, terraço, Wi-Fi de fibra, animais bem-vindos. Reserva direta."
     ],
     "le-domaine": [
-      "A quinta e os arredores – Domaine du Geisberg",
-      "Dois hectares de prados à beira da floresta, no lugar de Vogelsgesang, e tudo o que há para ver por perto: lago de Creutzwald, floresta do Warndt, Völklingen."
+      "Visita virtual, fotos, quinta e arredores – Domaine du Geisberg",
+      "Visita virtual a 360° dos gîtes, fotos e vídeos da quinta, e tudo o que há para ver por perto: lago de Creutzwald, floresta do Warndt, Völklingen."
     ],
     "reservation": [
       "Disponibilidade, preços e reserva – Domaine du Geisberg",
@@ -207,14 +207,23 @@
     "teasers_h": "Para ir mais longe",
     "domaine_h": "A quinta e os arredores",
     "domaine_p": "Dois hectares de prados à beira da floresta, trilhos que partem do jardim e tudo o que há para ver a menos de uma hora.",
-    "medias_h": "Em imagens",
-    "medias_p": "O diaporama com canto dos pássaros, três vídeos filmados no local e a visita virtual a 360°.",
+    "medias_h": "Visita virtual, fotos e vídeos",
+    "medias_p": "A visita a 360° dos gîtes, o diaporama com canto dos pássaros e três vídeos filmados no local.",
     "more": "Descobrir",
     "hero_hosts_p": "Desde 2007, na sua casa à beira da floresta, em Varsberg — com a Urielle, a cadela da casa."
   },
   "domaine": {
     "h1": "A quinta e os arredores",
-    "lead": "Dois hectares de prados à beira da floresta, no lugar de Vogelsgesang, e tudo o que há para ver a menos de uma hora.",
+    "lead": "A visita virtual dos gîtes, as fotos e os vídeos da quinta, e tudo o que há para ver a menos de uma hora.",
+    "tabs": [
+      "Visita virtual",
+      "Fotos",
+      "Vídeos",
+      "A quinta",
+      "Arredores"
+    ],
+    "tour_start": "Iniciar a visita virtual",
+    "tour_note": "A visita está alojada em hdmedia.fr: só é carregada quando clica.",
     "p": [
       "Situados no coração de uma vasta quinta verdejante de dois hectares à beira da floresta, os nossos dois gîtes ocupam o piso inferior de uma casa espaçosa, num lugar de exceção chamado «Vogelsgesang», o canto dos pássaros.",
       "Típico das paisagens da Lorena, o ambiente oferece uma natureza exuberante e um panorama de grande beleza, num contexto de calma e serenidade.",
@@ -412,7 +421,7 @@
     "small_note": "formato pequeno",
     "visite_lead": "Passeie pelos gîtes e pela quinta como se lá estivesse: arraste a imagem, faça zoom com dois dedos, passe de uma divisão a outra.",
     "visite_fallback": "Se a visita não aparecer aqui,",
-    "visite_open": "abra-a num novo separador"
+    "visite_open": "abra-a diretamente em hdmedia.fr"
   },
   "notfound": {
     "h1": "Página não encontrada",

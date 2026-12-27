@@ -6,7 +6,14 @@ import asyncio, re, json, sys
 from playwright.async_api import async_playwright
 
 BASE = 'http://127.0.0.1:8111/domaine-du-geisberg'  # serveur local sur dist/ (voir tests/run.sh)
-PAGES = ['index', 'reservation', 'le-domaine', 'medias', 'avis', 'mentions-legales', 'questions']
+PAGES = ['index', 'reservation', 'le-domaine', 'le-domaine#diaporama', 'le-domaine#videos', 'le-domaine#domaine', 'le-domaine#alentours',
+         'avis', 'mentions-legales', 'questions']  # « Le domaine & alentours » : ses cinq onglets, un par un
+
+
+def url_of(pg):
+    name, _, frag = pg.partition('#')
+    return name + '.html' + ('#' + frag if frag else '')
+
 LANDING = ['gite-accessible-pmr-moselle', 'gite-lac-de-creutzwald', 'gites-saint-avold-sarrebruck']  # fr, en, de
 DIRS = ['', 'en/', 'de/', 'es/', 'pt/', 'nl/', 'zh/']
 WIDTHS = [320, 360, 390, 430, 600, 768, 834, 1024, 1140, 1366]
@@ -58,7 +65,9 @@ async def main():
             await page.route(re.compile(r'^(?!http://127\.0\.0\.1).*'), block)
             for d in DIRS:
                 for pg in PAGES + (LANDING if d in ('', 'en/', 'de/') else []) + (['404'] if d == '' else []):
-                    await page.goto(f'{BASE}/{d}{pg}.html', wait_until='domcontentloaded')
+                    if '#' in pg:  # l'ancre seule ne recharge pas la page : repartir d'une page vide
+                        await page.goto('about:blank')
+                    await page.goto(f'{BASE}/{d}{url_of(pg)}', wait_until='domcontentloaded')
                     await page.evaluate("document.fonts.ready")  # mesurer avec les vraies polices, pas celles de repli (plus larges)
                     await page.evaluate("document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'))")
                     if w < 1040:  # ouvrir le tiroir mobile pour vérifier aussi son contenu

@@ -6,17 +6,27 @@ from playwright.async_api import async_playwright
 
 BASE = 'http://127.0.0.1:8111/domaine-du-geisberg'  # serveur local sur dist/, sous le même préfixe que GitHub Pages (voir tests/run.sh)
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = ['index', 'reservation', 'le-domaine', 'medias', 'avis', 'mentions-legales', 'questions']
+PAGES = ['index', 'reservation', 'le-domaine', 'avis', 'mentions-legales', 'questions']
+# la page « Le domaine & alentours » a cinq onglets : les quatre autres vues à contrôler aussi (accessibilité, contrastes)
+TAB_VIEWS = ['le-domaine#diaporama', 'le-domaine#videos', 'le-domaine#domaine', 'le-domaine#alentours']
+
+
+def url_of(pg):
+    """'le-domaine#videos' → 'le-domaine.html#videos' ; 'index' → 'index.html'."""
+    name, _, frag = pg.partition('#')
+    return name + '.html' + ('#' + frag if frag else '')
+
 LANDING = ['gite-accessible-pmr-moselle', 'gite-lac-de-creutzwald', 'gites-saint-avold-sarrebruck']  # fr, en, de seulement
 LANDING_DIRS = ['', 'en/', 'de/']
-MENU = ['index', 'reservation', 'le-domaine', 'medias', 'avis']
+MENU = ['index', 'reservation', 'le-domaine', 'avis']
 DIRS = ['', 'en/', 'de/', 'es/', 'pt/', 'nl/', 'zh/']
 NRL = {'': 'FR', 'en/': 'EN', 'de/': 'DE', 'es/': 'ES', 'pt/': 'EN', 'nl/': 'EN', 'zh/': 'EN'}
 KEY = 'e8dc8870f783d664870e89ac71801620'
 ONLINE = json.loads((ROOT / 'src/content/shared.json').read_text(encoding='utf-8')).get('booking_online', True)  # réservation en ligne ouverte ?
 TEST_PAGE = 'essai-reservation.html'  # page de test protégée (tools/build.py)
 REDIRECTS = {'gites': 'index.html#gites', 'gite-1': 'index.html#gites', 'gite-2': 'index.html#gites', 'autour': 'le-domaine.html#alentours',
-             'diaporama': 'medias.html#diaporama', 'videos': 'medias.html#videos', 'visite': 'medias.html#visite'}
+             'medias': 'le-domaine.html#diaporama', 'diaporama': 'le-domaine.html#diaporama', 'videos': 'le-domaine.html#videos',
+             'visite': 'le-domaine.html#visite'}
 results = []
 
 
@@ -72,7 +82,7 @@ async def main():
         page.on('pageerror', lambda e: js_errors.append(str(e)))
         page.on('console', lambda m: js_errors.append(m.text) if m.type == 'error' and 'Failed to load' not in m.text else None)
 
-        # 1. toutes les pages de toutes les langues : chargement, H1, menu à 5 entrées, logo, sans erreur JS
+        # 1. toutes les pages de toutes les langues : chargement, H1, menu à 4 entrées, logo, sans erreur JS
         for d in DIRS:
             for pg in PAGES + (LANDING if d in LANDING_DIRS else []):
                 r = await page.goto(f'{BASE}/{d}{pg}.html', wait_until='domcontentloaded')
@@ -80,7 +90,7 @@ async def main():
                 h1 = await page.locator('h1').count()
                 ok(f'{d}{pg}: un H1', h1 == 1, f'{h1} h1')
                 nav = await page.evaluate("[...document.querySelectorAll('nav.nav > a:not(.book)')].map(a=>a.getAttribute('href'))")
-                ok(f'{d}{pg}: menu 5 entrées', nav == [m + '.html' for m in MENU], json.dumps(nav))
+                ok(f'{d}{pg}: menu 4 entrées', nav == [m + '.html' for m in MENU], json.dumps(nav))
                 ok(f'{d}{pg}: bouton Réserver du menu', await page.get_attribute('nav.nav > a.book', 'href') == 'reservation.html#demande')
                 if pg in MENU:
                     cur = await page.locator('nav.nav > a[aria-current="page"]').count()
@@ -171,7 +181,8 @@ async def main():
         ok('un seul avis sur l\'accueil + lien vers tous les avis', await page.locator('#avis blockquote').count() == 1 and await page.get_attribute('#avis a.more', 'href') == 'avis.html')
         ok('pas de calendrier Nuitrésa sur l\'accueil', await page.locator('iframe.nr-cal').count() == 0)
         ok('pas de tableau des tarifs sur l\'accueil (un seul chez-soi : Réservation)', await page.locator('.prices').count() == 0)
-        ok('aperçus : domaine & alentours, En images', await page.evaluate("[...document.querySelectorAll('.teaser')].map(a=>a.getAttribute('href'))") == ['le-domaine.html', 'medias.html'])
+        ok('aperçus : visite virtuelle puis domaine, vers la page fusionnée', await page.evaluate("[...document.querySelectorAll('.teaser')].map(a=>a.getAttribute('href'))") == ['le-domaine.html#visite', 'le-domaine.html#domaine'])
+        ok('accueil : bouton « Visite virtuelle » près des photos des gîtes', await page.get_attribute('#gites .sec-head a.tour-link', 'href') == 'le-domaine.html#visite' and await page.is_visible('#gites .sec-head a.tour-link'))
         ok('bouton remonter présent', await page.locator('.totop').count() == 1)
         # diaporama en superposition
         ok('diaporama : photos non chargées avant le clic', await page.evaluate("[...document.querySelectorAll('#home-diapo img')].every(i=>!i.getAttribute('src'))"))
@@ -258,35 +269,52 @@ async def main():
         ok('réservation : plus de bloc hôtes (un seul chez-soi : accueil)', await page.locator('.hosts').count() == 0)
 
         # 5. tous les boutons « Réserver » du site pointent vers reservation.html#demande
-        for pg in ['index', 'le-domaine', 'medias', 'avis']:
+        for pg in ['index', 'le-domaine', 'avis']:
             await page.goto(f'{BASE}/{pg}.html', wait_until='domcontentloaded')
             bad = await page.evaluate("[...document.querySelectorAll('a.btn-p, a.book')].filter(a=>!a.getAttribute('href').startsWith('reservation.html#demande')).map(a=>a.getAttribute('href'))")
             ok(f'{pg} : boutons Réserver → reservation.html#demande', not bad, json.dumps(bad))
 
-        # 6. domaine & alentours : texte adapté (plus d'équitation), galeries, sites, loisirs, liens
-        await page.goto(f'{BASE}/le-domaine.html', wait_until='domcontentloaded')
-        txt = await page.evaluate("document.querySelector('#domaine').textContent")
-        ok('domaine : chevaux à la retraite, plus d\'équitation', 'retraite' in txt and 'cavaliers confirmés' not in txt)
-        ok('domaine : galerie 6 photos (Urielle)', await page.locator('#domaine ~ section .gallery a').count() >= 6 and 'Urielle' in (await page.evaluate("document.querySelector('[data-cap*=Urielle]')?.getAttribute('data-cap') || ''")))
-        ok('alentours : ancre #alentours, 9 sites, loisirs sans équitation', await page.locator('#alentours').count() == 1 and await page.locator('.grid3 .tile').count() == 9 and not await page.evaluate("[...document.querySelectorAll('.chips li')].some(l=>/[ée]quitation|riding|Reiten|equitación|equitação|paardrijden|骑马/i.test(l.textContent))"))
-        ok('alentours : liens utiles, ouverts dans la même fenêtre', await page.locator('.chips li a').count() >= 5 and await page.locator('a[target=_blank]').count() == 0)
-
-        # 7. En images : onglets, diaporama partagé, vidéos, visite 360° chargée à l'ouverture
-        await page.goto(f'{BASE}/medias.html', wait_until='load')
-        ok('en images : 3 onglets, diaporama ouvert par défaut', await page.locator('.tabs [role=tab]').count() == 3 and await page.evaluate("[...document.querySelectorAll('.panel')].map(p=>p.hidden)") == [False, True, True])
-        ok('diaporama : 16 photos, une seule visible, sans photo de nuit', await page.locator('.diapo img').count() == 16 and await page.locator('.diapo img.on').count() == 1 and await page.evaluate("[...document.querySelectorAll('.diapo img')].every(i=>!i.src.includes('neige'))"))
+        # 6. Le domaine & alentours : une seule page depuis le 27/12 (elle a absorbé « En images »), cinq onglets,
+        #    la visite virtuelle en premier ; l'ancre ouvre le bon onglet
+        HID = "[...document.querySelectorAll('.panel')].map(p=>p.hidden)"
+        await page.goto(f'{BASE}/le-domaine.html', wait_until='load')
+        ok('domaine & alentours : 5 onglets, visite virtuelle ouverte par défaut', await page.locator('.tabs [role=tab]').count() == 5 and await page.evaluate(HID) == [False, True, True, True, True] and await page.get_attribute('#tab-visite', 'aria-selected') == 'true')
+        ok('onglets : libellés Visite virtuelle, Photos, Vidéos, Le domaine, Aux alentours', await page.evaluate("[...document.querySelectorAll('.tabs [role=tab]')].map(a=>a.textContent)") == ['Visite virtuelle', 'Photos', 'Vidéos', 'Le domaine', 'Aux alentours'])
+        ok('visite 360° : cadre non chargé avant le clic, bouton « Lancer la visite » visible', await page.evaluate("(()=>{const f=document.querySelector('#visite iframe');return !f.getAttribute('src') && f.hidden})()") and await page.is_visible('#visite [data-tour-start]'))
+        await page.click('#visite [data-tour-start]')
+        ok('visite 360° : cadre https chargé au clic, affiche masquée, lien de repli', await page.evaluate("(()=>{const f=document.querySelector('#visite iframe');return f.src.startsWith('https://www.hdmedia.fr/') && !f.hidden})()") and not await page.is_visible('#visite [data-tour-start]') and await page.locator('#visite .note a[href^="https://www.hdmedia.fr/"]').count() == 1)
+        await page.click('#tab-diaporama')
+        ok('onglet photos : diaporama de 16 photos, une seule visible, sans photo de nuit, en lecture', await page.evaluate(HID) == [True, False, True, True, True] and await page.locator('.diapo img').count() == 16 and await page.locator('.diapo img.on').count() == 1 and await page.evaluate("[...document.querySelectorAll('.diapo img')].every(i=>!i.src.includes('neige'))") and await page.get_attribute('.diapo-ctl [data-play]', 'aria-pressed') == 'true')
         ok('diaporama : légende « Le domaine »', await page.evaluate("document.querySelector('.diapo b[data-group]').textContent") == 'Le domaine')
         await page.click('.diapo-ctl [data-next]')
         ok('diaporama : bouton suivant', await page.evaluate("document.querySelector('.diapo [data-idx]').textContent") == '2 / 16')
         ok('diaporama : audio en pause par défaut', await page.evaluate("document.querySelector('.diapo-app audio').paused"))
         await page.click('#tab-videos')
-        ok('onglet vidéos : 3 vidéos avec affiche et sous-titre', await page.evaluate("[...document.querySelectorAll('.panel')].map(p=>p.hidden)") == [True, False, True] and await page.locator('#videos video[poster]').count() == 3 and await page.locator('#videos figcaption b').count() == 3)
+        ok('onglet vidéos : 3 vidéos avec affiche et sous-titre', await page.evaluate(HID) == [True, True, False, True, True] and await page.locator('#videos video[poster]').count() == 3 and await page.locator('#videos figcaption b').count() == 3)
         ok('onglet vidéos : diaporama mis en pause', await page.get_attribute('.diapo-ctl [data-play]', 'aria-pressed') == 'false')
-        ok('visite 360° : cadre non chargé tant que l\'onglet est fermé', await page.evaluate("!document.querySelector('#visite iframe').src"))
-        await page.click('#tab-visite')
-        ok('visite 360° : cadre https chargé à l\'ouverture de l\'onglet, lien de repli', await page.evaluate("document.querySelector('#visite iframe').src.startsWith('https://www.hdmedia.fr/')") and await page.locator('#visite a[href^="https://www.hdmedia.fr/"]').count() == 1)
-        await page.goto(f'{BASE}/medias.html#visite', wait_until='load')
-        ok('en images : l\'ancre #visite ouvre le bon onglet', await page.evaluate("[...document.querySelectorAll('.panel')].map(p=>p.hidden)") == [True, True, False])
+        await page.click('#tab-domaine')
+        txt = await page.evaluate("document.querySelector('#domaine').textContent")
+        ok('onglet domaine : chevaux à la retraite, plus d\'équitation', await page.evaluate(HID) == [True, True, True, False, True] and 'retraite' in txt and 'cavaliers confirmés' not in txt)
+        ok('onglet domaine : galerie de 6 photos (Urielle)', await page.locator('#domaine .gallery a').count() == 6 and 'Urielle' in (await page.evaluate("document.querySelector('#domaine [data-cap*=Urielle]')?.getAttribute('data-cap') || ''")))
+        await page.click('#domaine .cta a[href="#alentours"]')
+        await page.wait_for_timeout(200)
+        ok('bouton « Aux alentours » du domaine : ouvre l\'onglet', await page.evaluate(HID) == [True, True, True, True, False] and await page.get_attribute('#tab-alentours', 'aria-selected') == 'true')
+        ok('alentours : 9 sites, 5 photos (sans la grotte), loisirs sans équitation', await page.locator('#alentours .grid3 .tile').count() == 9 and await page.locator('#alentours .gallery a').count() == 5 and await page.locator('#alentours img[src*="varsberg-2"]').count() == 0 and not await page.evaluate("[...document.querySelectorAll('.chips li')].some(l=>/[ée]quitation|riding|Reiten|equitación|equitação|paardrijden|骑马/i.test(l.textContent))"))
+        ok('alentours : liens utiles, ouverts dans la même fenêtre', await page.locator('#alentours .chips li a').count() >= 5 and await page.locator('a[target=_blank]').count() == 0)
+        await page.goto(f'{BASE}/le-domaine.html#videos', wait_until='load')
+        await page.wait_for_timeout(200)
+        ok('ancre #videos : ouvre l\'onglet des vidéos', await page.evaluate(HID) == [True, True, False, True, True])
+        await page.goto(f'{BASE}/index.html', wait_until='domcontentloaded')
+        await page.goto(f'{BASE}/le-domaine.html#creutzwald-lac', wait_until='load')
+        ok('ancre vers un site des alentours : ouvre « Aux alentours »', await page.evaluate(HID) == [True, True, True, True, False] and await page.get_attribute('#tab-alentours', 'aria-selected') == 'true')
+        # sans JavaScript : les cinq blocs se lisent à la suite, le bouton de la visite est un simple lien
+        nctx = await b.new_context(viewport={'width': 1280, 'height': 800}, java_script_enabled=False)
+        npage = await nctx.new_page()
+        await npage.route(re.compile(r'^(?!http://127\.0\.0\.1).*'), block)
+        await npage.goto(f'{BASE}/le-domaine.html', wait_until='domcontentloaded')
+        vis = [await npage.locator('.panel').nth(i).is_visible() for i in range(5)]
+        ok('sans JavaScript : les cinq panneaux sont visibles, la visite est un lien', vis == [True] * 5 and (await npage.get_attribute('#visite [data-tour-start]', 'href') or '').startswith('https://www.hdmedia.fr/'), json.dumps(vis))
+        await nctx.close()
 
         # 8. avis : notes, 6 avis, labels, plateformes ; plus de livre d'or Nuitrésa (vide, retiré le 27/12)
         for d in DIRS:
@@ -302,9 +330,9 @@ async def main():
         ok('TODO : aucun identifiant ni mot de passe', not re.search(r'(mot de passe|password|login|identifiant)\s*[:=]\s*\S', todo, re.I))
 
         # 10. langues : chaque drapeau mène à la même page dans l'autre langue
-        await page.goto(f'{BASE}/medias.html', wait_until='domcontentloaded')
+        await page.goto(f'{BASE}/le-domaine.html', wait_until='domcontentloaded')
         hrefs = await page.evaluate("[...document.querySelectorAll('.langs a')].map(a=>a.getAttribute('href'))")
-        ok('langues : 7 liens (×2), vers medias.html', len(hrefs) == 14 and all(h.endswith('medias.html') for h in hrefs), json.dumps(hrefs))
+        ok('langues : 7 liens (×2), vers le-domaine.html', len(hrefs) == 14 and all(h.endswith('le-domaine.html') for h in hrefs), json.dumps(hrefs))
         await page.click('.langdd summary')
         ok('langues : le menu déroulant s\'ouvre', await page.get_attribute('.langdd', 'open') is not None)
         await page.click('h1')
@@ -327,7 +355,7 @@ async def main():
         await page.goto(f'{BASE}/de/gite-accessible-pmr-moselle.html', wait_until='domcontentloaded')
         ok('page de fond DE : H1, photo d\'illustration, faits, bouton Réserver', await page.locator('h1').count() == 1 and await page.locator('.page-hero img').count() >= 1 and await page.locator('dl.fiche div').count() >= 4 and await page.locator('a.btn[href="reservation.html#demande"]').count() >= 1)
         sm = (ROOT / 'dist/sitemap.xml').read_text(encoding='utf-8')
-        ok('sitemap : versions linguistiques (xhtml:link) et pages de fond, sans mentions légales', 'xhtml:link rel="alternate" hreflang="de"' in sm and 'gite-lac-de-creutzwald.html' in sm and 'mentions-legales' not in sm and sm.count('<url>') >= 7 * 7 - 7 + 9)
+        ok('sitemap : versions linguistiques (xhtml:link) et pages de fond, sans mentions légales', 'xhtml:link rel="alternate" hreflang="de"' in sm and 'gite-lac-de-creutzwald.html' in sm and 'mentions-legales' not in sm and 'medias.html' not in sm and sm.count('<url>') == 5 * 7 + 9)  # 5 pages × 7 langues + 3 pages de fond × 3 langues
         rb = (ROOT / 'dist/robots.txt').read_text(encoding='utf-8')
         ok('robots.txt : site de travail interdit aux moteurs (la version livrée les autorise)', 'Disallow: /' in rb)
         r = await page.goto(f'{BASE}/404.html', wait_until='domcontentloaded')
@@ -343,8 +371,10 @@ async def main():
         axe = str(ROOT / 'tests/vendor/axe.min.js')
         for theme in ['light', 'dark']:
             for d in ['', 'de/']:
-                for pg in PAGES + LANDING + (['404'] if d == '' else []):
-                    await apage.goto(f'{BASE}/{d}{pg}.html', wait_until='load')
+                for pg in PAGES + TAB_VIEWS + LANDING + (['404'] if d == '' else []):
+                    if '#' in pg:  # l'ancre seule ne recharge pas la page : repartir d'une page vide
+                        await apage.goto('about:blank')
+                    await apage.goto(f'{BASE}/{d}{url_of(pg)}', wait_until='load')
                     # animations figées : axe mesure des couleurs stables, pas un fondu en cours
                     await apage.add_style_tag(content='*,*::before,*::after{transition:none!important;animation:none!important} .reveal{opacity:1!important;transform:none!important}')
                     await apage.evaluate(f"document.documentElement.setAttribute('data-theme','{theme}'); document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'))")
@@ -370,8 +400,10 @@ async def main():
           return bad;
         })()"""
         for theme in ['light', 'dark']:
-            for pg in PAGES + LANDING + ['404']:
-                await page.goto(f'{BASE}/{pg}.html', wait_until='domcontentloaded')
+            for pg in PAGES + TAB_VIEWS + LANDING + ['404']:
+                if '#' in pg:  # l'ancre seule ne recharge pas la page : repartir d'une page vide
+                    await page.goto('about:blank')
+                await page.goto(f'{BASE}/{url_of(pg)}', wait_until='domcontentloaded')
                 await page.evaluate(f"document.documentElement.setAttribute('data-theme','{theme}'); document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'))")
                 await page.wait_for_timeout(100)
                 bad = await page.evaluate(JS_CONTRAST)

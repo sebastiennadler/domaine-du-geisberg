@@ -12,7 +12,7 @@ Règles et décisions : `CLAUDE.md`. Plan complet : `docs/PLAN-DU-SITE.md`.
 - [x] Caution : 300 € (ancien site) ; règle générale : ce qui n'est pas dans les directives de Marc vient de l'ancien site (20/10).
 - [x] Couleurs : accent aligné sur le bordeaux du logo (20/10).
 - [x] Licence : aucune — tout « tous droits réservés » (20/10).
-- [x] Menu : « Le domaine & alentours » et « En images » (20/10 ; à revoir sur la maquette si besoin).
+- [x] Menu : « Le domaine & alentours » et « En images » (20/10) ; **réunies en une seule entrée le 27/12** (menu à 4 entrées).
 - [x] Bandeau d'accueil : inclinaison 3D à la souris, à l'essai, avec interrupteur pour revenir en arrière (20/10).
 
 ## 1. Sauvegarde et structure (étape 1)
@@ -41,7 +41,7 @@ Règles et décisions : `CLAUDE.md`. Plan complet : `docs/PLAN-DU-SITE.md`.
 - [x] Capacité « de 1 à 4 personnes », appoint discret, induction, Wi-Fi fibre, chevaux à la retraite,
       « Deux gîtes identiques ».
 - [x] Réservation : calendriers, grille 300 / 350 / 300 / 420, inclus / non fourni, formulaire, accès.
-- [x] « En images » à trois onglets ; « Le domaine & alentours » fusionnée ; 7 redirections.
+- [x] « En images » à trois onglets ; « Le domaine & alentours » fusionnée ; 7 redirections. Depuis le 27/12 : une seule page « Le domaine & alentours » à cinq onglets (Visite virtuelle, Photos, Vidéos, Le domaine, Aux alentours) ; 8 redirections.
 - [x] Traductions des 6 langues faites et relues ; test « aucune clé ne retombe sur le français ».
 - [x] Modes clair et sombre vérifiés page par page (test de contraste ≥ 4,5:1).
 - [x] 543 tests verts, balayage sans débordement, mise en ligne sur GitHub. Pas de mail à Marc.
@@ -264,10 +264,16 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       au réel, s'ajoute au prix de la nuitée ») ; le site l'affiche « par adulte et par nuit, ajoutée au total ».
 - [ ] Taxe de séjour : vérifier que Nuitrésa ne compte que les adultes (les mineurs sont exonérés, art.
       L. 2333-31 du CGCT) — sinon le site et le formulaire divergent.
+- [ ] **Contrat type : ne rien modifier sans validation écrite du texte exact par Sébastien** (27/12 soir).
+      Rien n'y a été changé le 27/12 ; un tableau « texte actuel → texte proposé » est à préparer en lecture
+      seule et à faire valider par Sébastien et Marc.
 - [ ] Contrat type : **Marc veut garder le passage Covid** (27/12 : « le covid est encore présent ») ; il a été
-      retiré le 06/12 à la demande de Sébastien et est donc à remettre. Le texte retiré n'a pas été enregistré
-      dans le dépôt : il est affiché dans la conversation Claude du 06/12 (« Reprise du site Nuirésa »), sinon à
-      redemander à Marc.
+      retiré le 06/12 à la demande de Sébastien (« supprime les mesures covid, ce n'est plus d'actualité ») et
+      est donc à remettre, **après validation**. Le texte retiré commençait par « MESURES A ADOPTER EN PERIODE DE
+      CORONAVIRUS » et contenait « en cas de restrictions de déplacement ordonnées par le gouvernement,
+      l'annulation des réservations se fera sans frais ». Il n'a pas été enregistré dans le dépôt et la recherche
+      dans la conversation du 06/12 (« Reprise du site Nuirésa ») ne rend pas les sorties d'outils : le texte
+      complet est à redemander à Marc (ancien contrat signé, ancien site).
 - [ ] Contrat type : **solde à 15 jours** (Marc, 27/12 : « corriger le contrat type »). Relevé le 27/12, trois
       passages se contredisent : « Modalités de réservation » (solde à l'arrivée), CGV § 5 (un mois avant) et
       CGV § 26 (30 jours avant, totalité si réservation à moins de 30 jours). À corriger ensemble, texte exact à
@@ -391,3 +397,7 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       finition, consigne de fin de séjour, taxe de séjour (payable sur place, touristes adultes, professionnels
       exonérés), week-end avec arrivée le vendredi ou le samedi ; deux photos retirées (chambre à deux lits,
       grotte de Lourdes) ; livre d'or Nuitrésa retiré de la page Avis.
+- [x] 27/12 (soir) — « En images » et « Le domaine & alentours » réunies : menu à 4 entrées, page à cinq onglets
+      avec la visite virtuelle en premier (lancée au clic), bouton « Visite virtuelle 360° » sur l'accueil,
+      anciennes adresses redirigées, 7 langues. Dans Nuitrésa : photo « chambre à deux lits » retirée des deux
+      fiches, « Bon cadeau » décoché sur les deux gîtes.

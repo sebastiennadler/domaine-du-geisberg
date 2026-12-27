@@ -121,9 +121,14 @@ sont des interprétations en attente de validation.
 - **Ménage dans Nuitrésa** (Sébastien, 27/12 soir : « nettoie, et enlève l'histoire des bons cadeaux ») :
   « Bon cadeau » est **décoché sur les deux gîtes** depuis le 27/12 ; la grille n° 2 (sans dates, anciens prix)
   est à nettoyer ; le détail de ce qui a été fait est dans `TODO.md` § 5.
-- **Contrat type** (Sébastien, 27/12 soir : « fais ce qui est défini et au mieux ») : y reporter ce qui est
-  décidé (solde 15 jours avant l'arrivée, plus de carte bancaire, passage Covid et phrase d'annulation sans
-  frais à remettre si leur texte est retrouvé), sans rien inventer ; le détail est dans `TODO.md` § 5.
+- **Contrat type : ne RIEN y modifier sans validation écrite du texte exact par Sébastien** (27/12 soir :
+  « Fais absolument valider pour le contrat type, ne fais rien toi-même surtout sans validation ! Surtout si
+  quelque chose a déjà été fait ! » ; ceci remplace son « fais ce qui est défini et au mieux » du même soir).
+  Rien n'y a été changé le 27/12. Seule modification passée : le 06/12, à sa demande (« supprime les mesures
+  covid, ce n'est plus d'actualité »), le passage final « MESURES A ADOPTER EN PERIODE DE CORONAVIRUS » a été
+  retiré, et avec lui la phrase « en cas de restrictions de déplacement ordonnées par le gouvernement,
+  l'annulation des réservations se fera sans frais » ; Marc veut garder ce passage (27/12). Claude prépare en
+  lecture seule un tableau « texte actuel → texte proposé » (solde à 15 jours, passage Covid) à faire valider.
 
 ### Sécurité (audit du 20/10, règles permanentes)
 - **Aucun secret dans le dépôt** (public) : ni mot de passe, ni fragment, ni jeton ; les seules valeurs
@@ -285,8 +290,22 @@ sont des interprétations en attente de validation.
 - Le site affiche cette grille ; elle est reportée dans Nuitrésa depuis le 06/12 (prix selon la durée).
 
 ### Pages et structure
-- **Menu à 5 entrées** : Accueil · Réservation · Le domaine & alentours · **En images** · Avis, plus le
-  bouton Réserver. « En images » (décidé 20/10) remplace « Photos & vidéos » pour inclure la visite 360°.
+- **Menu à 4 entrées** (Sébastien, 27/12 soir ; remplace le menu à 5 entrées du 20/10) : Accueil ·
+  Réservation · **Le domaine & alentours** · Avis, plus le bouton Réserver. « En images » et « Le domaine &
+  alentours » ne font plus qu'une page (`le-domaine.html`), qui garde le nom « Le domaine & alentours »
+  (choix de Sébastien ; Marc proposait « Les gîtes et leurs paysages »).
+- **Page « Le domaine & alentours »** (27/12) : cinq onglets en pastilles, dans cet ordre — **Visite virtuelle**
+  (ouverte par défaut), Photos (le diaporama), Vidéos, Le domaine, Aux alentours. Sur téléphone, « Visite
+  virtuelle » occupe toute la largeur et les quatre autres vont deux par deux. L'ancre ouvre l'onglet
+  (`#visite`, `#diaporama`, `#videos`, `#domaine`, `#alentours`, ou l'identifiant d'un élément d'un onglet).
+  Aucun panneau n'est masqué dans le HTML : c'est `site.js` qui masque les autres ; sans JavaScript les cinq
+  blocs se lisent à la suite. `medias.html`, `diaporama.html`, `videos.html`, `visite.html` et `autour.html`
+  redirigent vers la page et son onglet.
+- **Visite virtuelle mise en avant** (Sébastien, 27/12 : « plus en avant ») : premier onglet de la page, grand
+  bouton « Lancer la visite virtuelle » sur une photo du séjour ; sur l'accueil, un bouton « Visite virtuelle
+  360° » à côté du titre « Deux gîtes identiques » et le premier des deux aperçus du bas de page. Le cadre
+  hdmedia n'est chargé **qu'au clic** (rien n'est demandé à hdmedia.fr avant ; la page le dit) ; sans
+  JavaScript, le bouton est un lien vers la visite. Navigation « ergonomique, simple et claire » (Sébastien).
 - **Accueil** : d'abord la photo d'Agnès, Marc et Urielle (environ 4 secondes, « à voir »), puis les photos
   de la maison, puis les **photos et la description des gîtes sur la même page** ; les équipements peuvent
   y rester. → **Validé par Sébastien le 20/10** : l'accueil devient la page de présentation
@@ -298,7 +317,8 @@ sont des interprétations en attente de validation.
 - **Diaporama** : « les deux, sans doublon » (20/10) — le bandeau de l'accueil est le diaporama d'ambiance ;
   un bouton « Diaporama » sur le bandeau ouvre le diaporama complet (lecture/pause, précédent/suivant,
   chants d'oiseaux, plein écran, clavier, gestes) en superposition, photos chargées au clic ; la page
-  « En images » le propose aussi en premier onglet. Un seul composant (`partials/_diapo.html` + `site.js`).
+  « Le domaine & alentours » le propose aussi, dans l'onglet « Photos » (il démarre quand on ouvre l'onglet et
+  se met en pause quand on le quitte). Un seul composant (`partials/_diapo.html` + `site.js`).
 - **Page Avis : ne rien changer** (Marc l'aime bien) — sauf les liens, retirés le 22/10 (voir « Liens »).
   La mention « Superhôte Airbnb » et la note Airbnb **restent** (Marc, 27/12 : « tout garder »).
   **Exception du 27/12 (Sébastien)** : le **livre d'or Nuitrésa**, vide, est retiré de la page.
@@ -308,7 +328,8 @@ sont des interprétations en attente de validation.
   fenêtre** (pas de `target="_blank"`), pour pouvoir revenir en arrière. Les liens sortants n'apportent
   rien au référencement (seuls les liens entrants comptent). Question ouverte à Marc : retirer aussi les
   liens touristiques ? (`TODO.md` § 4 `{labels}`).
-- **Visite 360°** (hdmedia, 2015) : conservée, onglet nommé « Visite du gîte ».
+- **Visite 360°** (hdmedia, 2015) : conservée ; onglet « Visite virtuelle », titre « Visite virtuelle 360° »
+  (« Visite du gîte » jusqu'au 27/12).
 - Photos : **retirer la photo de nuit de la maison sous la neige** (mur sali) partout — bandeau d'accueil,
   diaporama, partage. Ne pas insister sur le lit du salon dans les photos. Marc a envoyé des photos
   récentes (à abonder). **Retirées le 27/12 (Marc)** : « Chambre à deux lits » (galerie des gîtes et

@@ -48,7 +48,7 @@ LANGS = [  # ordre demandé : FR, EN, DE, ES, PT, NL, ZH
     ("nl", "Nederlands", "🇳🇱", "nl/"),
     ("zh", "中文", "🇨🇳", "zh/"),
 ]
-PAGES = ["index", "reservation", "le-domaine", "medias", "avis", "mentions-legales", "questions",
+PAGES = ["index", "reservation", "le-domaine", "avis", "mentions-legales", "questions",
          "gite-accessible-pmr-moselle", "gite-lac-de-creutzwald", "gites-saint-avold-sarrebruck"]
 # pages de fond (référencement) : seulement dans les langues des marchés visés ; les autres pages existent en 7 langues
 PAGE_LANGS = {
@@ -75,9 +75,11 @@ REDIRECTS = {
     "gite-1": ("index.html#gites", "gites"),
     "gite-2": ("index.html#gites", "gites"),
     "autour": ("le-domaine.html#alentours", "alentours"),
-    "diaporama": ("medias.html#diaporama", "diaporama"),
-    "videos": ("medias.html#videos", "videos"),
-    "visite": ("medias.html#visite", "visite"),
+    # « En images » a rejoint « Le domaine & alentours » le 27/12 : une seule page, cinq onglets
+    "medias": ("le-domaine.html#diaporama", "le-domaine"),
+    "diaporama": ("le-domaine.html#diaporama", "diaporama"),
+    "videos": ("le-domaine.html#videos", "videos"),
+    "visite": ("le-domaine.html#visite", "visite"),
 }
 TODO = ROOT / "TODO.md"
 

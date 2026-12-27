@@ -5,8 +5,8 @@
       "Zwei identische Ferienwohnungen (60 m²) in Varsberg (Lothringen), am Waldrand: 1 bis 4 Personen, barrierefrei, Terrasse, Glasfaser-WLAN, Haustiere willkommen."
     ],
     "le-domaine": [
-      "Das Anwesen und die Umgebung – Domaine du Geisberg",
-      "Zwei Hektar Wiesen am Waldrand im Vogelsgesang, und alles, was es in der Nähe zu sehen gibt: Creutzwalder See, Warndt, Völklingen, Metz, das Saarland."
+      "Rundgang, Fotos, Anwesen und Umgebung – Domaine du Geisberg",
+      "Virtueller 360°-Rundgang durch die Ferienwohnungen, Fotos und Videos vom Anwesen und alles Sehenswerte in der Nähe: Creutzwalder See, Warndt, Völklingen."
     ],
     "reservation": [
       "Verfügbarkeit, Preise und Buchung – Domaine du Geisberg",
@@ -219,14 +219,23 @@
     "teasers_h": "Mehr entdecken",
     "domaine_h": "Das Anwesen & die Umgebung",
     "domaine_p": "Zwei Hektar Wiesen am Waldrand, Wanderwege, die am Garten beginnen, und alles, was es in einer Stunde Umkreis zu sehen gibt.",
-    "medias_h": "In Bildern",
-    "medias_p": "Die Diashow mit Vogelgesang, drei vor Ort gedrehte Videos und der virtuelle 360°-Rundgang.",
+    "medias_h": "Rundgang, Fotos und Videos",
+    "medias_p": "Der 360°-Rundgang durch die Wohnungen, die Diashow mit Vogelgesang und drei vor Ort gedrehte Videos.",
     "more": "Entdecken",
     "hero_hosts_p": "Seit 2007, in ihrem Haus am Waldrand in Varsberg – mit Urielle, der Hündin des Hauses."
   },
   "domaine": {
     "h1": "Das Anwesen & die Umgebung",
-    "lead": "Zwei Hektar Wiesen am Waldrand, an einem Ort namens Vogelsgesang, und alles, was es in einer Stunde Umkreis zu sehen gibt.",
+    "lead": "Der virtuelle Rundgang durch die Wohnungen, Fotos und Videos vom Anwesen und alles, was es in einer Stunde Umkreis zu sehen gibt.",
+    "tabs": [
+      "Virtueller Rundgang",
+      "Fotos",
+      "Videos",
+      "Das Anwesen",
+      "Umgebung"
+    ],
+    "tour_start": "Virtuellen Rundgang starten",
+    "tour_note": "Der Rundgang liegt bei hdmedia.fr und wird erst nach Ihrem Klick geladen.",
     "p": [
       "Inmitten eines weitläufigen, grünen Anwesens von zwei Hektar am Waldrand liegen unsere beiden Ferienwohnungen im Untergeschoss eines geräumigen Hauses, an einem außergewöhnlichen Ort namens „Vogelsgesang“.",
       "Typisch für die lothringische Landschaft bietet die Umgebung üppige Natur und ein wunderschönes Panorama, in einer Atmosphäre der Ruhe und Gelassenheit.",
@@ -424,7 +433,7 @@
     "small_note": "kleines Format",
     "visite_lead": "Gehen Sie durch die Wohnungen und über das Anwesen, als wären Sie da: Bild ziehen, zum Zoomen auseinanderziehen, von Raum zu Raum wechseln.",
     "visite_fallback": "Wird der Rundgang hier nicht angezeigt,",
-    "visite_open": "in einem neuen Tab öffnen"
+    "visite_open": "öffnen Sie ihn direkt auf hdmedia.fr"
   },
   "notfound": {
     "h1": "Seite nicht gefunden",

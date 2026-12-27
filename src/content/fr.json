@@ -5,8 +5,8 @@
       "Deux gîtes identiques de 60 m² à Varsberg (Moselle), en lisière de forêt : 1 à 4 personnes, accès PMR, terrasse, Wi-Fi fibre, animaux acceptés. Réservez direct."
     ],
     "le-domaine": [
-      "Le domaine et les alentours – Domaine du Geisberg",
-      "Deux hectares de prairies en lisière de forêt au lieu-dit Vogelsgesang, et tout ce qu'il y a à voir autour : lac de Creutzwald, forêt du Warndt, Völklingen."
+      "Visite virtuelle, photos, domaine et alentours – Domaine du Geisberg",
+      "Visite virtuelle à 360° des gîtes, photos et vidéos du domaine, et tout ce qu'il y a à voir autour : lac de Creutzwald, forêt du Warndt, Völklingen."
     ],
     "reservation": [
       "Disponibilités, tarifs et réservation – Domaine du Geisberg",
@@ -219,14 +219,23 @@
     "teasers_h": "Pour aller plus loin",
     "domaine_h": "Le domaine & alentours",
     "domaine_p": "Deux hectares de prairies en lisière de forêt, des chemins de randonnée qui partent du jardin, et tout ce qu'il y a à voir à moins d'une heure.",
-    "medias_h": "En images",
-    "medias_p": "Le diaporama avec les chants d'oiseaux, trois vidéos prises sur place et la visite virtuelle à 360°.",
+    "medias_h": "Visite virtuelle, photos et vidéos",
+    "medias_p": "La visite à 360° des gîtes, le diaporama avec les chants d'oiseaux et trois vidéos prises sur place.",
     "more": "Découvrir",
     "hero_hosts_p": "Depuis 2007, dans leur maison en lisière de forêt à Varsberg — avec Urielle, la chienne de la maison."
   },
   "domaine": {
     "h1": "Le domaine & alentours",
-    "lead": "Deux hectares de prairies en lisière de forêt, au lieu-dit Vogelsgesang, et tout ce qu'il y a à voir à moins d'une heure.",
+    "lead": "La visite virtuelle des gîtes, les photos et les vidéos du domaine, et tout ce qu'il y a à voir à moins d'une heure.",
+    "tabs": [
+      "Visite virtuelle",
+      "Photos",
+      "Vidéos",
+      "Le domaine",
+      "Aux alentours"
+    ],
+    "tour_start": "Lancer la visite virtuelle",
+    "tour_note": "La visite est hébergée par hdmedia.fr : elle ne se charge qu'à votre clic.",
     "p": [
       "Situés au cœur d'un vaste domaine de deux hectares verdoyants en lisière de forêt, nos deux gîtes sont intégrés en partie basse d'une maison spacieuse située dans un lieu d'exception dit « Vogelsgesang » (chant des oiseaux).",
       "Typique des paysages lorrains, l'environnement autour des gîtes se compose d'une nature luxuriante offrant un panorama de toute beauté dans un contexte empreint de calme et de sérénité.",
@@ -424,7 +433,7 @@
     "small_note": "petit format",
     "visite_lead": "Promenez-vous dans les gîtes et sur le domaine comme si vous y étiez : faites glisser l'image, pincez pour zoomer, passez d'une pièce à l'autre.",
     "visite_fallback": "Si la visite ne s'affiche pas ici,",
-    "visite_open": "ouvrir la visite dans un nouvel onglet"
+    "visite_open": "ouvrez-la directement sur hdmedia.fr"
   },
   "notfound": {
     "h1": "Page introuvable",
