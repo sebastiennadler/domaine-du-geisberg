@@ -28,6 +28,13 @@ sont des interprétations en attente de validation.
 - **Mentions légales** : l'hébergeur affiché est **DECLIC** (jamais GitHub, qui n'est que le site de travail) ;
   ses coordonnées exactes et sa mention éventuelle pour le déploiement sont à lui demander (`TODO.md` § 6).
   Sébastien souhaite aussi lui proposer ses services (missions ponctuelles) — à mentionner dans le mail.
+- **SIRET et code APE** (Sébastien, 27/12, nuit : « à rajouter pour les mentions légales ») : le paragraphe
+  « Éditeur du site » affiche **SIRET 478 447 790 00013** (il y était déjà, c'est le même numéro) et
+  **code APE 5520Z** (ajouté le 27/12), dans les 7 langues. Sébastien avait écrit « 552OZ », avec la lettre O :
+  lu comme 5520Z, un code APE s'écrivant avec quatre chiffres et une lettre (55.20Z : hébergement touristique
+  et autre hébergement de courte durée) ; non vérifié au répertoire Sirene, que Claude n'a pas pu consulter.
+  Valeurs de référence dans `shared.json` (`siret`, `ape`, `tva`) ; un test vérifie que les 7 pages les
+  affichent. La forme juridique reste à demander à Marc.
 - **Mise en ligne définitive** : l'hébergeur actuel (DECLIC) est conservé. Sébastien lui **fournit le site**
   (dossier de fichiers statiques) et DECLIC le met en ligne sur `domainedugeisberg.fr`. **Pas de transfert
   de nom de domaine** ni de changement d'hébergeur pour l'instant (« plus tard on verra »).

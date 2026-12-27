@@ -112,7 +112,7 @@ Sans clé, la ligne va dans la vue d'ensemble de l'accueil.
 - [ ] {ratings} Notes des plateformes relevées le 18/10 (à rafraîchir avant la mise en ligne). Mention Airbnb et « Superhôte » : vous gardez tout (réponse du 27/12).
 - [ ] {labels} Labels affichés : Gîtes de France, Clévacances, Tourisme & Handicap — toujours valables ? Comme demandé (22/10), plus aucun lien vers ces sites ni vers Airbnb / Abritel : les logos et les notes restent, sans lien. Faut-il aussi retirer les liens vers les sites touristiques (page Le domaine & alentours : lac, Völklingen, offices de tourisme…) ? Pour l'instant ils restent, ouverts dans la même fenêtre.
 - [x] Livre d'or Nuitrésa : vide, retiré de la page Avis le 27/12 (Sébastien). À remettre le jour où des avis y sont déposés (commentaire dans `src/templates/pages/avis.html`).
-- [ ] {legal} Qui a créé le logo (Synchro, 2014 ?) pour le créditer dans les mentions légales ? SIRET et forme juridique à vérifier. L'hébergeur affiché est DECLIC : ses coordonnées exactes sont à obtenir (voir section 6).
+- [ ] {legal} Qui a créé le logo (Synchro, 2014 ?) pour le créditer dans les mentions légales ? Forme juridique à préciser (le SIRET 478 447 790 00013 et le code APE 5520Z sont affichés depuis le 27/12). L'hébergeur affiché est DECLIC : ses coordonnées exactes sont à obtenir (voir section 6).
 - [ ] {faq} Page « Questions fréquentes » : 12 réponses écrites d'après vos directives et l'ancien site (animaux, bébés, horaires, caution 300 €, acompte 25 %, Wi-Fi, commerces). À relire et corriger.
 - [ ] {landing} Trois pages de fond pour Google (gîte accessible PMR, lac de Creutzwald, entre Saint-Avold et Sarrebruck), en français, anglais et allemand : à relire ; signalez toute inexactitude (distances, activités, labels).
 - [ ] Photos : une photo du séjour et une de la façade en été seraient bienvenues.
@@ -217,7 +217,9 @@ attente, 23 factures à éditer, 3 questionnaires à envoyer ; passage Covid et 
 **Version corrigée dans la nuit du 27/12** (week-end : 3 nuits = vendredi, samedi et dimanche) : la section 1 et
 la question 2 disent la nouvelle règle. Mise à jour une dernière fois le même soir : rubrique « Taxe de séjour »,
 consigne de fin de séjour complétée, boutons « Appeler », retour à l'accueil avec un message après une demande, et
-les deux demandes d'essai « NADLER TEST » à refuser puis supprimer. C'est cette dernière version qui est à envoyer.
+les deux demandes d'essai « NADLER TEST » à refuser puis supprimer. Puis, dans la nuit, la question 20 : elle ne
+demande plus le SIRET (affiché, avec le code APE 5520Z), seulement le créateur du logo et la forme juridique.
+C'est cette dernière version qui est à envoyer.
 
 - [ ] Q1 formule de réservation (simple demande, 48 h, téléphone ou e-mail) · Q2 tarifs du week-end tels qu'affichés ·
       Q3 moyens de paiement · Q4 taxe de séjour 2027 · Q5 tarifs selon la saison · Q6 clients habituels.
@@ -225,7 +227,7 @@ les deux demandes d'essai « NADLER TEST » à refuser puis supprimer. C'est cet
       Q10 appel avant réservation en ligne, art. 4 bis.
 - [ ] Q11 coordonnées · Q12 fiche « L'essentiel » · Q13 avis mis en avant · Q14 trois distances · Q15 liens
       touristiques · Q16 labels · Q17 texte « Le domaine » · Q18 vidéos · Q19 photos des fiches Nuitrésa ·
-      Q20 mentions légales (logo, SIRET, forme juridique) · Q21 relectures (FAQ, pages pour Google, bandeau).
+      Q20 mentions légales (logo, forme juridique ; SIRET et code APE affichés, donnés par Sébastien le 27/12) · Q21 relectures (FAQ, pages pour Google, bandeau).
 - [ ] Q22 qui écrit à l'assistance Nuitrésa pour la règle du week-end.
 - [ ] À la réception des réponses : les reporter ici, dans `CLAUDE.md`, sur le site et, pour le contrat type,
       seulement après validation écrite de Sébastien.
@@ -426,6 +428,10 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 
 ## 7. Avant la mise en ligne définitive (étape 4)
 
+- [ ] Mentions légales, à corriger avant la livraison — **signalé à Sébastien le 27/12 (nuit), en attente de sa
+      réponse** : le paragraphe « Crédits » dit encore « hébergé par GitHub Pages » (l'hébergeur affiché doit être
+      DECLIC) et « Google Fonts » (les polices sont hébergées sur le site) ; « Données personnelles » ne parle que
+      de l'e-mail, pas du formulaire de demande Nuitrésa ni de la visite virtuelle (hdmedia).
 - [ ] `build.py --prod` ; `check.py` 0 erreur ; tests verts ; balayage ; relecture des 7 langues.
 - [ ] `tools/package.py` → zip ; livraison à DECLIC ; mise en ligne par DECLIC ; vérification en ligne
       (HTTPS, langues, formulaire, calendriers, redirections, 404).
@@ -478,3 +484,5 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] 27/12 (nuit) — Page Réservation : rubrique « Taxe de séjour » à part, consigne de fin de séjour en encadré et
       complétée ; boutons « Appeler » mis en avant (en-tête, barre du bas, au-dessus du formulaire, pied de page) ;
       accueil : fenêtre « Votre demande est bien envoyée » pour le retour du formulaire Nuitrésa, dans les 7 langues.
+- [x] 27/12 (nuit) — Mentions légales : code APE 5520Z ajouté à côté du SIRET (« Éditeur du site », 7 langues) ;
+      valeurs de référence dans `shared.json`, test ; question 20 du document pour Marc mise à jour.

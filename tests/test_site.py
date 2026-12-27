@@ -420,6 +420,11 @@ async def main():
         ok('page de fond DE : H1, photo d\'illustration, faits, bouton Réserver', await page.locator('h1').count() == 1 and await page.locator('.page-hero img').count() >= 1 and await page.locator('dl.fiche div').count() >= 4 and await page.locator('a.btn[href="reservation.html#demande"]').count() >= 1)
         sm = (ROOT / 'dist/sitemap.xml').read_text(encoding='utf-8')
         ok('sitemap : versions linguistiques (xhtml:link) et pages de fond, sans mentions légales', 'xhtml:link rel="alternate" hreflang="de"' in sm and 'gite-lac-de-creutzwald.html' in sm and 'mentions-legales' not in sm and 'medias.html' not in sm and sm.count('<url>') == 5 * 7 + 9)  # 5 pages × 7 langues + 3 pages de fond × 3 langues
+        shared_js = json.loads((ROOT / 'src/content/shared.json').read_text(encoding='utf-8'))
+        legal_pages = [(ROOT / 'dist' / d / 'mentions-legales.html').read_text(encoding='utf-8') for d in DIRS]
+        ok('mentions légales : SIRET (14 chiffres), code APE (4 chiffres et une lettre) et TVA de shared.json, affichés dans les 7 langues',
+           len(re.sub(r'\D', '', shared_js['siret'])) == 14 and re.fullmatch(r'\d{4}[A-Z]', shared_js['ape']) is not None
+           and all(shared_js[k] in t for t in legal_pages for k in ('siret', 'ape', 'tva')))
         rb = (ROOT / 'dist/robots.txt').read_text(encoding='utf-8')
         ok('robots.txt : site de travail interdit aux moteurs (la version livrée les autorise)', 'Disallow: /' in rb)
         r = await page.goto(f'{BASE}/404.html', wait_until='domcontentloaded')
