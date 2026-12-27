@@ -190,8 +190,9 @@ sont dans `src/content/shared.json` : `nuitresa_key` (clé publique), `nuitresa_
   les deux gîtes sont pris. Choix du gîte, coordonnées et confirmation sont gérés côté Nuitrésa ; le site
   n'héberge aucune donnée client. Capacité, nuits minimum, acompte et dates fermées sont les réglages des fiches
   Nuitrésa (menu Hébergements), pas du site.
-- **Page Avis** : le livre d'or public (`avis-<clé>.html`), alimenté par le questionnaire de satisfaction que
-  Nuitrésa envoie après chaque séjour.
+- **Page Avis** : le livre d'or public de Nuitrésa (`avis-<clé>.html`, alimenté par le questionnaire de
+  satisfaction envoyé après chaque séjour) n'y est plus affiché depuis le 27/12 : il était vide. Un commentaire
+  dans `src/templates/pages/avis.html` dit comment le remettre.
 
 La langue des cadres et du formulaire suit celle de la page (FR, EN, DE, ES ; anglais pour les autres). Pour
 changer de clé, d'identifiants de gîtes ou de version du script, modifier `shared.json` et régénérer.
@@ -240,7 +241,7 @@ Le détail, écrit pour Marc, est dans `docs/Guide-site-Domaine-du-Geisberg.pdf`
 ## Choix techniques (robustesse et vitesse)
 
 - Site statique, sans base de données ni dépendance JavaScript externe (hormis les cadres Nuitrésa : calendriers
-  sur Les gîtes, formulaire sur Réservation, livre d'or sur Avis — chargés à la demande) : rien à mettre à jour,
+  et formulaire sur Réservation — chargés à la demande) : rien à mettre à jour,
   rien qui casse.
 - Chaque photo existe en plusieurs tailles (`srcset`) et porte ses dimensions : un téléphone ne télécharge
   pas la version 1920 px, et la page ne « saute » pas pendant le chargement. La première photo du bandeau

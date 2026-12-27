@@ -120,12 +120,12 @@
     "gites_eyebrow": "Les gîtes",
     "gites_h": "Deux gîtes identiques",
     "gites_lead": "Réservez l'un des deux, ou les deux pour un groupe.",
-    "gites_p": "Chaque gîte est un appartement de 60 m² en rez-de-jardin de la maison, avec son entrée indépendante, sa terrasse et son parking : un séjour avec cuisine intégrée, deux chambres de deux lits, une salle d'eau accessible aux personnes à mobilité réduite. Les deux sont aménagés et équipés de la même façon, avec la même vue sur la prairie.",
+    "gites_p": "Chaque gîte est un appartement de 60 m² en rez-de-jardin de la maison, avec son entrée indépendante, sa terrasse et son parking : un séjour avec cuisine ouverte, deux chambres de deux lits, une salle d'eau accessible aux personnes à mobilité réduite. Les deux sont aménagés et équipés de la même façon, avec la même vue sur la prairie.",
     "fiche_h": "L'essentiel",
     "fiche": [
       [
         "Capacité",
-        "De 1 à 4 personnes : 2 chambres de 2 lits (90 × 190 cm). Un couchage d'appoint dans le salon est possible sur demande."
+        "De 1 à 4 personnes : 2 chambres de 2 lits (90 × 190 cm). Une chauffeuse est transformable en lit de 90 cm dans le séjour."
       ],
       [
         "Surface",
@@ -137,7 +137,7 @@
       ],
       [
         "Cuisine",
-        "Intégrée au séjour : plaque à induction, four, micro-ondes, lave-vaisselle, lave-linge, congélateur"
+        "Ouverte sur le salon : plaque à induction, four, micro-ondes, lave-vaisselle, lave-linge, congélateur"
       ],
       [
         "Confort",
@@ -145,7 +145,7 @@
       ],
       [
         "Extérieur",
-        "Salon de jardin, barbecue, parking privé, VTT à disposition"
+        "Salon de jardin, barbecue, parking privé"
       ],
       [
         "Animaux",
@@ -157,7 +157,7 @@
       ],
       [
         "Tarifs",
-        "À partir de 300 € le week-end, 420 € la semaine, toutes charges comprises"
+        "Week-end : 2 nuits 300 € (vendredi-samedi ou samedi-dimanche), 3 nuits 350 € (samedi-dimanche-lundi) ; semaine : 420 €. Toutes charges comprises."
       ]
     ],
     "equip_h": "Tout l'équipement",
@@ -178,7 +178,7 @@
         [
           "2 chambres de 2 lits de 90 × 190 cm (rapprochables)",
           "Lits faits à l'arrivée, draps fournis",
-          "Couchage d'appoint possible dans le salon, sur demande",
+          "Chauffeuse transformable en lit de 90 cm dans le séjour",
           "Lit bébé, baignoire et chaise haute sur demande"
         ]
       ],
@@ -195,8 +195,7 @@
         [
           "Terrasse privée avec salon de jardin",
           "Barbecue",
-          "Parking privé",
-          "VTT à disposition"
+          "Parking privé"
         ]
       ],
       [
@@ -303,7 +302,6 @@
       "Les champs au-dessus du domaine, en lisière de la forêt du Warndt",
       "Le chemin le long du verger, un matin de gel",
       "L'église de Varsberg",
-      "La grotte de Lourdes de Varsberg",
       "La forêt du Warndt au printemps",
       "Borne frontière de 1830, forêt de Carling"
     ]
@@ -311,7 +309,6 @@
   "gites": {
     "captions": [
       "Chambre, lit double ou deux lits séparés",
-      "Chambre à deux lits",
       "Le séjour, ouvert sur la terrasse",
       "Le coin repas et sa table en chêne",
       "La cuisine équipée",
@@ -328,28 +325,31 @@
     "prices_h": "Tarifs",
     "prices_p": "Par gîte, toutes charges comprises. Les deux gîtes sont au même tarif.",
     "prices": {
-      "we2": "Week-end, 2 nuits — arrivée le vendredi",
-      "we3": "Week-end, 3 nuits — du vendredi au lundi",
+      "we2": "Week-end, 2 nuits — vendredi et samedi, ou samedi et dimanche",
+      "we3": "Week-end, 3 nuits — samedi, dimanche et lundi",
       "mid4": "4 nuits en semaine — arrivée du dimanche au jeudi",
       "week": "5, 6 ou 7 nuits",
       "extra": "Nuit supplémentaire, au-delà de 7 nuits"
     },
-    "prices_note": "En semaine, 4 nuits minimum. Acompte de 25 % à la réservation, solde 15 jours avant l'arrivée. Une caution de 300 € peut être demandée. Taxe de séjour en sus. Règlement par virement, chèque, chèques-vacances ANCV ou espèces ; pas de paiement en ligne.",
-    "prices_example": "Exemples : du vendredi au dimanche, 300 € ; du lundi au vendredi, 300 € ; une semaine entière, 420 € ; dix nuits, 600 €.",
+    "prices_note": "En semaine, 4 nuits minimum. Acompte de 25 % à la réservation, solde 15 jours avant l'arrivée. Une caution de 300 € peut être demandée. Taxe de séjour payable sur place : elle apparaît sur la facture et s'ajoute au montant de la location. Règlement par virement, chèque, chèques-vacances ANCV ou espèces ; pas de paiement en ligne.",
+    "prices_example": "Exemples : du vendredi au dimanche, 300 € ; du samedi au mardi, 350 € ; du lundi au vendredi, 300 € ; une semaine entière, 420 € ; dix nuits, 600 €.",
+    "rule_big": "Moins de 4 nuits : uniquement le week-end",
+    "leave_note": "À la fin du séjour, le gîte doit être rendu propre, vaisselle lavée, séchée et rangée.",
     "included_h": "Inclus dans le prix",
     "included": [
       "Lits faits à l'arrivée, draps fournis",
       "Toutes les charges : électricité, eau, chauffage au sol",
-      "Ménage de finition offert — le gîte est rendu propre, vaisselle lavée et rangée",
+      "Ménage de finition offert",
       "Wi-Fi fibre, parking, animaux (2 maximum)"
     ],
     "not_included_h": "Non fourni",
     "not_included": [
       "Serviettes de bain",
-      "Taxe de séjour : 1,50 € par adulte et par nuit, ajoutée au total de la réservation"
+      "Taxe de séjour : 1,50 € par adulte et par nuit, ajoutée au total de la réservation (touristes adultes uniquement)",
+      "Pour les professionnels en déplacement, la taxe de séjour ne s'applique pas (justificatif de l'employeur à fournir)"
     ],
     "form_h": "Demande de réservation",
-    "form_p": "Ce formulaire envoie une simple demande, sans paiement : indiquez vos dates et le nombre de personnes, nous vous répondons sous 48 h et la réservation se finalise avec nous, par téléphone ou par e-mail. Un séjour de 2 ou 3 nuits est un week-end, avec arrivée le vendredi, au tarif week-end ci-dessus ; en semaine, le séjour minimum est de 4 nuits. Pour une arrivée dans moins de 48 h, appelez-nous directement.",
+    "form_p": "Ce formulaire envoie une simple demande, sans paiement : indiquez vos dates et le nombre de personnes, nous vous répondons sous 48 h et la réservation se finalise avec nous, par téléphone ou par e-mail. Un séjour de 2 ou 3 nuits est un week-end, au tarif week-end ci-dessus (arrivée le vendredi ou le samedi pour 2 nuits, le samedi pour 3 nuits) ; en semaine, le séjour minimum est de 4 nuits. Pour une arrivée dans moins de 48 h, appelez-nous directement.",
     "access_h": "Venir au Domaine du Geisberg",
     "access": [
       "Varsberg se trouve entre Saint-Avold et Creutzwald, à 40 minutes de Metz et 30 minutes de Sarrebruck.",
@@ -388,9 +388,7 @@
     "avis_h1": "Avis et labels",
     "where_h": "Où nous trouver",
     "where_p": "Nous sommes aussi présents sur ces sites : vous pouvez y réserver, mais la réservation en direct reste la plus simple et la moins chère.",
-    "labels_h": "Nos labels",
-    "guestbook_h": "Livre d'or",
-    "guestbook_p": "Les avis déposés par nos hôtes après leur séjour, recueillis par notre outil de réservation."
+    "labels_h": "Nos labels"
   },
   "medias": {
     "h1": "En images",
@@ -439,7 +437,7 @@
     "items": [
       [
         "Combien de personnes peuvent loger dans un gîte ?",
-        "Chaque gîte accueille de 1 à 4 personnes, dans deux chambres de deux lits de 90 × 190 cm (rapprochables en lit double). Un couchage d'appoint dans le salon est possible sur demande. Les deux gîtes étant identiques, un groupe peut réserver les deux : jusqu'à 8 personnes."
+        "Chaque gîte accueille de 1 à 4 personnes, dans deux chambres de deux lits de 90 × 190 cm (rapprochables en lit double). Une chauffeuse est transformable en lit de 90 cm dans le séjour. Les deux gîtes étant identiques, un groupe peut réserver les deux : jusqu'à 8 personnes."
       ],
       [
         "Peut-on venir avec son chien ou son chat ?",
@@ -451,11 +449,11 @@
       ],
       [
         "Peut-on réserver pour un week-end ?",
-        "Oui : 2 nuits (du vendredi au dimanche) pour 300 €, ou 3 nuits (du vendredi au lundi) pour 350 €. En semaine, le séjour minimum est de 4 nuits, avec une arrivée du dimanche au jeudi."
+        "Oui : 2 nuits (vendredi et samedi, ou samedi et dimanche) pour 300 €, ou 3 nuits (samedi, dimanche et lundi) pour 350 €. En semaine, le séjour minimum est de 4 nuits, avec une arrivée du dimanche au jeudi."
       ],
       [
         "Que comprend le prix ?",
-        "Tout, hors taxe de séjour (1,50 € par adulte et par nuit, ajoutée au total de la réservation) : l'électricité, l'eau, le chauffage, le Wi-Fi fibre, le parking, les draps, les lits faits à l'arrivée et le ménage de finition — le gîte est simplement rendu propre, vaisselle lavée et rangée. Les serviettes de bain ne sont pas fournies."
+        "Tout, hors taxe de séjour (1,50 € par adulte et par nuit, ajoutée au total de la réservation) : l'électricité, l'eau, le chauffage, le Wi-Fi fibre, le parking, les draps, les lits faits à l'arrivée et le ménage de finition. À la fin du séjour, le gîte doit être rendu propre, vaisselle lavée, séchée et rangée. Les serviettes de bain ne sont pas fournies."
       ],
       [
         "Comment réserver et payer ?",
@@ -557,7 +555,7 @@
         [
           "La forêt du Warndt tout autour",
           [
-            "Le domaine est posé sur la colline qui domine Varsberg, en lisière de la forêt du Warndt, l'un des grands massifs de Moselle-Est. Les chemins de randonnée et de VTT partent du jardin, sans traverser de route ; des VTT sont à votre disposition.",
+            "Le domaine est posé sur la colline qui domine Varsberg, en lisière de la forêt du Warndt, l'un des grands massifs de Moselle-Est. Les chemins de randonnée et de VTT partent du jardin, sans traverser de route.",
             "Le soir, on dîne sur la terrasse face à la prairie, avec les chevaux et le chant des oiseaux qui a donné son nom au lieu-dit : Vogelsgesang."
           ]
         ],

@@ -306,7 +306,6 @@
     "autour/champs-eolienne",
     "autour/chemin-hiver",
     "autour/varsberg-1",
-    "autour/varsberg-2",
     "autour/foret-warndt-1",
     "autour/foret-warndt-2"
   ],
@@ -345,7 +344,6 @@
   "virtual_tour_https": "https://www.hdmedia.fr/visite-virtuelle/hd/cbpQep88m-gites-du-geisberg-varsberg-57.html",
   "gites": [
     "gites/chambre-lit-double",
-    "gites/chambre-deux-lits",
     "gites/sejour-vue-terrasse",
     "gites/sejour-table",
     "gites/cuisine",

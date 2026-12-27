@@ -104,8 +104,11 @@ sont des interprétations en attente de validation.
   demandes » et n'engage rien ; la réservation se **finalise par téléphone ou par e-mail** avec Marc ou Agnès,
   qui l'acceptent ensuite dans Nuitrésa. Durée minimale du formulaire : **2 nuits** (remise le 27/12 soir ;
   5 nuits pendant quelques heures le même jour). Le site doit **préciser que 2 ou 3 nuits = un week-end**
-  (arrivée le vendredi) au tarif week-end, et 4 nuits minimum en semaine : Nuitrésa ne sait pas l'imposer,
-  c'est la réponse de Marc ou Agnès qui fait respecter la règle.
+  (arrivée le vendredi, ou le samedi depuis le 27/12 soir : voir « Tarifs ») au tarif week-end, et 4 nuits
+  minimum en semaine : Nuitrésa ne sait pas l'imposer, c'est la réponse de Marc ou Agnès qui fait respecter la
+  règle.
+- **Photos des fiches** (accord de Sébastien, 27/12 soir) : la photo « Chambre à deux lits », que Marc a fait
+  retirer du site, est **retirée des deux fiches Nuitrésa** depuis le 27/12 (il en reste 7 par gîte).
 - **Réservation tardive** (Sébastien, 27/12 ; remplace la directive du 18/10) : pas de réservation en ligne pour
   une arrivée dans moins de 48 h ; une réservation de dernière minute reste possible en appelant directement
   Marc ou Agnès, et le site le dit. Réglage du 27/12 sur les deux gîtes : « La veille, jusqu'à 1h00 », le choix
@@ -113,8 +116,14 @@ sont des interprétations en attente de validation.
   concepteur).
 - **Grille** (Sébastien, 27/12) : 5, 6 ou 7 nuits 420 €, puis 60 € par nuit à partir de la 8e. Déjà en place
   jusqu'à 16 nuits ; cases de 17 à 30 nuits remplies le 27/12 sur les deux gîtes (1 020 € … 1 800 €). Au-delà
-  de 30 nuits la grille n'a pas de case, et la durée maximale est « pas de limitation » **[À CONFIRMER : la
-  plafonner à 30 nuits]**. La grille n° 2 (sans dates, anciens prix) n'a pas été touchée.
+  de 30 nuits la grille n'a pas de case, et la durée maximale reste « pas de limitation » : **ne rien
+  plafonner dans Nuitrésa** (Sébastien, 27/12 soir).
+- **Ménage dans Nuitrésa** (Sébastien, 27/12 soir : « nettoie, et enlève l'histoire des bons cadeaux ») :
+  « Bon cadeau » est **décoché sur les deux gîtes** depuis le 27/12 ; la grille n° 2 (sans dates, anciens prix)
+  est à nettoyer ; le détail de ce qui a été fait est dans `TODO.md` § 5.
+- **Contrat type** (Sébastien, 27/12 soir : « fais ce qui est défini et au mieux ») : y reporter ce qui est
+  décidé (solde 15 jours avant l'arrivée, plus de carte bancaire, passage Covid et phrase d'annulation sans
+  frais à remettre si leur texte est retrouvé), sans rien inventer ; le détail est dans `TODO.md` § 5.
 
 ### Sécurité (audit du 20/10, règles permanentes)
 - **Aucun secret dans le dépôt** (public) : ni mot de passe, ni fragment, ni jeton ; les seules valeurs
@@ -164,6 +173,10 @@ sont des interprétations en attente de validation.
   de fond (FR/EN/DE), 404, sitemap multilingue.
 - Mettre en avant les failles de l'ancien site dans les notes pour Marc, si elles sont plus critiques que
   celles du nouveau — pour accélérer la bascule (Sébastien, 20/10).
+- **Remarques de Marc : vérifier sur la version française.** Le 27/12, une partie de ses remarques venait de
+  la version allemande du site, retraduite en français par son navigateur (« Walsberg », « Saint-Avorde »,
+  « manoir », « VTT disponibles à la location », « cuisine connectée »…) : ces mots n'existent pas dans la
+  version française. Avant d'appliquer une remarque de vocabulaire, la retrouver dans le texte français.
 
 ## 3. Notes pour Marc (mode « Notes ») et TODO.md
 
@@ -197,22 +210,27 @@ sont des interprétations en attente de validation.
 
 ### Les gîtes
 - 60 m², 2 chambres (2 lits de 90 × 190 chacune), salle d'eau accessible (douche à l'italienne, WC),
-  séjour avec cuisine intégrée, terrasse privée. **Capacité affichée : 4 personnes.**
-- Couchage d'appoint : 1 chauffeuse convertible (90 cm) dans le salon, **à ne pas mettre en avant**
-  (« doit rester exceptionnel ») : **une seule ligne discrète dans la fiche** (validé 20/10), jamais dans
-  les chiffres clés.
+  séjour avec cuisine **ouverte sur le salon** (formule de Marc, 27/12 ; « intégrée au séjour » auparavant),
+  terrasse privée. **Capacité affichée : 4 personnes.**
+- Couchage d'appoint : la formule de Marc du 27/12, **« Une chauffeuse est transformable en lit de 90 cm dans
+  le séjour »**, remplace « un couchage d'appoint dans le salon est possible sur demande ». Toujours **à ne
+  pas mettre en avant** (« doit rester exceptionnel ») : une ligne dans la fiche, une dans le tiroir des
+  équipements, une dans la FAQ, jamais dans les chiffres clés.
 - **Un gîte doit pouvoir être réservé même pour une personne seule** (Sébastien, 20/10) : la capacité
   affichée (4) est un maximum, pas un minimum. Le site le dit (« de 1 à 4 personnes ») et Nuitrésa sera
   réglé ensuite par Marc : réservable de **1 à 5 personnes** (bébés en plus, à discuter).
 - Équipements : **plaque à induction** (pas vitrocéramique), four, micro-ondes, lave-vaisselle, lave-linge,
   congélateur, téléviseur écran plat, **Wi-Fi fibre**, chauffage au sol par géothermie, salon de jardin,
-  barbecue, équipement bébé (lit, baignoire, chaise haute sur demande), VTT à disposition, parking privé,
+  barbecue, équipement bébé (lit, baignoire, chaise haute sur demande), parking privé,
   animaux acceptés (2 maximum, sans supplément), gîte non fumeur.
+- **Pas de VTT à disposition** (Marc et Sébastien, 27/12) : la mention est retirée partout (fiche, tiroir des
+  équipements, page de fond du lac de Creutzwald). Les chemins de VTT des alentours restent cités.
 - **Pas de surfaces par pièce** (« n'apporte rien ») : supprimées, pas même dans un tiroir.
 - Les équipements **peuvent rester sur la même page** que les photos et la description.
 - Inclus dans le prix : **lits faits à l'arrivée**, draps fournis, **toutes charges incluses** (électricité,
-  eau, chauffage au sol), **ménage de finition offert** (le logement est rendu propre : vaisselle lavée et
-  rangée), **serviettes de bain NON fournies**.
+  eau, chauffage au sol), **« Ménage de finition offert »** tout court (Marc, 27/12), **serviettes de bain NON
+  fournies**. Sous la liste « Non fourni », la phrase de Marc : **« À la fin du séjour, le gîte doit être rendu
+  propre, vaisselle lavée, séchée et rangée. »** (`reservation.leave_note` ; reprise dans la FAQ).
 - Texte « gîtes jumeaux » (validé par Sébastien le 20/10) : **« Deux gîtes identiques. Réservez l'un des
   deux, ou les deux pour un groupe. »**
 - Horaires : arrivée à partir de 16 h, départ avant 10 h (comme dans Nuitrésa).
@@ -220,33 +238,50 @@ sont des interprétations en attente de validation.
 ### Tarifs (Marc, 20/10) — par gîte
 | Séjour | Conditions | Prix |
 |---|---|---|
-| Week-end, 2 nuits | arrivée vendredi (vendredi + samedi) | 300 € |
-| Week-end, 3 nuits | arrivée vendredi (vendredi + samedi + dimanche) | 350 € |
+| Week-end, 2 nuits | nuits vendredi + samedi, ou samedi + dimanche (arrivée vendredi ou samedi) | 300 € |
+| Week-end, 3 nuits | nuits samedi + dimanche + lundi (arrivée samedi) ; plus de 3 nuits du vendredi au lundi depuis le 27/12 (soir) | 350 € |
 | Semaine, 4 nuits | arrivée dimanche, lundi, mardi, mercredi ou jeudi ; **minimum 4 nuits hors week-end** | 300 € |
 | 5, 6 ou 7 nuits | — | 420 € |
 | Nuit supplémentaire, au-delà de 7 nuits (Sébastien, 27/12) | — | 60 € |
 
 - **Grille confirmée par Marc le 27/12.** Il veut que les séjours de 2 et 3 nuits ne soient possibles que le
-  week-end (arrivée le vendredi ; 3 nuits = départ le lundi) et demande que **Nuitrésa adapte son logiciel** :
+  week-end (le matin : arrivée le vendredi, 3 nuits = départ le lundi ; remplacé le soir par la liste
+  ci-dessous) et demande que **Nuitrésa adapte son logiciel** :
   aujourd'hui, Nuitrésa ne règle les jours d'arrivée que globalement par hébergement et n'a qu'un seul minimum
   de nuits. Depuis le 27/12 (soir, Sébastien) : le formulaire n'envoie qu'une demande, à partir de 2 nuits ;
   le site précise que 2 ou 3 nuits = un week-end au tarif week-end et 4 nuits minimum en semaine ; Marc ou
   Agnès font respecter la règle en répondant (section 2, Nuitrésa).
+- **Week-end : la liste de Marc du 27/12 (soir) fait foi** (Sébastien : « prends en compte la dernière
+  liste ») — nuits du **vendredi et du samedi : 300 €** ; du **samedi et du dimanche : 300 €** ; du **samedi,
+  du dimanche et du lundi : 350 €**. Ce sont des nuits (Sébastien) : on peut donc arriver le samedi, et le
+  week-end de 3 nuits du vendredi au lundi **n'existe plus**. Le site le dit partout : grille, exemples (« du
+  samedi au mardi, 350 € »), texte du formulaire, FAQ, fiche de l'accueil (qui ne dit plus « à partir de
+  300 € »). 3 nuits de week-end (350 €) coûtent plus cher que 4 nuits en semaine (300 €) : c'est voulu
+  (Sébastien). Dans Nuitrésa le prix ne dépend que de la durée (3 nuits = 350 €) : rien à y changer.
+- **« Moins de 4 nuits : uniquement le week-end »** s'affiche **en grand** en tête des tarifs de la page
+  Réservation (`reservation.rule_big`, classe `.callout`). Marc proposait « en grand ou en message
+  clignotant » : en grand, sans clignotement (lisibilité, accessibilité).
 - **Acompte : 25 %**, il valide la réservation ; **solde 15 jours avant l'arrivée** (Marc, 27/12). Clients
   habituels : arrangement direct avec Marc (paiement sur place, ni acompte ni caution), non affiché sur le
   site **[À CONFIRMER]**.
 - **Taxe de séjour : 1,50 € par adulte et par nuit** (montant confirmé par Marc le 27/12), **encaissée avec le
   séjour** : Nuitrésa l'ajoute au total, le site le dit. Les mineurs en sont exonérés par la loi (art.
   L. 2333-31 du CGCT), d'où « par adulte » **[À CONFIRMER : vérifier que Nuitrésa ne compte que les adultes]**.
-  Marc l'applique aux touristes, pas aux travailleurs (Sébastien, 27/12) : cas réglé à la main, le site n'entre
-  pas dans ce détail.
+  Marc l'applique aux touristes, pas aux travailleurs. **Depuis le 27/12 (soir), le site le dit**, avec les
+  formules de Marc : « payable sur place : elle apparaît sur la facture et s'ajoute au montant de la location »
+  (note des tarifs), « touristes adultes uniquement » et « Pour les professionnels en déplacement, la taxe de
+  séjour ne s'applique pas (justificatif de l'employeur à fournir) » (liste « Non fourni »). Claude a signalé un
+  doute : la loi ne prévoit que quatre exonérations (mineurs, saisonniers employés dans la commune, hébergement
+  d'urgence, loyer inférieur à un seuil), pas les salariés en déplacement. Sébastien a confirmé (« c'est exonéré
+  dans la communauté de communes du Warndt », puis « applique ce que je t'ai confirmé ») ; le texte de la
+  communauté de communes n'a pas été trouvé en ligne.
 - **Pas de carte bancaire ni de Stripe** (Sébastien, 27/12 soir ; remplace « carte bancaire : oui, avec Stripe »,
   réponse de Marc du même jour). Le site annonce : règlement par virement, chèque, chèques-vacances ANCV ou
   espèces (les moyens cochés dans Nuitrésa et cités au contrat type), pas de paiement en ligne
   **[À CONFIRMER par Marc : la liste des moyens]**.
 - **Caution : 300 €, non systématique** (Marc, 27/12). L'empreinte bancaire qu'il avait choisie supposait
-  Stripe : abandonnée le 27/12 (soir). Le site dit « peut être demandée », sans préciser le moyen
-  **[À CONFIRMER : par chèque à l'arrivée, comme au contrat type ?]**.
+  Stripe : abandonnée le 27/12 (soir). Le site dit « peut être demandée » ; **ne pas préciser sa forme pour
+  l'instant** (Sébastien, 27/12 soir).
 - Le site affiche cette grille ; elle est reportée dans Nuitrésa depuis le 06/12 (prix selon la durée).
 
 ### Pages et structure
@@ -266,6 +301,7 @@ sont des interprétations en attente de validation.
   « En images » le propose aussi en premier onglet. Un seul composant (`partials/_diapo.html` + `site.js`).
 - **Page Avis : ne rien changer** (Marc l'aime bien) — sauf les liens, retirés le 22/10 (voir « Liens »).
   La mention « Superhôte Airbnb » et la note Airbnb **restent** (Marc, 27/12 : « tout garder »).
+  **Exception du 27/12 (Sébastien)** : le **livre d'or Nuitrésa**, vide, est retiré de la page.
 - **Liens** (Marc, 22/10) : **aucun lien vers les plateformes de réservation ni vers les sites des labels**
   (Gîtes de France, Clévacances, Airbnb, Abritel…) — logos et notes affichés sans lien. Les liens utiles au
   visiteur (sites touristiques, mairie, carte, visite 360°) restent, et **tout lien s'ouvre dans la même
@@ -275,7 +311,11 @@ sont des interprétations en attente de validation.
 - **Visite 360°** (hdmedia, 2015) : conservée, onglet nommé « Visite du gîte ».
 - Photos : **retirer la photo de nuit de la maison sous la neige** (mur sali) partout — bandeau d'accueil,
   diaporama, partage. Ne pas insister sur le lit du salon dans les photos. Marc a envoyé des photos
-  récentes (à abonder).
+  récentes (à abonder). **Retirées le 27/12 (Marc)** : « Chambre à deux lits » (galerie des gîtes et
+  diaporama, soit 7 et 16 photos) et « La grotte de Lourdes de Varsberg » (galerie des alentours ; son crédit
+  est retiré des mentions légales). L'original de la première reste dans `assets/photos-sources/`.
+- **Ne pas modifier l'itinéraire pour aller à Varsberg** (Sébastien, 27/12) ; la ligne « Gîtes ruraux ·
+  Varsberg · Moselle » reste telle quelle (« surtout pas Walsberg »).
 - **Bandeau d'accueil** (Sébastien, 20/10) : d'abord **7 secondes fixes** (4 + 3, Sébastien 22/10) sur la photo d'Agnès, Marc et
   Urielle, puis les autres photos avec **zoom + déplacement** (effet Ken Burns) : chaque photo **part de
   loin** (échelle 1, photo entière) puis zoome lentement en glissant vers son point focal, quitte à zoomer
@@ -296,8 +336,9 @@ sont des interprétations en attente de validation.
 
 ### Réservation et Nuitrésa (côté site)
 - Nuitrésa remplace Bed Booking. Le site intègre : le **formulaire v2** (un seul pour les deux gîtes,
-  option « estimation globale des disponibilités »), les **calendriers publics** par gîte (ids 1100 et
-  1101) et le **livre d'or**. Clé et identifiants dans `src/content/shared.json`.
+  option « estimation globale des disponibilités ») et les **calendriers publics** par gîte (ids 1100 et
+  1101). Le **livre d'or** Nuitrésa, vide, a été retiré le 27/12 (un commentaire dans `avis.html` dit comment
+  le remettre). Clé et identifiants dans `src/content/shared.json`.
 - Le site reste **100 % statique** : aucune donnée client, aucun paiement ne transite par lui.
 - **Réservation en ligne rouverte sur le site de travail le 27/12** (Sébastien : « redonner la possibilité
   d'afficher le formulaire de réservation directement, pour pouvoir essayer sans code » ; Marc ne trouvait pas
@@ -314,7 +355,8 @@ sont des interprétations en attente de validation.
 - **Ce que la page Réservation annonce depuis le 27/12 (soir)** (Sébastien), dans les 7 langues : le bloc du
   formulaire s'intitule « Demande de réservation » ; le formulaire envoie une simple demande, sans paiement ;
   réponse sous 48 h, la réservation se finalise par téléphone ou par e-mail ; 2 ou 3 nuits = un week-end
-  (arrivée le vendredi) au tarif week-end, 4 nuits minimum en semaine ; arrivée dans moins de 48 h : appeler
+  (arrivée le vendredi ou le samedi) au tarif week-end, 4 nuits minimum en semaine ; en grand, « Moins de
+  4 nuits : uniquement le week-end » ; arrivée dans moins de 48 h : appeler
   directement ; les deux téléphones sont affichés juste au-dessus du formulaire ; la grille a une ligne « Nuit
   supplémentaire, au-delà de 7 nuits : 60 € » (`shared.json` → `prices`, clé `extra`) ; acompte de 25 %, solde
   15 jours avant l'arrivée, règlement par virement, chèque, chèques-vacances ANCV ou espèces, pas de paiement
@@ -348,5 +390,8 @@ Voir `TODO.md`. Depuis les réponses de Marc du 27/12, restent à trancher (`TOD
 des corrections du contrat type Nuitrésa, la règle week-end (réponse de Nuitrésa), la limite pour les enfants,
 l'avis de Marc sur la formule du 27/12 (simple demande par le formulaire, réservation finalisée par téléphone ou
 e-mail, ni carte ni Stripe), les moyens de paiement et la caution à annoncer, la durée maximale (30 nuits ?)
-et la date de bascule (objectif initial : fin décembre 2026). Restent aussi les questions à Marc de la
+et la date de bascule (objectif initial : fin décembre 2026). **Réponses de Sébastien du 27/12 (soir)** : on
+ne précise ni limite pour les enfants ni date de bascule pour l'instant ; pas de plafond de durée dans
+Nuitrésa ; la forme de la caution n'est pas précisée ; la liste des moyens de paiement reste à faire confirmer
+par Marc. Restent aussi les questions à Marc de la
 section 4 du TODO et le verdict sur l'inclinaison 3D du bandeau.

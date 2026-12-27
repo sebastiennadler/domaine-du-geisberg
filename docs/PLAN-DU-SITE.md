@@ -47,23 +47,27 @@ automatique. Titres *Playfair Display* (600/700), texte *Nunito Sans* (400/700/8
   notre région et pays. L'usage régulier des langues allemandes et anglaises est un exercice plaisant et
   dépaysant. »
 - Gîtes jumeaux : « Deux gîtes identiques. Réservez l'un des deux, ou les deux pour un groupe. » (validé)
-- Capacité : « de 1 à 4 personnes » (+ couchage d'appoint discret : chauffeuse 90 cm dans le salon).
+- Capacité : « de 1 à 4 personnes » (+ « Une chauffeuse est transformable en lit de 90 cm dans le séjour », formule de Marc du 27/12).
 
 ### 2.2 Fiche d'un gîte (une seule, les deux sont identiques)
-Séjour avec cuisine intégrée · 2 chambres, 2 lits de 90 × 190 chacune · salle d'eau accessible PMR
+Séjour avec cuisine ouverte sur le salon · 2 chambres, 2 lits de 90 × 190 chacune · salle d'eau accessible PMR
 (douche à l'italienne, WC) · 60 m² · terrasse privée, salon de jardin, barbecue · parking privé ·
 Wi-Fi fibre · chauffage au sol par géothermie · plaque à induction, four, micro-ondes, lave-vaisselle,
 lave-linge, congélateur · téléviseur écran plat · équipement bébé sur demande (lit, baignoire, chaise
-haute) · VTT à disposition · animaux acceptés (2 max, sans supplément) · non fumeur · arrivée 16 h,
+haute) · animaux acceptés (2 max, sans supplément) · non fumeur · arrivée 16 h,
 départ 10 h · boulangerie 300 m, restaurant 1 km, supérette 3 km.
 **Inclus** : lits faits à l'arrivée, draps, toutes charges (électricité, eau, chauffage), ménage de
-finition offert (logement rendu propre, vaisselle lavée et rangée). **Non fourni** : serviettes de bain.
+finition offert. **Non fourni** : serviettes de bain ; taxe de séjour (touristes adultes uniquement, pas pour les
+professionnels en déplacement sur justificatif de l'employeur). Puis : « À la fin du séjour, le gîte doit être
+rendu propre, vaisselle lavée, séchée et rangée. » Pas de VTT à disposition (Marc, 27/12).
 
 ### 2.3 Tarifs (par gîte)
-Week-end 2 nuits (arrivée vendredi) 300 € · week-end 3 nuits (arrivée vendredi) 350 € · semaine 4 nuits
-(arrivée dimanche à jeudi, minimum 4 nuits hors week-end) 300 € · 5 à 7 nuits 420 €. Acompte 25 % (il valide la
-réservation), solde 15 jours avant l'arrivée. Taxe de séjour : 1,50 € par adulte et par nuit, ajoutée au total.
-CB (via Stripe), chèques-vacances ANCV. Caution : 300 € par empreinte bancaire, non systématique (Marc, 27/12).
+Week-end 2 nuits (vendredi et samedi, ou samedi et dimanche) 300 € · week-end 3 nuits (samedi, dimanche et
+lundi) 350 € · semaine 4 nuits (arrivée dimanche à jeudi, minimum 4 nuits hors week-end) 300 € · 5 à 7 nuits 420 € · nuit
+supplémentaire au-delà de 7 nuits 60 €. En grand sur la page : « Moins de 4 nuits : uniquement le week-end ».
+Acompte 25 % (il valide la réservation), solde 15 jours avant l'arrivée. Taxe de séjour : 1,50 € par adulte et
+par nuit, payable sur place, portée sur la facture. Règlement par virement, chèque, chèques-vacances ANCV ou
+espèces ; ni carte ni paiement en ligne (Sébastien, 27/12 soir). Caution : 300 €, « peut être demandée ».
 
 ### 2.4 Autour
 Distances validées : lac de Creutzwald 6 km (base nautique, pêche, tennis), piscine de Creutzwald 7 km,
@@ -96,7 +100,7 @@ Menu (5 entrées + bouton « Réserver » toujours visible + langues + thème) :
 | 2 | **Réservation** | `reservation.html` | Disponibilités : 2 calendriers Nuitrésa (Gîte 1, Gîte 2). Tarifs (grille 2.3) + inclus / non fourni. Formulaire Nuitrésa unique (option estimation globale). Accès (itinéraire, train, carte, coordonnées). **Fait le 20/10.** |
 | 3 | **Le domaine & alentours** | `le-domaine.html` | Texte « Le domaine » (à raccourcir ?), galerie du domaine (6 photos), les 6 sites incontournables avec distances et photos, loisirs (puces avec km), liens utiles. |
 | 4 | **En images** | `medias.html` | Trois onglets : Diaporama (plein écran, 5 s, pause, audio), Vidéos (3 clips), Visite du gîte (360° hdmedia). Le même diaporama s'ouvre en superposition depuis le bouton du bandeau d'accueil. |
-| 5 | **Avis** | `avis.html` | **Inchangée** : notes des plateformes, 6 avis, labels, « où réserver », livre d'or Nuitrésa. |
+| 5 | **Avis** | `avis.html` | Notes des plateformes, 6 avis, labels, « où réserver ». Le livre d'or Nuitrésa, vide, a été retiré le 27/12. |
 | — | Mentions légales | `mentions-legales.html` | Éditeur, hébergeur, propriété intellectuelle, données, crédits. Lien en pied de page seulement. |
 | — | Redirections | `gites.html`, `diaporama.html`, `videos.html`, `visite.html`, `autour.html`, `gite-1.html`, `gite-2.html` | Pages de redirection (meta refresh + lien) vers leur nouveau « chez-soi », pour ne casser aucun lien existant. |
 | — | Questions fréquentes | `questions.html` | 12 questions / réponses en tiroirs (`t.faq.items`), données structurées `FAQPage`, 7 langues. Lien en pied de page. **Fait le 20/10.** |
@@ -213,7 +217,7 @@ puis la feuille de style ; les textes de l'interface vont dans `<script type="ap
 - `tests/test_site.py` (Playwright, Chromium, réseau externe coupé, serveur local `python3 -m http.server`
   servant `dist/` sous `/domaine-du-geisberg/`) : contenu et traductions, pages des 7 langues (menu, hreflang,
   CSP, aucun script ni police externe, longueurs titre/description), polices locales, menu et tiroir mobile,
-  bandeau, galerie / visionneuse, diaporama, vidéos, cadres Nuitrésa par langue, livre d'or, boutons Réserver,
+  bandeau, galerie / visionneuse, diaporama, vidéos, cadres Nuitrésa par langue, boutons Réserver,
   notes pour Marc (présence, panneau, absence de secrets), langues, contrastes clair/sombre, FAQ, pages de fond,
   sitemap, 404, redirections, audit d'accessibilité axe-core (WCAG 2.1 A/AA, deux thèmes, FR et DE, zéro
   violation). ≈ 1 040 tests, tous verts.
@@ -258,3 +262,6 @@ cas de doute ou de contradiction et tenir `CLAUDE.md` à jour.
 | 27/12 | Sébastien (après-midi) | Chaque réservation est validée par un propriétaire, Marc ou Agnès (réglage Nuitrésa « Après paiement » = « Une nouvelle demande à accepter ») ; pas de paiement avant la validation, donc pas de paiement en ligne des réservations sur le formulaire (à confirmer : l'acompte sans carte, ou un lien de paiement de l'acompte à demander à Nuitrésa). |
 | 27/12 | Sébastien (après-midi, suite) | Réservation en ligne à partir de 5 nuits seulement (minimum de 5 nuits dans Nuitrésa) ; week-ends (2 ou 3 nuits) et séjours de 4 nuits hors formulaire, par téléphone ou e-mail, saisis à la main par Marc ou Agnès ; 5, 6 ou 7 nuits 420 €, puis 60 € par nuit à partir de la 8e (grille complétée jusqu'à 30 nuits) ; toute réservation en ligne reste validée par un propriétaire, réponse sous 48 h ; pas de réservation en ligne pour une arrivée dans moins de 48 h (réglage le plus strict de Nuitrésa : la veille jusqu'à 1 h ; remplace la directive du 18/10), mais dernière minute possible en appelant directement, et le site le dit ; paiement en ligne envisagé pour ces seuls séjours une fois Stripe relié (remplace « pas de paiement avant la validation »). |
 | 27/12 | Sébastien (soir) | On arrête la facturation et le paiement automatiques : pas de Stripe, pas de carte, pas d'empreinte bancaire (« trop compliqué » ; remplace les formules de l'après-midi et les réponses de Marc sur la carte et l'empreinte) ; plus de « réservation en ligne » mais seulement une « demande de réservation » par le formulaire, sans paiement, finalisée par téléphone ou par e-mail avec Marc ou Agnès ; minimum du formulaire remis à 2 nuits, en précisant sur le site que 2 ou 3 nuits = un week-end au tarif week-end ; « Stripe » retiré des moyens de paiement acceptés dans Nuitrésa. Restent du même jour : réponse sous 48 h, arrivée dans moins de 48 h par téléphone, 60 € par nuit au-delà de 7 nuits. |
+| 27/12 | Marc (remarques après relecture, soir) | En grand : « Moins de 4 nuits uniquement les week-ends » ; « Une chauffeuse est transformable en lit de 90 cm dans le séjour » ; pas de VTT ; cuisine ouverte sur le salon ; « Ménage de finition offert » tout court, et après « Non fourni » : « À la fin du séjour le gîte doit être rendu propre, vaisselle lavée séchée et rangée » ; taxe de séjour payable sur place, portée sur la facture, touristes adultes uniquement, pas pour les professionnels en déplacement (justificatif de l'employeur) ; tarifs week-end : vendredi-samedi 300 €, samedi-dimanche 300 €, samedi-dimanche-lundi 350 € ; retirer la photo « chambre à deux lits » (2e des gîtes, 11e du diaporama) et la 1re de la 2e ligne des alentours. Une partie de ses remarques venait de la version allemande retraduite par son navigateur (« Walsberg », « manoir »…). |
+| 27/12 | Sébastien (soir, suite) | Appliquer les remarques de Marc, sauf l'itinéraire (« garde celui existant ») et la ligne « Gîtes ruraux · Varsberg · Moselle » (inchangée, « surtout pas Walsberg ») ; les jours des tarifs week-end sont des nuits (arrivée possible le samedi) ; l'exonération de taxe de séjour des professionnels est confirmée (« communauté de communes du Warndt ») ; photo à retirer des alentours : la grotte de Lourdes ; la photo « chambre à deux lits » sort aussi des deux fiches Nuitrésa ; retirer le livre d'or Nuitrésa, vide ; « En images » et « Le domaine & alentours » dans une même entrée de menu, nommée « Le domaine & alentours », avec la visite virtuelle mise en avant, navigation simple et claire. |
+| 27/12 | Sébastien (soir, réponses aux dernières questions) | Week-end : la dernière liste de Marc fait foi (3 nuits = samedi, dimanche et lundi ; plus de 3 nuits du vendredi au lundi) ; 3 nuits de week-end plus chères que 4 nuits en semaine, c'est voulu ; taxe de séjour : appliquer ce qui est confirmé ; ne rien plafonner dans Nuitrésa ; nettoyer Nuitrésa (grille n° 2) et « enlever l'histoire des bons cadeaux » ; ne pas préciser la forme de la caution pour l'instant ; contrat type : « fais ce qui est défini et au mieux » ; ni limite pour les enfants ni date de bascule à préciser. |

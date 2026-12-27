@@ -92,17 +92,17 @@ Règles et décisions : `CLAUDE.md`. Plan complet : `docs/PLAN-DU-SITE.md`.
 Chaque ligne commence par `{clé}` : la clé désigne l'endroit du site où la question s'affiche en mode
 « Notes pour Marc » (accueil : hero, h1, facts, gites, fiche, equip, review, hosts, todo · réservation : dispo,
 prices, included, widget, access · domaine : domaine_txt, domaine_gal, around, around_gal, leisure, links ·
-médias : diapo, videos, visite · avis : ratings, reviews, labels, platforms, guestbook · mentions : legal).
+médias : diapo, videos, visite · avis : ratings, reviews, labels, platforms · mentions : legal).
 Sans clé, la ligne va dans la vue d'ensemble de l'accueil.
 
 - [ ] {hero} Le bandeau commence par votre photo (7 s) avec « Agnès et Marc vous accueillent » (fait le 22/10), puis la maison depuis la prairie, les chevaux au soir, le coucher de soleil avec l'accroche des gîtes. Cet ordre vous convient-il ? Avez-vous une photo récente de la façade en été ?
-- [ ] {facts} Le site affiche « de 1 à 4 personnes » (couchage d'appoint mentionné discrètement dans la fiche). D'accord ?
-- [ ] {gites} 8 photos communes aux deux gîtes, dont la chambre à deux lits. Manque une photo récente du séjour ; les photos envoyées le 18/10 sont-elles toutes intégrées ?
+- [x] {facts} Le site affiche « de 1 à 4 personnes » ; la fiche dit, avec la formule de Marc du 27/12 : « Une chauffeuse est transformable en lit de 90 cm dans le séjour ».
+- [ ] {gites} 7 photos communes aux deux gîtes (la « chambre à deux lits » a été retirée le 27/12, à la demande de Marc). Manque une photo récente du séjour ; les photos envoyées le 18/10 sont-elles toutes intégrées ?
 - [ ] {fiche} Fiche de l'essentiel : vérifiez chaque ligne (induction, Wi-Fi fibre, horaires 16 h / 10 h, 2 animaux maximum, boulangerie 300 m, restaurant 1 km, supérette 3 km).
 - [ ] {review} Quel avis mettre en avant sur l'accueil (parmi les six de la page Avis) ? Celui de Nicolas est affiché en attendant.
 - [ ] {hosts} Votre texte « Depuis 2007 » est en place avec la photo d'Agnès, Marc et Urielle. Coordonnées affichées : Marc 07 89 56 74 91, Agnès 06 73 42 05 89, gitevarsberg@hotmail.com — à vérifier.
 - [ ] {prices} Tarifs : 300 € (week-end 2 nuits), 350 € (3 nuits), 300 € (4 nuits en semaine), 420 € (5 à 7 nuits), d'après vos réponses du 20/10. Y a-t-il des tarifs par saison (Noël, été) ? Montant de la taxe de séjour ? Caution : chèque à l'arrivée ou empreinte bancaire via Nuitrésa ?
-- [ ] {included} Inclus / non fourni : lits faits, charges, ménage de finition offert (gîte rendu propre), serviettes de bain non fournies. Exact ?
+- [x] {included} Inclus / non fourni : corrigé par Marc le 27/12 — « Ménage de finition offert » tout court ; sous « Non fourni » : serviettes de bain, taxe de séjour (touristes adultes uniquement ; pas pour les professionnels en déplacement, sur justificatif de l'employeur), puis « À la fin du séjour, le gîte doit être rendu propre, vaisselle lavée, séchée et rangée. »
 - [ ] {access} Itinéraire correct ? Une consigne d'arrivée (clés, stationnement) à ajouter ?
 - [ ] {domaine_txt} Texte « Le domaine » repris de l'ancien site, dernier paragraphe adapté (plus d'équitation, chevaux à la retraite). Garder, raccourcir, réécrire ?
 - [ ] {around} Distances : zoo d'Amnéville 55 km, Sainte-Croix 60 km, boucle de la Sarre 80 km restent à confirmer. Vos 4 incontournables ?
@@ -111,7 +111,7 @@ Sans clé, la ligne va dans la vue d'ensemble de l'accueil.
 - [ ] {visite} La visite virtuelle date de 2015 : on la garde, comme convenu. Prévoir de nouvelles photos à 360° un jour ?
 - [ ] {ratings} Notes des plateformes relevées le 18/10 (à rafraîchir avant la mise en ligne). Mention Airbnb et « Superhôte » : vous gardez tout (réponse du 27/12).
 - [ ] {labels} Labels affichés : Gîtes de France, Clévacances, Tourisme & Handicap — toujours valables ? Comme demandé (22/10), plus aucun lien vers ces sites ni vers Airbnb / Abritel : les logos et les notes restent, sans lien. Faut-il aussi retirer les liens vers les sites touristiques (page Le domaine & alentours : lac, Völklingen, offices de tourisme…) ? Pour l'instant ils restent, ouverts dans la même fenêtre.
-- [ ] {guestbook} Livre d'or Nuitrésa : vide tant que les questionnaires de satisfaction ne sont pas revenus (3 à envoyer). Le cacher en attendant ?
+- [x] Livre d'or Nuitrésa : vide, retiré de la page Avis le 27/12 (Sébastien). À remettre le jour où des avis y sont déposés (commentaire dans `src/templates/pages/avis.html`).
 - [ ] {legal} Qui a créé le logo (Synchro, 2014 ?) pour le créditer dans les mentions légales ? SIRET et forme juridique à vérifier. L'hébergeur affiché est DECLIC : ses coordonnées exactes sont à obtenir (voir section 6).
 - [ ] {faq} Page « Questions fréquentes » : 12 réponses écrites d'après vos directives et l'ancien site (animaux, bébés, horaires, caution 300 €, acompte 25 %, Wi-Fi, commerces). À relire et corriger.
 - [ ] {landing} Trois pages de fond pour Google (gîte accessible PMR, lac de Creutzwald, entre Saint-Avold et Sarrebruck), en français, anglais et allemand : à relire ; signalez toute inexactitude (distances, activités, labels).
@@ -139,10 +139,36 @@ Réponses reçues (document Word rempli par Marc) et ce qui en a été fait :
 - [ ] Point 8, photos des fiches : pas de réponse (« je ne vois pas le module de réservation sur le site ») — à
       revoir maintenant que le formulaire est affiché sur la page Réservation.
 
+Remarques de Marc du 27/12 (soir), après relecture du site, et ce qui en a été fait (7 langues) :
+
+- [x] « Moins de 4 nuits uniquement les week-ends », en grand : encart en tête des tarifs de la page Réservation
+      (pas de clignotement : lisibilité et accessibilité).
+- [x] Capacité : « Une chauffeuse est transformable en lit de 90 cm dans le séjour » (fiche, équipements, FAQ).
+- [x] VTT : retirés partout (ils ne sont pas à disposition). Cuisine « ouverte sur le salon ».
+- [x] « Ménage de finition offert » tout court ; après « Non fourni » : « À la fin du séjour, le gîte doit être
+      rendu propre, vaisselle lavée, séchée et rangée. »
+- [x] Taxe de séjour : « payable sur place : elle apparaît sur la facture et s'ajoute au montant de la
+      location » ; « touristes adultes uniquement » ; « Pour les professionnels en déplacement, la taxe de séjour
+      ne s'applique pas (justificatif de l'employeur à fournir) » — confirmé par Sébastien malgré le doute signalé
+      (la loi ne cite pas les salariés en déplacement parmi les exonérations).
+- [x] Tarifs week-end : « vendredi-samedi 300 €, samedi-dimanche 300 €, samedi-dimanche-lundi 350 € » = des
+      nuits (Sébastien) → le site dit « 2 nuits — vendredi et samedi, ou samedi et dimanche : 300 € » et
+      « 3 nuits — samedi, dimanche et lundi : 350 € » ; la fiche de l'accueil ne dit plus « à partir de 300 € ».
+- [x] Photos retirées : « Chambre à deux lits » (2e photo des gîtes, 11e du diaporama) et « La grotte de Lourdes
+      de Varsberg » (alentours). Livre d'or Nuitrésa (vide) retiré de la page Avis.
+- [x] Non retenu, à la demande de Sébastien : l'itinéraire (inchangé) et la ligne « Gîtes ruraux · Varsberg ·
+      Moselle » (inchangée). Ces remarques venaient de la version allemande retraduite par le navigateur de Marc
+      (« Walsberg », « Saint-Avorde », « manoir », « appartements de vacances »…).
+- [x] Sébastien (27/12 soir) — la dernière liste de Marc fait foi : le week-end de 3 nuits est celui des nuits
+      du samedi, du dimanche et du lundi (350 €) ; celui du vendredi au lundi est retiré du site. 3 nuits de
+      week-end coûtent plus cher que 4 nuits en semaine : c'est voulu.
+- [x] Sébastien (27/12 soir) — taxe de séjour : « applique ce que je t'ai confirmé » (le texte de la communauté
+      de communes du Warndt n'a pas été trouvé en ligne).
+
 Questions en suspens (reprises dans le récapitulatif pour Marc du 27/12) :
 
-- [ ] Marc — enfants : au-delà de 5 personnes dans un gîte (par exemple 2 adultes et 4 enfants), accepte-t-il ?
-      Si oui, jusqu'à combien ? Nuitrésa compte les enfants de 2 à 17 ans dans la capacité (1 à 5).
+- [x] Enfants au-delà de 5 personnes dans un gîte : **on ne précise pas** (Sébastien, 27/12 soir). Nuitrésa
+      compte les enfants de 2 à 17 ans dans la capacité (1 à 5).
 - [ ] Marc — **formule décidée par Sébastien le 27/12 (soir)** : le formulaire du site n'envoie qu'une demande,
       sans paiement (2 nuits minimum) ; lui ou Agnès répondent sous 48 h et la réservation se finalise par
       téléphone ou par e-mail ; ni carte bancaire ni Stripe ; arrivée dans moins de 48 h : par téléphone
@@ -153,18 +179,17 @@ Questions en suspens (reprises dans le récapitulatif pour Marc du 27/12) :
 - [ ] Marc — contrat : valider le texte exact des passages sur le solde ; fournir le passage Covid s'il l'a ;
       CGV § 4 bis (un appel téléphonique avant toute réservation en ligne) : à garder ? CGV § 19 (caution versée
       à l'arrivée) : à adapter à l'empreinte bancaire ?
-- [ ] Marc — caution : sans Stripe, plus d'empreinte bancaire. Le site dit seulement « une caution de 300 € peut
-      être demandée » : sous quelle forme (chèque à l'arrivée, comme au contrat type) ?
+- [x] Caution : sans Stripe, plus d'empreinte bancaire. Le site dit seulement « une caution de 300 € peut être
+      demandée » ; **ne pas en préciser la forme pour l'instant** (Sébastien, 27/12 soir).
 - [ ] Marc — photos du formulaire (point 8) ; taxe de séjour : le tarif 2027 est-il toujours de 1,50 € ?
 - [x] Compte Stripe et paiement en ligne de l'acompte : **abandonnés le 27/12 (soir)** (Sébastien : pas de
       facturation ni de paiement automatiques, « trop compliqué »).
-- [ ] Sébastien — durée maximale : la grille de Nuitrésa s'arrête à 30 nuits ; plafonner les séjours à 30 nuits
-      (aujourd'hui « pas de limitation ») ?
+- [x] Sébastien — durée maximale : **ne rien plafonner dans Nuitrésa** (27/12 soir).
 - [ ] Sébastien — qui écrit à l'assistance Nuitrésa pour la règle week-end : Marc (avec les points à aborder)
       ou lui ?
 - [ ] Sébastien — session Nuitrésa : rester connecté sur son poste, ou se déconnecter en fin de session (règle
       du 20/10) ?
-- [ ] Sébastien — nouvelle date de bascule (objectif initial : fin décembre 2026).
+- [x] Sébastien — nouvelle date de bascule : **on ne précise pas pour l'instant** (27/12 soir).
 
 ## 5. Nuitrésa
 
@@ -193,7 +218,7 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       « Gîte 1 » en tête est retirée (06/12).
 - [x] Photos des fiches : les 8 photos des gîtes du site (1200 × 800) ajoutées aux deux fiches le 06/12 (demande
       de Sébastien, pour le formulaire de réservation) ; à faire valider par Marc.
-- [ ] **Règle week-end** : Marc veut que 2 et 3 nuits ne soient possibles qu'avec une arrivée le vendredi, 4 nuits
+- [ ] **Règle week-end** : Marc veut que 2 et 3 nuits ne soient possibles qu'avec une arrivée le vendredi (ou le samedi, précision du 27/12 soir), 4 nuits
       minimum sinon, et demande que Nuitrésa adapte son logiciel (27/12). **Limites de Nuitrésa relevées le 27/12**
       (fiche d'un gîte et centre d'aide du compte) : un seul minimum de nuits par gîte ; « Arrivée possible… » se
       règle par jour de la semaine, mais pour tous les séjours à la fois ; d'après l'aide, minimum de nuits et
@@ -361,3 +386,8 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       jusqu'à 1h00 » et grille conservées). Sur le site (7 langues) : « Demande de réservation » à la place de
       « Réserver en ligne », simple demande sans paiement finalisée par téléphone ou par e-mail, 2 ou 3 nuits =
       week-end au tarif week-end, plus de carte ni d'empreinte bancaire dans les textes.
+- [x] 27/12 (soir) — Remarques de Marc après relecture (§ 4 bis) appliquées dans les 7 langues : encart « Moins de
+      4 nuits : uniquement le week-end », chauffeuse, VTT retirés, cuisine ouverte sur le salon, ménage de
+      finition, consigne de fin de séjour, taxe de séjour (payable sur place, touristes adultes, professionnels
+      exonérés), week-end avec arrivée le vendredi ou le samedi ; deux photos retirées (chambre à deux lits,
+      grotte de Lourdes) ; livre d'or Nuitrésa retiré de la page Avis.

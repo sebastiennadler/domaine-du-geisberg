@@ -113,7 +113,7 @@
     "fiche": [
       [
         "Capaciteit",
-        "1 tot 4 personen: 2 slaapkamers met 2 bedden (90 × 190 cm). Een extra bed in de woonkamer is op aanvraag mogelijk."
+        "1 tot 4 personen: 2 slaapkamers met 2 bedden (90 × 190 cm). Een slaapfauteuil in de woonkamer is om te bouwen tot een bed van 90 cm."
       ],
       [
         "Oppervlakte",
@@ -133,7 +133,7 @@
       ],
       [
         "Buiten",
-        "Tuinmeubelen, barbecue, eigen parkeerplaats, mountainbikes beschikbaar"
+        "Tuinmeubelen, barbecue, eigen parkeerplaats"
       ],
       [
         "Huisdieren",
@@ -145,7 +145,7 @@
       ],
       [
         "Prijzen",
-        "Vanaf € 300 per weekend, € 420 per week, alle kosten inbegrepen"
+        "Weekend: 2 nachten € 300 (vrijdag-zaterdag of zaterdag-zondag), 3 nachten € 350 (zaterdag-zondag-maandag); week: € 420. Alle kosten inbegrepen."
       ]
     ],
     "equip_h": "Alle voorzieningen",
@@ -166,7 +166,7 @@
         [
           "2 slaapkamers met 2 bedden van 90 × 190 cm (tegen elkaar te schuiven)",
           "Bedden opgemaakt bij aankomst, lakens inbegrepen",
-          "Extra bed in de woonkamer op aanvraag",
+          "Slaapfauteuil in de woonkamer, om te bouwen tot een bed van 90 cm",
           "Kinderbed, babybad en kinderstoel op aanvraag"
         ]
       ],
@@ -183,8 +183,7 @@
         [
           "Eigen terras met tuinmeubelen",
           "Barbecue",
-          "Eigen parkeerplaats",
-          "Mountainbikes beschikbaar"
+          "Eigen parkeerplaats"
         ]
       ],
       [
@@ -241,7 +240,6 @@
       "De velden boven het landgoed, aan de rand van het Warndt-bos",
       "Het pad langs de boomgaard op een vorstige ochtend",
       "De kerk van Varsberg",
-      "De Lourdesgrot van Varsberg",
       "Het Warndt-bos in de lente",
       "Grenssteen uit 1830, bos van Carling"
     ],
@@ -299,7 +297,6 @@
   "gites": {
     "captions": [
       "Slaapkamer, tweepersoonsbed of twee aparte bedden",
-      "Slaapkamer met twee bedden",
       "De woonkamer, open naar het terras",
       "De eethoek met eikenhouten tafel",
       "De ingerichte keuken",
@@ -316,28 +313,31 @@
     "prices_h": "Prijzen",
     "prices_p": "Per gîte, alle kosten inbegrepen. Beide gîtes hebben dezelfde prijs.",
     "prices": {
-      "we2": "Weekend, 2 nachten — aankomst op vrijdag",
-      "we3": "Weekend, 3 nachten — van vrijdag tot maandag",
+      "we2": "Weekend, 2 nachten — vrijdag en zaterdag, of zaterdag en zondag",
+      "we3": "Weekend, 3 nachten — zaterdag, zondag en maandag",
       "mid4": "4 nachten doordeweeks — aankomst zondag tot donderdag",
       "week": "5, 6 of 7 nachten",
       "extra": "Extra nacht, vanaf de 8e nacht"
     },
-    "prices_note": "Doordeweeks minimaal 4 nachten. Aanbetaling van 25 % bij reservering, restbedrag 15 dagen voor aankomst. Er kan een borg van € 300 worden gevraagd. Toeristenbelasting apart. Betaling per overschrijving, cheque, Franse ANCV-vakantiecheques of contant; geen online betaling.",
-    "prices_example": "Voorbeelden: vrijdag tot zondag € 300; maandag tot vrijdag € 300; een hele week € 420; tien nachten € 600.",
+    "prices_note": "Doordeweeks minimaal 4 nachten. Aanbetaling van 25 % bij reservering, restbedrag 15 dagen voor aankomst. Er kan een borg van € 300 worden gevraagd. Toeristenbelasting ter plaatse te betalen: ze staat op de factuur en komt boven op de huurprijs. Betaling per overschrijving, cheque, Franse ANCV-vakantiecheques of contant; geen online betaling.",
+    "prices_example": "Voorbeelden: vrijdag tot zondag € 300; zaterdag tot dinsdag € 350; maandag tot vrijdag € 300; een hele week € 420; tien nachten € 600.",
+    "rule_big": "Minder dan 4 nachten: alleen in het weekend",
+    "leave_note": "Aan het einde van uw verblijf moet de gîte schoon worden achtergelaten, met de afwas gedaan, afgedroogd en opgeborgen.",
     "included_h": "Inbegrepen in de prijs",
     "included": [
       "Bedden opgemaakt bij aankomst, lakens inbegrepen",
       "Alle kosten: elektriciteit, water, vloerverwarming",
-      "Eindschoonmaak inbegrepen — de gîte wordt netjes achtergelaten, met de afwas gedaan en opgeruimd",
+      "Eindschoonmaak inbegrepen",
       "Glasvezel-wifi, parkeerplaats, huisdieren (maximaal 2)"
     ],
     "not_included_h": "Niet inbegrepen",
     "not_included": [
       "Badhanddoeken",
-      "Toeristenbelasting: € 1,50 per volwassene per nacht, opgeteld bij het totaal van de reservering"
+      "Toeristenbelasting: € 1,50 per volwassene per nacht, opgeteld bij het totaal van de reservering (alleen volwassen toeristen)",
+      "Voor zakelijke reizigers geldt de toeristenbelasting niet (bewijs van de werkgever vereist)"
     ],
     "form_h": "Reserveringsaanvraag",
-    "form_p": "Dit formulier verstuurt een eenvoudige aanvraag, zonder betaling: vul uw data en het aantal personen in; wij antwoorden binnen 48 uur en ronden de reservering daarna telefonisch of per e-mail met u af. Een verblijf van 2 of 3 nachten is een weekend, met aankomst op vrijdag, tegen het weekendtarief hierboven; doordeweeks is het minimumverblijf 4 nachten. Komt u binnen 48 uur aan, bel ons dan rechtstreeks.",
+    "form_p": "Dit formulier verstuurt een eenvoudige aanvraag, zonder betaling: vul uw data en het aantal personen in; wij antwoorden binnen 48 uur en ronden de reservering daarna telefonisch of per e-mail met u af. Een verblijf van 2 of 3 nachten is een weekend, tegen het weekendtarief hierboven (aankomst op vrijdag of zaterdag voor 2 nachten, op zaterdag voor 3 nachten); doordeweeks is het minimumverblijf 4 nachten. Komt u binnen 48 uur aan, bel ons dan rechtstreeks.",
     "access_h": "Naar het Domaine du Geisberg",
     "access": [
       "Varsberg ligt tussen Saint-Avold en Creutzwald, 40 minuten van Metz en 30 minuten van Saarbrücken.",
@@ -376,9 +376,7 @@
     "avis_h1": "Beoordelingen en labels",
     "where_h": "Waar u ons vindt",
     "where_p": "We staan ook op deze sites: u kunt daar boeken, maar rechtstreeks boeken blijft het eenvoudigst en goedkoopst.",
-    "labels_h": "Onze labels",
-    "guestbook_h": "Gastenboek",
-    "guestbook_p": "Beoordelingen die onze gasten na hun verblijf achterlieten, verzameld door ons reserveringssysteem."
+    "labels_h": "Onze labels"
   },
   "medias": {
     "h1": "In beeld",
@@ -427,7 +425,7 @@
     "items": [
       [
         "Hoeveel personen kunnen er in een woning verblijven?",
-        "Elke woning is geschikt voor 1 tot 4 personen, in twee slaapkamers met elk twee bedden van 90 × 190 cm (die tegen elkaar kunnen). Een extra bed in de woonkamer is op aanvraag mogelijk. Omdat de twee woningen identiek zijn, kan een groep ze allebei boeken: tot 8 personen."
+        "Elke woning is geschikt voor 1 tot 4 personen, in twee slaapkamers met elk twee bedden van 90 × 190 cm (die tegen elkaar kunnen). Een slaapfauteuil in de woonkamer is om te bouwen tot een bed van 90 cm. Omdat de twee woningen identiek zijn, kan een groep ze allebei boeken: tot 8 personen."
       ],
       [
         "Mogen onze hond of kat mee?",
@@ -439,11 +437,11 @@
       ],
       [
         "Kunnen we een weekend boeken?",
-        "Ja: 2 nachten (vrijdag tot zondag) voor € 300, of 3 nachten (vrijdag tot maandag) voor € 350. Doordeweeks is het minimumverblijf 4 nachten, met aankomst tussen zondag en donderdag."
+        "Ja: 2 nachten (vrijdag en zaterdag, of zaterdag en zondag) voor € 300, of 3 nachten (zaterdag, zondag en maandag) voor € 350. Doordeweeks is het minimumverblijf 4 nachten, met aankomst tussen zondag en donderdag."
       ],
       [
         "Wat is in de prijs inbegrepen?",
-        "Alles behalve de toeristenbelasting (€ 1,50 per volwassene per nacht, opgeteld bij het totaal van de reservering): elektriciteit, water, verwarming, glasvezel-wifi, parkeerplaats, lakens, opgemaakte bedden bij aankomst en de eindschoonmaak – de woning wordt gewoon netjes achtergelaten, met de afwas gedaan en opgeruimd. Badhanddoeken zijn niet inbegrepen."
+        "Alles behalve de toeristenbelasting (€ 1,50 per volwassene per nacht, opgeteld bij het totaal van de reservering): elektriciteit, water, verwarming, glasvezel-wifi, parkeerplaats, lakens, opgemaakte bedden bij aankomst en de eindschoonmaak. Aan het einde van uw verblijf moet de woning schoon worden achtergelaten, met de afwas gedaan, afgedroogd en opgeborgen. Badhanddoeken zijn niet inbegrepen."
       ],
       [
         "Hoe reserveren en betalen we?",

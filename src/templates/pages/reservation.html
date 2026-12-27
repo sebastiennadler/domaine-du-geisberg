@@ -20,6 +20,8 @@
 </section>
 
 <section class="wrap" id="tarifs" style="padding-top:0">
+  {# Règle des courts séjours, en grand (Marc, 27/12) : pas de clignotement, pour l'accessibilité. #}
+  <p class="callout">{{ r.rule_big }}</p>
   <div class="cols" style="align-items:start">
     <div{{ note('prices') }}>
       <h2 style="margin-bottom:6px">{{ r.prices_h }}</h2>
@@ -31,6 +33,7 @@
     <div class="incl"{{ note('included') }}>
       <h3>{{ r.included_h }}</h3><ul class="list">{% for x in r.included %}<li>{{ x }}</li>{% endfor %}</ul>
       <h3 style="margin-top:18px">{{ r.not_included_h }}</h3><ul class="list minus">{% for x in r.not_included %}<li>{{ x }}</li>{% endfor %}</ul>
+      <p class="note leave-note" style="margin-top:16px">{{ r.leave_note }}</p>
     </div>
   </div>
 </section>

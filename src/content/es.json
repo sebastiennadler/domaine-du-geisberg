@@ -113,7 +113,7 @@
     "fiche": [
       [
         "Capacidad",
-        "De 1 a 4 personas: 2 dormitorios de 2 camas (90 × 190 cm). Cama supletoria en el salón bajo petición."
+        "De 1 a 4 personas: 2 dormitorios de 2 camas (90 × 190 cm). Un sillón cama en el salón se convierte en cama de 90 cm."
       ],
       [
         "Superficie",
@@ -125,7 +125,7 @@
       ],
       [
         "Cocina",
-        "Integrada en el salón: placa de inducción, horno, microondas, lavavajillas, lavadora, congelador"
+        "Abierta al salón: placa de inducción, horno, microondas, lavavajillas, lavadora, congelador"
       ],
       [
         "Confort",
@@ -133,7 +133,7 @@
       ],
       [
         "Exterior",
-        "Muebles de jardín, barbacoa, aparcamiento privado, bicicletas de montaña a disposición"
+        "Muebles de jardín, barbacoa, aparcamiento privado"
       ],
       [
         "Mascotas",
@@ -145,7 +145,7 @@
       ],
       [
         "Tarifas",
-        "Desde 300 € el fin de semana, 420 € la semana, gastos incluidos"
+        "Fin de semana: 2 noches 300 € (viernes-sábado o sábado-domingo), 3 noches 350 € (sábado-domingo-lunes); semana: 420 €. Gastos incluidos."
       ]
     ],
     "equip_h": "Todo el equipamiento",
@@ -166,7 +166,7 @@
         [
           "2 dormitorios de 2 camas de 90 × 190 cm (pueden juntarse)",
           "Camas hechas a la llegada, sábanas incluidas",
-          "Cama supletoria en el salón bajo petición",
+          "Sillón cama en el salón, convertible en cama de 90 cm",
           "Cuna, bañera de bebé y trona bajo petición"
         ]
       ],
@@ -183,8 +183,7 @@
         [
           "Terraza privada con muebles de jardín",
           "Barbacoa",
-          "Aparcamiento privado",
-          "Bicicletas de montaña a disposición"
+          "Aparcamiento privado"
         ]
       ],
       [
@@ -241,7 +240,6 @@
       "Los campos sobre la finca, al borde del bosque del Warndt",
       "El camino junto al huerto, una mañana de escarcha",
       "La iglesia de Varsberg",
-      "La gruta de Lourdes de Varsberg",
       "El bosque del Warndt en primavera",
       "Mojón fronterizo de 1830, bosque de Carling"
     ],
@@ -299,7 +297,6 @@
   "gites": {
     "captions": [
       "Dormitorio, cama doble o dos camas separadas",
-      "Dormitorio de dos camas",
       "El salón, abierto a la terraza",
       "El comedor con su mesa de roble",
       "La cocina equipada",
@@ -316,28 +313,31 @@
     "prices_h": "Tarifas",
     "prices_p": "Por gîte, gastos incluidos. Los dos gîtes tienen la misma tarifa.",
     "prices": {
-      "we2": "Fin de semana, 2 noches — llegada el viernes",
-      "we3": "Fin de semana, 3 noches — de viernes a lunes",
+      "we2": "Fin de semana, 2 noches — viernes y sábado, o sábado y domingo",
+      "we3": "Fin de semana, 3 noches — sábado, domingo y lunes",
       "mid4": "4 noches entre semana — llegada de domingo a jueves",
       "week": "5, 6 o 7 noches",
       "extra": "Noche adicional, a partir de la octava"
     },
-    "prices_note": "Entre semana, 4 noches como mínimo. Anticipo del 25 % al reservar, resto 15 días antes de la llegada. Puede solicitarse una fianza de 300 €. Tasa turística aparte. Pago por transferencia, cheque, cheques vacaciones ANCV franceses o en efectivo; sin pago en línea.",
-    "prices_example": "Ejemplos: de viernes a domingo, 300 €; de lunes a viernes, 300 €; una semana completa, 420 €; diez noches, 600 €.",
+    "prices_note": "Entre semana, 4 noches como mínimo. Anticipo del 25 % al reservar, resto 15 días antes de la llegada. Puede solicitarse una fianza de 300 €. Tasa turística pagadera en el lugar: figura en la factura y se suma al importe del alquiler. Pago por transferencia, cheque, cheques vacaciones ANCV franceses o en efectivo; sin pago en línea.",
+    "prices_example": "Ejemplos: de viernes a domingo, 300 €; de sábado a martes, 350 €; de lunes a viernes, 300 €; una semana completa, 420 €; diez noches, 600 €.",
+    "rule_big": "Menos de 4 noches: solo en fin de semana",
+    "leave_note": "Al final de la estancia, el gîte debe entregarse limpio, con la vajilla lavada, seca y guardada.",
     "included_h": "Incluido en el precio",
     "included": [
       "Camas hechas a la llegada, sábanas incluidas",
       "Todos los gastos: electricidad, agua, suelo radiante",
-      "Limpieza final incluida: el gîte se entrega ordenado, con la vajilla lavada y guardada",
+      "Limpieza final incluida",
       "Wi-Fi de fibra, aparcamiento, mascotas (2 como máximo)"
     ],
     "not_included_h": "No incluido",
     "not_included": [
       "Toallas de baño",
-      "Tasa turística: 1,50 € por adulto y noche, que se suma al total de la reserva"
+      "Tasa turística: 1,50 € por adulto y noche, que se suma al total de la reserva (solo turistas adultos)",
+      "Para los profesionales en desplazamiento laboral, la tasa turística no se aplica (se requiere justificante de la empresa)"
     ],
     "form_h": "Solicitud de reserva",
-    "form_p": "Este formulario envía una simple solicitud, sin pago: indique sus fechas y el número de personas; respondemos en 48 h y la reserva se cierra con nosotros, por teléfono o por correo electrónico. Una estancia de 2 o 3 noches es un fin de semana, con llegada el viernes, a la tarifa de fin de semana indicada arriba; entre semana, la estancia mínima es de 4 noches. Si llega en menos de 48 h, llámenos directamente.",
+    "form_p": "Este formulario envía una simple solicitud, sin pago: indique sus fechas y el número de personas; respondemos en 48 h y la reserva se cierra con nosotros, por teléfono o por correo electrónico. Una estancia de 2 o 3 noches es un fin de semana, a la tarifa de fin de semana indicada arriba (llegada el viernes o el sábado para 2 noches, el sábado para 3 noches); entre semana, la estancia mínima es de 4 noches. Si llega en menos de 48 h, llámenos directamente.",
     "access_h": "Cómo llegar al Domaine du Geisberg",
     "access": [
       "Varsberg está entre Saint-Avold y Creutzwald, a 40 minutos de Metz y 30 minutos de Saarbrücken.",
@@ -376,9 +376,7 @@
     "avis_h1": "Opiniones y sellos",
     "where_h": "Dónde encontrarnos",
     "where_p": "También estamos en estos sitios: puede reservar allí, pero la reserva directa sigue siendo la más sencilla y económica.",
-    "labels_h": "Nuestros sellos",
-    "guestbook_h": "Libro de visitas",
-    "guestbook_p": "Las opiniones dejadas por nuestros huéspedes tras su estancia, recogidas por nuestro sistema de reservas."
+    "labels_h": "Nuestros sellos"
   },
   "medias": {
     "h1": "En imágenes",
@@ -427,7 +425,7 @@
     "items": [
       [
         "¿Cuántas personas pueden alojarse en cada casa?",
-        "Cada casa acoge de 1 a 4 personas, en dos dormitorios con dos camas de 90 × 190 cm (que se pueden juntar). Una cama supletoria en el salón es posible bajo petición. Como las dos casas son idénticas, un grupo puede reservar ambas: hasta 8 personas."
+        "Cada casa acoge de 1 a 4 personas, en dos dormitorios con dos camas de 90 × 190 cm (que se pueden juntar). Un sillón cama en el salón se convierte en cama de 90 cm. Como las dos casas son idénticas, un grupo puede reservar ambas: hasta 8 personas."
       ],
       [
         "¿Podemos traer a nuestro perro o gato?",
@@ -439,11 +437,11 @@
       ],
       [
         "¿Se puede reservar un fin de semana?",
-        "Sí: 2 noches (de viernes a domingo) por 300 €, o 3 noches (de viernes a lunes) por 350 €. Entre semana, la estancia mínima es de 4 noches, con llegada de domingo a jueves."
+        "Sí: 2 noches (viernes y sábado, o sábado y domingo) por 300 €, o 3 noches (sábado, domingo y lunes) por 350 €. Entre semana, la estancia mínima es de 4 noches, con llegada de domingo a jueves."
       ],
       [
         "¿Qué incluye el precio?",
-        "Todo salvo la tasa turística (1,50 € por adulto y noche, que se suma al total de la reserva): electricidad, agua, calefacción, wifi por fibra, aparcamiento, sábanas, camas hechas a la llegada y limpieza final; la casa se deja simplemente ordenada, con la vajilla lavada y guardada. Las toallas de baño no se proporcionan."
+        "Todo salvo la tasa turística (1,50 € por adulto y noche, que se suma al total de la reserva): electricidad, agua, calefacción, wifi por fibra, aparcamiento, sábanas, camas hechas a la llegada y limpieza final. Al final de la estancia, la casa debe entregarse limpia, con la vajilla lavada, seca y guardada. Las toallas de baño no se proporcionan."
       ],
       [
         "¿Cómo se reserva y se paga?",

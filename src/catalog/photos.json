@@ -126,13 +126,5 @@
  {
   "id": "autour/chemin-hiver",
   "src": "autour-chemin-hiver.jpg"
- },
- {
-  "id": "gites/chambre-deux-lits",
-  "src": "chambre-deux-lits.jpeg",
-  "widths": [
-   1600,
-   800
-  ]
  }
 ]
