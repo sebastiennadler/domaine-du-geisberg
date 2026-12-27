@@ -157,7 +157,7 @@
       ],
       [
         "Rates",
-        "Weekend: 2 nights €300 (Friday–Saturday or Saturday–Sunday), 3 nights €350 (Saturday–Sunday–Monday); week: €420. All charges included."
+        "Weekend: 2 nights €300 (Friday–Saturday or Saturday–Sunday), 3 nights €350 (Friday–Saturday–Sunday); week: €420. All charges included."
       ]
     ],
     "equip_h": "Everything that's provided",
@@ -335,13 +335,13 @@
     "prices_p": "Per gîte, all charges included. Both gîtes are the same price.",
     "prices": {
       "we2": "Weekend, 2 nights — Friday and Saturday, or Saturday and Sunday",
-      "we3": "Weekend, 3 nights — Saturday, Sunday and Monday",
+      "we3": "Weekend, 3 nights — Friday, Saturday and Sunday",
       "mid4": "4 nights midweek — arrival Sunday to Thursday",
       "week": "5, 6 or 7 nights",
       "extra": "Extra night, beyond 7 nights"
     },
     "prices_note": "Midweek, 4 nights minimum. 25% deposit on booking, balance due 15 days before arrival. A €300 security deposit may be requested. Tourist tax payable on site: it appears on the invoice and is added to the rental amount. Payment by bank transfer, cheque, French ANCV holiday vouchers or cash; no online payment.",
-    "prices_example": "Examples: Friday to Sunday, €300; Saturday to Tuesday, €350; Monday to Friday, €300; a full week, €420; ten nights, €600.",
+    "prices_example": "Examples: Friday to Sunday, €300; Friday to Monday, €350; Monday to Friday, €300; a full week, €420; ten nights, €600.",
     "rule_big": "Stays of fewer than 4 nights: weekends only",
     "leave_note": "At the end of your stay, the gîte must be left clean, with the dishes washed, dried and put away.",
     "included_h": "Included in the price",
@@ -358,7 +358,7 @@
       "For professionals travelling for work, the tourist tax does not apply (proof from the employer required)"
     ],
     "form_h": "Booking request",
-    "form_p": "This form sends a simple request, with no payment: enter your dates and the number of guests, we reply within 48 hours, and the booking is then finalised with us by phone or e-mail. A stay of 2 or 3 nights is a weekend, at the weekend rate shown above (arrival on Friday or Saturday for 2 nights, on Saturday for 3 nights); midweek, the minimum stay is 4 nights. If you are arriving in less than 48 hours, please call us directly.",
+    "form_p": "This form sends a simple request, with no payment: enter your dates and the number of guests, we reply within 48 hours, and the booking is then finalised with us by phone or e-mail. A stay of 2 or 3 nights is a weekend, at the weekend rate shown above (arrival on Friday or Saturday for 2 nights, on Friday for 3 nights); midweek, the minimum stay is 4 nights. If you are arriving in less than 48 hours, please call us directly.",
     "access_h": "Getting to the Domaine du Geisberg",
     "access": [
       "Varsberg lies between Saint-Avold and Creutzwald, 40 minutes from Metz and 30 minutes from Saarbrücken.",
@@ -458,7 +458,7 @@
       ],
       [
         "Can we book for a weekend?",
-        "Yes: 2 nights (Friday and Saturday, or Saturday and Sunday) for €300, or 3 nights (Saturday, Sunday and Monday) for €350. Midweek, the minimum stay is 4 nights, arriving between Sunday and Thursday."
+        "Yes: 2 nights (Friday and Saturday, or Saturday and Sunday) for €300, or 3 nights (Friday, Saturday and Sunday) for €350. Midweek, the minimum stay is 4 nights, arriving between Sunday and Thursday."
       ],
       [
         "What does the price include?",

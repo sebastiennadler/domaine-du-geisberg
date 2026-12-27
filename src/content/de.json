@@ -157,7 +157,7 @@
       ],
       [
         "Preise",
-        "Wochenende: 2 Nächte 300 € (Freitag–Samstag oder Samstag–Sonntag), 3 Nächte 350 € (Samstag–Sonntag–Montag); Woche: 420 €. Alle Nebenkosten inklusive."
+        "Wochenende: 2 Nächte 300 € (Freitag–Samstag oder Samstag–Sonntag), 3 Nächte 350 € (Freitag–Samstag–Sonntag); Woche: 420 €. Alle Nebenkosten inklusive."
       ]
     ],
     "equip_h": "Die komplette Ausstattung",
@@ -335,13 +335,13 @@
     "prices_p": "Pro Wohnung, alle Nebenkosten inklusive. Beide Wohnungen kosten gleich viel.",
     "prices": {
       "we2": "Wochenende, 2 Nächte – Freitag und Samstag oder Samstag und Sonntag",
-      "we3": "Wochenende, 3 Nächte – Samstag, Sonntag und Montag",
+      "we3": "Wochenende, 3 Nächte – Freitag, Samstag und Sonntag",
       "mid4": "4 Nächte unter der Woche – Anreise Sonntag bis Donnerstag",
       "week": "5, 6 oder 7 Nächte",
       "extra": "Zusätzliche Nacht, ab der 8. Nacht"
     },
     "prices_note": "Unter der Woche mindestens 4 Nächte. 25 % Anzahlung bei der Buchung, Restzahlung 15 Tage vor der Anreise. Eine Kaution von 300 € kann verlangt werden. Kurtaxe vor Ort zahlbar: Sie erscheint auf der Rechnung und kommt zum Mietpreis hinzu. Zahlung per Überweisung, Scheck, französischen ANCV-Urlaubsschecks oder in bar; keine Online-Zahlung.",
-    "prices_example": "Beispiele: Freitag bis Sonntag 300 €; Samstag bis Dienstag 350 €; Montag bis Freitag 300 €; eine ganze Woche 420 €; zehn Nächte 600 €.",
+    "prices_example": "Beispiele: Freitag bis Sonntag 300 €; Freitag bis Montag 350 €; Montag bis Freitag 300 €; eine ganze Woche 420 €; zehn Nächte 600 €.",
     "rule_big": "Weniger als 4 Nächte: nur am Wochenende",
     "leave_note": "Am Ende des Aufenthalts ist die Wohnung sauber zu übergeben, das Geschirr gespült, abgetrocknet und weggeräumt.",
     "included_h": "Im Preis enthalten",
@@ -358,7 +358,7 @@
       "Für Geschäftsreisende entfällt die Kurtaxe (Nachweis des Arbeitgebers erforderlich)"
     ],
     "form_h": "Buchungsanfrage",
-    "form_p": "Dieses Formular sendet eine unverbindliche Anfrage, ohne Zahlung: Geben Sie Ihre Daten und die Personenzahl an; wir antworten innerhalb von 48 Stunden und schließen die Buchung dann telefonisch oder per E-Mail mit Ihnen ab. Ein Aufenthalt von 2 oder 3 Nächten ist ein Wochenende zum oben genannten Wochenendpreis (Anreise am Freitag oder Samstag für 2 Nächte, am Samstag für 3 Nächte); unter der Woche beträgt der Mindestaufenthalt 4 Nächte. Bei einer Anreise in weniger als 48 Stunden rufen Sie uns bitte direkt an.",
+    "form_p": "Dieses Formular sendet eine unverbindliche Anfrage, ohne Zahlung: Geben Sie Ihre Daten und die Personenzahl an; wir antworten innerhalb von 48 Stunden und schließen die Buchung dann telefonisch oder per E-Mail mit Ihnen ab. Ein Aufenthalt von 2 oder 3 Nächten ist ein Wochenende zum oben genannten Wochenendpreis (Anreise am Freitag oder Samstag für 2 Nächte, am Freitag für 3 Nächte); unter der Woche beträgt der Mindestaufenthalt 4 Nächte. Bei einer Anreise in weniger als 48 Stunden rufen Sie uns bitte direkt an.",
     "access_h": "Anfahrt zur Domaine du Geisberg",
     "access": [
       "Varsberg liegt zwischen Saint-Avold und Creutzwald, 40 Minuten von Metz und 30 Minuten von Saarbrücken.",
@@ -458,7 +458,7 @@
       ],
       [
         "Kann man ein Wochenende buchen?",
-        "Ja: 2 Nächte (Freitag und Samstag oder Samstag und Sonntag) für 300 € oder 3 Nächte (Samstag, Sonntag und Montag) für 350 €. Unter der Woche beträgt der Mindestaufenthalt 4 Nächte, mit Anreise zwischen Sonntag und Donnerstag."
+        "Ja: 2 Nächte (Freitag und Samstag oder Samstag und Sonntag) für 300 € oder 3 Nächte (Freitag, Samstag und Sonntag) für 350 €. Unter der Woche beträgt der Mindestaufenthalt 4 Nächte, mit Anreise zwischen Sonntag und Donnerstag."
       ],
       [
         "Was ist im Preis enthalten?",

@@ -154,6 +154,7 @@ Remarques de Marc du 27/12 (soir), après relecture du site, et ce qui en a ét�
 - [x] Tarifs week-end : « vendredi-samedi 300 €, samedi-dimanche 300 €, samedi-dimanche-lundi 350 € » = des
       nuits (Sébastien) → le site dit « 2 nuits — vendredi et samedi, ou samedi et dimanche : 300 € » et
       « 3 nuits — samedi, dimanche et lundi : 350 € » ; la fiche de l'accueil ne dit plus « à partir de 300 € ».
+      **La ligne des 3 nuits a été corrigée dans la nuit du 27/12 (Sébastien) : voir plus bas.**
 - [x] Photos retirées : « Chambre à deux lits » (2e photo des gîtes, 11e du diaporama) et « La grotte de Lourdes
       de Varsberg » (alentours). Livre d'or Nuitrésa (vide) retiré de la page Avis.
 - [x] Non retenu, à la demande de Sébastien : l'itinéraire (inchangé) et la ligne « Gîtes ruraux · Varsberg ·
@@ -161,7 +162,13 @@ Remarques de Marc du 27/12 (soir), après relecture du site, et ce qui en a ét�
       (« Walsberg », « Saint-Avorde », « manoir », « appartements de vacances »…).
 - [x] Sébastien (27/12 soir) — la dernière liste de Marc fait foi : le week-end de 3 nuits est celui des nuits
       du samedi, du dimanche et du lundi (350 €) ; celui du vendredi au lundi est retiré du site. 3 nuits de
-      week-end coûtent plus cher que 4 nuits en semaine : c'est voulu.
+      week-end coûtent plus cher que 4 nuits en semaine : c'est voulu. **Remplacé par la ligne suivante.**
+- [x] Sébastien (27/12, nuit) — **correction du week-end** : « il faut mettre vendredi/samedi/dimanche, ou
+      vendredi/samedi ou samedi/dimanche », aux mêmes prix ; « la combinaison avec le lundi n'est pas la bonne ».
+      Donc : nuits du vendredi, du samedi et du dimanche 350 € (arrivée le vendredi, départ le lundi) ; du
+      vendredi et du samedi 300 € ; du samedi et du dimanche 300 €. Corrigé sur le site dans les 7 langues
+      (grille, exemples, texte du formulaire, FAQ, fiche de l'accueil) et dans le document pour Marc (§ 4 ter,
+      section 1 et question 2). Rien à changer dans Nuitrésa (prix selon la durée : 3 nuits = 350 €).
 - [x] Sébastien (27/12 soir) — taxe de séjour : « applique ce que je t'ai confirmé » (le texte de la communauté
       de communes du Warndt n'a pas été trouvé en ligne).
 
@@ -197,6 +204,8 @@ Word à remplir (cases à cocher, lignes à compléter) et copie PDF, 7 pages, s
 ce qui a changé, ce qu'il reste à faire (relire le site ; dans Nuitrésa : 1 nouvelle demande, 7 acomptes en
 attente, 23 factures à éditer, 3 questionnaires à envoyer ; passage Covid et photos à fournir ; DECLIC) et pose
 22 questions. Il ne parle ni du mot de passe Nuitrésa, ni d'une limite pour les enfants, ni d'une date de bascule.
+**Version corrigée dans la nuit du 27/12** (week-end : 3 nuits = vendredi, samedi et dimanche) : la section 1 et
+la question 2 disent la nouvelle règle ; c'est cette version qui est à envoyer.
 
 - [ ] Q1 formule de réservation (simple demande, 48 h, téléphone ou e-mail) · Q2 tarifs du week-end tels qu'affichés ·
       Q3 moyens de paiement · Q4 taxe de séjour 2027 · Q5 tarifs selon la saison · Q6 clients habituels.
@@ -240,7 +249,7 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Photos des fiches : les 8 photos des gîtes du site (1200 × 800) ajoutées aux deux fiches le 06/12 (demande
       de Sébastien, pour le formulaire de réservation) ; à faire valider par Marc. Le 27/12 (soir), la photo
       « chambre à deux lits » en a été retirée, comme sur le site (accord de Sébastien) : 7 photos par gîte.
-- [ ] **Règle week-end** : Marc veut que 2 et 3 nuits ne soient possibles qu'avec une arrivée le vendredi (ou le samedi, précision du 27/12 soir), 4 nuits
+- [ ] **Règle week-end** : Marc veut que 2 et 3 nuits ne soient possibles qu'avec une arrivée le vendredi (ou le samedi pour 2 nuits, celles du samedi et du dimanche : règle fixée par Sébastien dans la nuit du 27/12), 4 nuits
       minimum sinon, et demande que Nuitrésa adapte son logiciel (27/12). **Limites de Nuitrésa relevées le 27/12**
       (fiche d'un gîte et centre d'aide du compte) : un seul minimum de nuits par gîte ; « Arrivée possible… » se
       règle par jour de la semaine, mais pour tous les séjours à la fois ; d'après l'aide, minimum de nuits et
@@ -429,3 +438,7 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       anciennes adresses redirigées, 7 langues. Dans Nuitrésa : photo « chambre à deux lits » retirée des deux
       fiches, « Bon cadeau » décoché sur les deux gîtes, grille n° 2 alignée sur la n° 1 ; rien n'est plafonné ;
       contrat type non touché (validation écrite exigée).
+- [x] 27/12 (nuit) — Document « Reste à faire » pour Marc (Word à cases cliquables et PDF, 22 questions) ; session
+      Nuitrésa laissée ouverte à la demande de Sébastien. Week-end corrigé sur le site (7 langues) et dans le
+      document : 3 nuits = nuits du vendredi, du samedi et du dimanche (350 €), 2 nuits = vendredi et samedi, ou
+      samedi et dimanche (300 €) ; la combinaison samedi-dimanche-lundi est retirée.

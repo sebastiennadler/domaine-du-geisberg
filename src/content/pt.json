@@ -145,7 +145,7 @@
       ],
       [
         "Preços",
-        "Fim de semana: 2 noites 300 € (sexta-sábado ou sábado-domingo), 3 noites 350 € (sábado-domingo-segunda); semana: 420 €. Despesas incluídas."
+        "Fim de semana: 2 noites 300 € (sexta-sábado ou sábado-domingo), 3 noites 350 € (sexta-sábado-domingo); semana: 420 €. Despesas incluídas."
       ]
     ],
     "equip_h": "Todo o equipamento",
@@ -323,13 +323,13 @@
     "prices_p": "Por gîte, despesas incluídas. Os dois gîtes têm o mesmo preço.",
     "prices": {
       "we2": "Fim de semana, 2 noites — sexta e sábado, ou sábado e domingo",
-      "we3": "Fim de semana, 3 noites — sábado, domingo e segunda",
+      "we3": "Fim de semana, 3 noites — sexta, sábado e domingo",
       "mid4": "4 noites durante a semana — chegada de domingo a quinta",
       "week": "5, 6 ou 7 noites",
       "extra": "Noite adicional, a partir da oitava"
     },
     "prices_note": "Durante a semana, mínimo de 4 noites. Sinal de 25 % na reserva, restante 15 dias antes da chegada. Pode ser pedida uma caução de 300 €. Taxa turística paga no local: consta da fatura e acresce ao valor do aluguer. Pagamento por transferência, cheque, cheques-férias ANCV franceses ou em numerário; sem pagamento online.",
-    "prices_example": "Exemplos: de sexta a domingo, 300 €; de sábado a terça, 350 €; de segunda a sexta, 300 €; uma semana inteira, 420 €; dez noites, 600 €.",
+    "prices_example": "Exemplos: de sexta a domingo, 300 €; de sexta a segunda, 350 €; de segunda a sexta, 300 €; uma semana inteira, 420 €; dez noites, 600 €.",
     "rule_big": "Menos de 4 noites: apenas ao fim de semana",
     "leave_note": "No fim da estadia, o gîte deve ser entregue limpo, com a loiça lavada, seca e guardada.",
     "included_h": "Incluído no preço",
@@ -346,7 +346,7 @@
       "Para os profissionais em deslocação de trabalho, a taxa turística não se aplica (é necessário um comprovativo da entidade patronal)"
     ],
     "form_h": "Pedido de reserva",
-    "form_p": "Este formulário envia um simples pedido, sem pagamento: indique as datas e o número de pessoas; respondemos em 48 h e a reserva é concluída connosco, por telefone ou por e-mail. Uma estadia de 2 ou 3 noites é um fim de semana, à tarifa de fim de semana indicada acima (chegada à sexta-feira ou ao sábado para 2 noites, ao sábado para 3 noites); durante a semana, a estadia mínima é de 4 noites. Se chegar em menos de 48 h, telefone-nos diretamente.",
+    "form_p": "Este formulário envia um simples pedido, sem pagamento: indique as datas e o número de pessoas; respondemos em 48 h e a reserva é concluída connosco, por telefone ou por e-mail. Uma estadia de 2 ou 3 noites é um fim de semana, à tarifa de fim de semana indicada acima (chegada à sexta-feira ou ao sábado para 2 noites, à sexta-feira para 3 noites); durante a semana, a estadia mínima é de 4 noites. Se chegar em menos de 48 h, telefone-nos diretamente.",
     "access_h": "Como chegar ao Domaine du Geisberg",
     "access": [
       "Varsberg fica entre Saint-Avold e Creutzwald, a 40 minutos de Metz e 30 minutos de Saarbrücken.",
@@ -446,7 +446,7 @@
       ],
       [
         "É possível reservar um fim de semana?",
-        "Sim: 2 noites (sexta e sábado, ou sábado e domingo) por 300 €, ou 3 noites (sábado, domingo e segunda) por 350 €. Durante a semana, a estadia mínima é de 4 noites, com chegada de domingo a quinta-feira."
+        "Sim: 2 noites (sexta e sábado, ou sábado e domingo) por 300 €, ou 3 noites (sexta, sábado e domingo) por 350 €. Durante a semana, a estadia mínima é de 4 noites, com chegada de domingo a quinta-feira."
       ],
       [
         "O que inclui o preço?",

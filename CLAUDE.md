@@ -106,7 +106,7 @@ sont des interprétations en attente de validation.
   demandes » et n'engage rien ; la réservation se **finalise par téléphone ou par e-mail** avec Marc ou Agnès,
   qui l'acceptent ensuite dans Nuitrésa. Durée minimale du formulaire : **2 nuits** (remise le 27/12 soir ;
   5 nuits pendant quelques heures le même jour). Le site doit **préciser que 2 ou 3 nuits = un week-end**
-  (arrivée le vendredi, ou le samedi depuis le 27/12 soir : voir « Tarifs ») au tarif week-end, et 4 nuits
+  (arrivée le vendredi, ou le samedi pour 2 nuits seulement : voir « Tarifs ») au tarif week-end, et 4 nuits
   minimum en semaine : Nuitrésa ne sait pas l'imposer, c'est la réponse de Marc ou Agnès qui fait respecter la
   règle.
 - **Photos des fiches** (accord de Sébastien, 27/12 soir) : la photo « Chambre à deux lits », que Marc a fait
@@ -251,25 +251,29 @@ sont des interprétations en attente de validation.
 | Séjour | Conditions | Prix |
 |---|---|---|
 | Week-end, 2 nuits | nuits vendredi + samedi, ou samedi + dimanche (arrivée vendredi ou samedi) | 300 € |
-| Week-end, 3 nuits | nuits samedi + dimanche + lundi (arrivée samedi) ; plus de 3 nuits du vendredi au lundi depuis le 27/12 (soir) | 350 € |
+| Week-end, 3 nuits | nuits vendredi + samedi + dimanche (arrivée vendredi, départ lundi) ; jamais samedi + dimanche + lundi (Sébastien, 27/12, nuit) | 350 € |
 | Semaine, 4 nuits | arrivée dimanche, lundi, mardi, mercredi ou jeudi ; **minimum 4 nuits hors week-end** | 300 € |
 | 5, 6 ou 7 nuits | — | 420 € |
 | Nuit supplémentaire, au-delà de 7 nuits (Sébastien, 27/12) | — | 60 € |
 
 - **Grille confirmée par Marc le 27/12.** Il veut que les séjours de 2 et 3 nuits ne soient possibles que le
-  week-end (le matin : arrivée le vendredi, 3 nuits = départ le lundi ; remplacé le soir par la liste
+  week-end (questionnaire du matin : arrivée le vendredi, 3 nuits = départ le lundi ; règle en vigueur
   ci-dessous) et demande que **Nuitrésa adapte son logiciel** :
   aujourd'hui, Nuitrésa ne règle les jours d'arrivée que globalement par hébergement et n'a qu'un seul minimum
   de nuits. Depuis le 27/12 (soir, Sébastien) : le formulaire n'envoie qu'une demande, à partir de 2 nuits ;
   le site précise que 2 ou 3 nuits = un week-end au tarif week-end et 4 nuits minimum en semaine ; Marc ou
   Agnès font respecter la règle en répondant (section 2, Nuitrésa).
-- **Week-end : la liste de Marc du 27/12 (soir) fait foi** (Sébastien : « prends en compte la dernière
-  liste ») — nuits du **vendredi et du samedi : 300 €** ; du **samedi et du dimanche : 300 €** ; du **samedi,
-  du dimanche et du lundi : 350 €**. Ce sont des nuits (Sébastien) : on peut donc arriver le samedi, et le
-  week-end de 3 nuits du vendredi au lundi **n'existe plus**. Le site le dit partout : grille, exemples (« du
-  samedi au mardi, 350 € »), texte du formulaire, FAQ, fiche de l'accueil (qui ne dit plus « à partir de
-  300 € »). 3 nuits de week-end (350 €) coûtent plus cher que 4 nuits en semaine (300 €) : c'est voulu
-  (Sébastien). Dans Nuitrésa le prix ne dépend que de la durée (3 nuits = 350 €) : rien à y changer.
+- **Week-end (Sébastien, 27/12, nuit : « il faut mettre vendredi/samedi/dimanche, ou vendredi/samedi ou
+  samedi/dimanche », « avec le même prix », « la combinaison avec le lundi n'est pas la bonne »)** — nuits du
+  **vendredi, du samedi et du dimanche : 350 €** (arrivée le vendredi, départ le lundi) ; du **vendredi et du
+  samedi : 300 €** ; du **samedi et du dimanche : 300 €** (arrivée le samedi, départ le lundi). Ce sont des
+  nuits (Sébastien). Ceci **remplace** la directive du même soir (« la dernière liste de Marc fait foi »), qui
+  avait fait afficher pendant quelques heures un week-end des nuits du samedi, du dimanche et du lundi : cette
+  combinaison **n'existe pas**, et on ne peut arriver le samedi que pour 2 nuits. Le site le dit partout,
+  dans les 7 langues : grille, exemples (« du vendredi au lundi, 350 € »), texte du formulaire, FAQ, fiche de
+  l'accueil (qui ne dit plus « à partir de 300 € »). 3 nuits de week-end (350 €) coûtent plus cher que 4 nuits
+  en semaine (300 €) : c'est voulu (Sébastien). Dans Nuitrésa le prix ne dépend que de la durée (3 nuits =
+  350 €) : rien à y changer. **[À CONFIRMER par Marc : question 2 du document « Reste à faire »]**
 - **« Moins de 4 nuits : uniquement le week-end »** s'affiche **en grand** en tête des tarifs de la page
   Réservation (`reservation.rule_big`, classe `.callout`). Marc proposait « en grand ou en message
   clignotant » : en grand, sans clignotement (lisibilité, accessibilité).
@@ -383,7 +387,7 @@ sont des interprétations en attente de validation.
 - **Ce que la page Réservation annonce depuis le 27/12 (soir)** (Sébastien), dans les 7 langues : le bloc du
   formulaire s'intitule « Demande de réservation » ; le formulaire envoie une simple demande, sans paiement ;
   réponse sous 48 h, la réservation se finalise par téléphone ou par e-mail ; 2 ou 3 nuits = un week-end
-  (arrivée le vendredi ou le samedi) au tarif week-end, 4 nuits minimum en semaine ; en grand, « Moins de
+  (arrivée le vendredi, ou le samedi pour 2 nuits) au tarif week-end, 4 nuits minimum en semaine ; en grand, « Moins de
   4 nuits : uniquement le week-end » ; arrivée dans moins de 48 h : appeler
   directement ; les deux téléphones sont affichés juste au-dessus du formulaire ; la grille a une ligne « Nuit
   supplémentaire, au-delà de 7 nuits : 60 € » (`shared.json` → `prices`, clé `extra`) ; acompte de 25 %, solde

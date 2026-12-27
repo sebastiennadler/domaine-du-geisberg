@@ -145,7 +145,7 @@
       ],
       [
         "Prijzen",
-        "Weekend: 2 nachten € 300 (vrijdag-zaterdag of zaterdag-zondag), 3 nachten € 350 (zaterdag-zondag-maandag); week: € 420. Alle kosten inbegrepen."
+        "Weekend: 2 nachten € 300 (vrijdag-zaterdag of zaterdag-zondag), 3 nachten € 350 (vrijdag-zaterdag-zondag); week: € 420. Alle kosten inbegrepen."
       ]
     ],
     "equip_h": "Alle voorzieningen",
@@ -323,13 +323,13 @@
     "prices_p": "Per gîte, alle kosten inbegrepen. Beide gîtes hebben dezelfde prijs.",
     "prices": {
       "we2": "Weekend, 2 nachten — vrijdag en zaterdag, of zaterdag en zondag",
-      "we3": "Weekend, 3 nachten — zaterdag, zondag en maandag",
+      "we3": "Weekend, 3 nachten — vrijdag, zaterdag en zondag",
       "mid4": "4 nachten doordeweeks — aankomst zondag tot donderdag",
       "week": "5, 6 of 7 nachten",
       "extra": "Extra nacht, vanaf de 8e nacht"
     },
     "prices_note": "Doordeweeks minimaal 4 nachten. Aanbetaling van 25 % bij reservering, restbedrag 15 dagen voor aankomst. Er kan een borg van € 300 worden gevraagd. Toeristenbelasting ter plaatse te betalen: ze staat op de factuur en komt boven op de huurprijs. Betaling per overschrijving, cheque, Franse ANCV-vakantiecheques of contant; geen online betaling.",
-    "prices_example": "Voorbeelden: vrijdag tot zondag € 300; zaterdag tot dinsdag € 350; maandag tot vrijdag € 300; een hele week € 420; tien nachten € 600.",
+    "prices_example": "Voorbeelden: vrijdag tot zondag € 300; vrijdag tot maandag € 350; maandag tot vrijdag € 300; een hele week € 420; tien nachten € 600.",
     "rule_big": "Minder dan 4 nachten: alleen in het weekend",
     "leave_note": "Aan het einde van uw verblijf moet de gîte schoon worden achtergelaten, met de afwas gedaan, afgedroogd en opgeborgen.",
     "included_h": "Inbegrepen in de prijs",
@@ -346,7 +346,7 @@
       "Voor zakelijke reizigers geldt de toeristenbelasting niet (bewijs van de werkgever vereist)"
     ],
     "form_h": "Reserveringsaanvraag",
-    "form_p": "Dit formulier verstuurt een eenvoudige aanvraag, zonder betaling: vul uw data en het aantal personen in; wij antwoorden binnen 48 uur en ronden de reservering daarna telefonisch of per e-mail met u af. Een verblijf van 2 of 3 nachten is een weekend, tegen het weekendtarief hierboven (aankomst op vrijdag of zaterdag voor 2 nachten, op zaterdag voor 3 nachten); doordeweeks is het minimumverblijf 4 nachten. Komt u binnen 48 uur aan, bel ons dan rechtstreeks.",
+    "form_p": "Dit formulier verstuurt een eenvoudige aanvraag, zonder betaling: vul uw data en het aantal personen in; wij antwoorden binnen 48 uur en ronden de reservering daarna telefonisch of per e-mail met u af. Een verblijf van 2 of 3 nachten is een weekend, tegen het weekendtarief hierboven (aankomst op vrijdag of zaterdag voor 2 nachten, op vrijdag voor 3 nachten); doordeweeks is het minimumverblijf 4 nachten. Komt u binnen 48 uur aan, bel ons dan rechtstreeks.",
     "access_h": "Naar het Domaine du Geisberg",
     "access": [
       "Varsberg ligt tussen Saint-Avold en Creutzwald, 40 minuten van Metz en 30 minuten van Saarbrücken.",
@@ -446,7 +446,7 @@
       ],
       [
         "Kunnen we een weekend boeken?",
-        "Ja: 2 nachten (vrijdag en zaterdag, of zaterdag en zondag) voor € 300, of 3 nachten (zaterdag, zondag en maandag) voor € 350. Doordeweeks is het minimumverblijf 4 nachten, met aankomst tussen zondag en donderdag."
+        "Ja: 2 nachten (vrijdag en zaterdag, of zaterdag en zondag) voor € 300, of 3 nachten (vrijdag, zaterdag en zondag) voor € 350. Doordeweeks is het minimumverblijf 4 nachten, met aankomst tussen zondag en donderdag."
       ],
       [
         "Wat is in de prijs inbegrepen?",
