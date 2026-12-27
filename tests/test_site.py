@@ -252,7 +252,7 @@ async def main():
                 await page.wait_for_selector('.nuit-resa-widget', state='attached', timeout=20000)
                 ok('page de test : bon mot de passe → formulaire Nuitrésa (clé et estimation globale)', await page.get_attribute('.nuit-resa-widget', 'data-nr-key') == KEY and await page.get_attribute('.nuit-resa-widget', 'data-nr-aggregate-availability') == '1' and await page.locator('#test-widget script[src*="nuit-resa-widget"]').count() == 1)
         else:
-            ok('page de test : absente (TEST_PAGE_PASSWORD non défini)', not (ROOT / 'dist/js/test-reservation.js').exists())
+            ok('page de test : absente (TEST_PAGE_PASSWORD non défini, ou réservation en ligne ouverte)', not (ROOT / 'dist/js/test-reservation.js').exists())
         ok('réservation : plus de bloc hôtes (un seul chez-soi : accueil)', await page.locator('.hosts').count() == 0)
 
         # 5. tous les boutons « Réserver » du site pointent vers reservation.html#demande

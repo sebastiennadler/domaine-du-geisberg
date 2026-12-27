@@ -234,7 +234,8 @@ def main():
     # Page d'essai de la réservation (voir plus bas) : générée seulement sur le site de travail, si le mot de passe est fourni
     test_js = DIST / "js" / "test-reservation.js"
     test_pw = os.environ.get("TEST_PAGE_PASSWORD", "")
-    test_on = bool(test_pw) and not opts.prod
+    # Elle n'a de sens que si la réservation en ligne est fermée : ouverte, le formulaire est déjà sur la page Réservation.
+    test_on = bool(test_pw) and not opts.prod and not shared.get("booking_online", True)
 
     built = 0
     for code, name, flag, prefix in LANGS:
@@ -255,7 +256,7 @@ def main():
             marc_notes=marc_notes,
             prod=opts.prod,
             csp=csp,
-            test_page=(TEST_PAGE if test_on and not shared.get("booking_online", True) else ""),  # lien « Accès propriétaires »
+            test_page=(TEST_PAGE if test_on else ""),  # lien « Accès propriétaires » (réservation en ligne fermée seulement)
             nr_lang={"fr": "FR", "en": "EN", "de": "DE", "es": "ES"}.get(code, "EN"),  # langues des cadres Nuitrésa
             **image_helpers(rel),
         )

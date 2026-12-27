@@ -321,7 +321,7 @@
       "mid4": "4 nachten doordeweeks — aankomst zondag tot donderdag",
       "week": "5, 6 of 7 nachten"
     },
-    "prices_note": "Doordeweeks minimaal 4 nachten. Aanbetaling van 25 % bij reservering, borg van € 300, toeristenbelasting apart. Bankkaarten, Visa, MasterCard en Franse ANCV-vakantiecheques worden aanvaard.",
+    "prices_note": "Doordeweeks minimaal 4 nachten. Aanbetaling van 25 % bij reservering, restbedrag 15 dagen voor aankomst. Er kan een borg van € 300 worden gevraagd via een pre-autorisatie op uw kaart (zonder afschrijving). Toeristenbelasting apart. Bankkaarten, Visa, MasterCard en Franse ANCV-vakantiecheques worden aanvaard.",
     "prices_example": "Voorbeelden: vrijdag tot zondag € 300; maandag tot vrijdag € 300; een hele week € 420.",
     "included_h": "Inbegrepen in de prijs",
     "included": [
@@ -333,7 +333,7 @@
     "not_included_h": "Niet inbegrepen",
     "not_included": [
       "Badhanddoeken",
-      "Toeristenbelasting, ter plaatse te betalen"
+      "Toeristenbelasting: € 1,50 per volwassene per nacht, opgeteld bij het totaal van de reservering"
     ],
     "form_h": "Online reserveren",
     "form_p": "Kies uw data en het aantal personen; het formulier stelt u de vrije gîte voor. Laat uw gegevens achter, wij bevestigen binnen 24 uur. Voor een eenvoudige vraag volstaat een e-mail of een telefoontje.",
@@ -442,11 +442,11 @@
       ],
       [
         "Wat is in de prijs inbegrepen?",
-        "Alles behalve de toeristenbelasting: elektriciteit, water, verwarming, glasvezel-wifi, parkeerplaats, lakens, opgemaakte bedden bij aankomst en de eindschoonmaak – de woning wordt gewoon netjes achtergelaten, met de afwas gedaan en opgeruimd. Badhanddoeken zijn niet inbegrepen."
+        "Alles behalve de toeristenbelasting (€ 1,50 per volwassene per nacht, opgeteld bij het totaal van de reservering): elektriciteit, water, verwarming, glasvezel-wifi, parkeerplaats, lakens, opgemaakte bedden bij aankomst en de eindschoonmaak – de woning wordt gewoon netjes achtergelaten, met de afwas gedaan en opgeruimd. Badhanddoeken zijn niet inbegrepen."
       ],
       [
         "Hoe reserveren en betalen we?",
-        "Het formulier op de pagina Reserveren stelt u de woning voor die vrij is op uw data; wij bevestigen binnen 24 uur. Bij de boeking wordt een aanbetaling van 25 % gevraagd, de rest ter plaatse. Wij aanvaarden creditcards, Visa, MasterCard en Franse ANCV-vakantiecheques. Er wordt een borg van € 300 gevraagd."
+        "Het formulier op de pagina Reserveren stelt u de woning voor die vrij is op uw data; wij bevestigen binnen 24 uur. Met een aanbetaling van 25 % is de reservering definitief; het restbedrag betaalt u 15 dagen voor aankomst. Wij aanvaarden creditcards, Visa, MasterCard en Franse ANCV-vakantiecheques. Er kan een borg van € 300 worden gevraagd via een pre-autorisatie op uw kaart: de kaart wordt geregistreerd, maar er wordt niets afgeschreven."
       ],
       [
         "Wat zijn de aankomst- en vertrektijden?",

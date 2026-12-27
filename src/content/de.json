@@ -333,7 +333,7 @@
       "mid4": "4 Nächte unter der Woche – Anreise Sonntag bis Donnerstag",
       "week": "5, 6 oder 7 Nächte"
     },
-    "prices_note": "Unter der Woche mindestens 4 Nächte. 25 % Anzahlung bei der Buchung, 300 € Kaution, Kurtaxe zusätzlich. Kreditkarten, Visa, MasterCard und französische ANCV-Urlaubsschecks werden angenommen.",
+    "prices_note": "Unter der Woche mindestens 4 Nächte. 25 % Anzahlung bei der Buchung, Restzahlung 15 Tage vor der Anreise. Eine Kaution von 300 € kann per Kreditkarten-Vorautorisierung verlangt werden (ohne Abbuchung). Kurtaxe zusätzlich. Kreditkarten, Visa, MasterCard und französische ANCV-Urlaubsschecks werden angenommen.",
     "prices_example": "Beispiele: Freitag bis Sonntag 300 €; Montag bis Freitag 300 €; eine ganze Woche 420 €.",
     "included_h": "Im Preis enthalten",
     "included": [
@@ -345,7 +345,7 @@
     "not_included_h": "Nicht enthalten",
     "not_included": [
       "Badetücher",
-      "Kurtaxe, vor Ort zu zahlen"
+      "Kurtaxe: 1,50 € pro Erwachsenen und Nacht, wird zum Buchungsbetrag hinzugerechnet"
     ],
     "form_h": "Online buchen",
     "form_p": "Wählen Sie Ihre Daten und die Personenzahl; das Formular schlägt Ihnen die freie Wohnung vor. Hinterlassen Sie Ihre Kontaktdaten, wir bestätigen innerhalb von 24 Stunden. Für eine einfache Frage genügt eine E-Mail oder ein Anruf.",
@@ -454,11 +454,11 @@
       ],
       [
         "Was ist im Preis enthalten?",
-        "Alles außer der Kurtaxe: Strom, Wasser, Heizung, Glasfaser-WLAN, Parkplatz, Bettwäsche, bezogene Betten bei Anreise und die Endreinigung – die Wohnung wird einfach aufgeräumt übergeben, Geschirr gespült und weggeräumt. Badetücher sind nicht inklusive."
+        "Alles außer der Kurtaxe (1,50 € pro Erwachsenen und Nacht, sie wird zum Buchungsbetrag hinzugerechnet): Strom, Wasser, Heizung, Glasfaser-WLAN, Parkplatz, Bettwäsche, bezogene Betten bei Anreise und die Endreinigung – die Wohnung wird einfach aufgeräumt übergeben, Geschirr gespült und weggeräumt. Badetücher sind nicht inklusive."
       ],
       [
         "Wie buchen und bezahlen wir?",
-        "Das Formular auf der Buchungsseite schlägt Ihnen die an Ihren Daten freie Wohnung vor; wir bestätigen innerhalb von 24 Stunden. Bei der Buchung wird eine Anzahlung von 25 % fällig, der Rest vor Ort. Wir akzeptieren Kreditkarten, Visa, MasterCard und französische ANCV-Urlaubsschecks. Eine Kaution von 300 € wird verlangt."
+        "Das Formular auf der Buchungsseite schlägt Ihnen die an Ihren Daten freie Wohnung vor; wir bestätigen innerhalb von 24 Stunden. Mit einer Anzahlung von 25 % ist die Buchung verbindlich; der Restbetrag ist 15 Tage vor der Anreise fällig. Wir akzeptieren Kreditkarten, Visa, MasterCard und französische ANCV-Urlaubsschecks. Eine Kaution von 300 € kann per Kreditkarten-Vorautorisierung verlangt werden: Die Karte wird hinterlegt, aber nicht belastet."
       ],
       [
         "Wann sind An- und Abreise?",

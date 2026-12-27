@@ -321,7 +321,7 @@
       "mid4": "4 noches entre semana — llegada de domingo a jueves",
       "week": "5, 6 o 7 noches"
     },
-    "prices_note": "Entre semana, 4 noches como mínimo. Anticipo del 25 % al reservar, fianza de 300 €, tasa turística aparte. Se aceptan tarjetas, Visa, MasterCard y cheques vacaciones ANCV.",
+    "prices_note": "Entre semana, 4 noches como mínimo. Anticipo del 25 % al reservar, resto 15 días antes de la llegada. Puede solicitarse una fianza de 300 € mediante preautorización de tarjeta (sin cargo). Tasa turística aparte. Se aceptan tarjetas, Visa, MasterCard y cheques vacaciones ANCV.",
     "prices_example": "Ejemplos: de viernes a domingo, 300 €; de lunes a viernes, 300 €; una semana completa, 420 €.",
     "included_h": "Incluido en el precio",
     "included": [
@@ -333,7 +333,7 @@
     "not_included_h": "No incluido",
     "not_included": [
       "Toallas de baño",
-      "Tasa turística, que se paga en el lugar"
+      "Tasa turística: 1,50 € por adulto y noche, que se suma al total de la reserva"
     ],
     "form_h": "Reservar en línea",
     "form_p": "Elija sus fechas y el número de personas; el formulario le propone el gîte libre. Deje sus datos y confirmamos en 24 h. Para una simple pregunta, basta un correo o una llamada.",
@@ -442,11 +442,11 @@
       ],
       [
         "¿Qué incluye el precio?",
-        "Todo salvo la tasa turística: electricidad, agua, calefacción, wifi por fibra, aparcamiento, sábanas, camas hechas a la llegada y limpieza final; la casa se deja simplemente ordenada, con la vajilla lavada y guardada. Las toallas de baño no se proporcionan."
+        "Todo salvo la tasa turística (1,50 € por adulto y noche, que se suma al total de la reserva): electricidad, agua, calefacción, wifi por fibra, aparcamiento, sábanas, camas hechas a la llegada y limpieza final; la casa se deja simplemente ordenada, con la vajilla lavada y guardada. Las toallas de baño no se proporcionan."
       ],
       [
         "¿Cómo se reserva y se paga?",
-        "El formulario de la página Reservas le propone la casa libre en sus fechas; confirmamos en 24 horas. Al reservar se pide un anticipo del 25 %, y el resto en el lugar. Aceptamos tarjeta de crédito, Visa, MasterCard y cheques vacaciones ANCV franceses. Se solicita una fianza de 300 €."
+        "El formulario de la página Reservas le propone la casa libre en sus fechas; confirmamos en 24 horas. Un anticipo del 25 % confirma la reserva; el resto se abona 15 días antes de la llegada. Aceptamos tarjeta de crédito, Visa, MasterCard y cheques vacaciones ANCV franceses. Puede solicitarse una fianza de 300 € mediante preautorización de tarjeta: la tarjeta queda registrada, sin ningún cargo."
       ],
       [
         "¿Cuáles son los horarios de llegada y salida?",

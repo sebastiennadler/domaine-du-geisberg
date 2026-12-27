@@ -333,7 +333,7 @@
       "mid4": "4 nuits en semaine — arrivée du dimanche au jeudi",
       "week": "5, 6 ou 7 nuits"
     },
-    "prices_note": "En semaine, 4 nuits minimum. Acompte de 25 % à la réservation, caution de 300 €, taxe de séjour en sus. CB, Visa, MasterCard et chèques-vacances ANCV acceptés.",
+    "prices_note": "En semaine, 4 nuits minimum. Acompte de 25 % à la réservation, solde 15 jours avant l'arrivée. Une caution de 300 € peut être demandée, par empreinte bancaire (sans débit). Taxe de séjour en sus. CB, Visa, MasterCard et chèques-vacances ANCV acceptés.",
     "prices_example": "Exemples : du vendredi au dimanche, 300 € ; du lundi au vendredi, 300 € ; une semaine entière, 420 €.",
     "included_h": "Inclus dans le prix",
     "included": [
@@ -345,7 +345,7 @@
     "not_included_h": "Non fourni",
     "not_included": [
       "Serviettes de bain",
-      "Taxe de séjour, réglée sur place"
+      "Taxe de séjour : 1,50 € par adulte et par nuit, ajoutée au total de la réservation"
     ],
     "form_h": "Réserver en ligne",
     "form_p": "Choisissez vos dates et le nombre de personnes, le formulaire vous propose le ou les gîtes libres ; laissez vos coordonnées, nous confirmons sous 24 h. Pour une simple question, un e-mail ou un coup de fil suffit.",
@@ -454,11 +454,11 @@
       ],
       [
         "Que comprend le prix ?",
-        "Tout, hors taxe de séjour : l'électricité, l'eau, le chauffage, le Wi-Fi fibre, le parking, les draps, les lits faits à l'arrivée et le ménage de finition — le gîte est simplement rendu propre, vaisselle lavée et rangée. Les serviettes de bain ne sont pas fournies."
+        "Tout, hors taxe de séjour (1,50 € par adulte et par nuit, ajoutée au total de la réservation) : l'électricité, l'eau, le chauffage, le Wi-Fi fibre, le parking, les draps, les lits faits à l'arrivée et le ménage de finition — le gîte est simplement rendu propre, vaisselle lavée et rangée. Les serviettes de bain ne sont pas fournies."
       ],
       [
         "Comment réserver et payer ?",
-        "Le formulaire de la page Réservation vous propose le gîte libre à vos dates ; nous confirmons sous 24 h. Un acompte de 25 % est demandé à la réservation, le solde sur place. Nous acceptons les cartes bancaires, Visa, MasterCard et les chèques-vacances ANCV. Une caution de 300 € est demandée."
+        "Le formulaire de la page Réservation vous propose le gîte libre à vos dates ; nous confirmons sous 24 h. Un acompte de 25 % valide la réservation ; le solde se règle 15 jours avant l'arrivée. Nous acceptons les cartes bancaires, Visa, MasterCard et les chèques-vacances ANCV. Une caution de 300 € peut être demandée, par empreinte bancaire : la carte est enregistrée, sans être débitée."
       ],
       [
         "À quelle heure arrive-t-on et repart-on ?",

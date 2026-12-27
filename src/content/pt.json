@@ -321,7 +321,7 @@
       "mid4": "4 noites durante a semana — chegada de domingo a quinta",
       "week": "5, 6 ou 7 noites"
     },
-    "prices_note": "Durante a semana, mínimo de 4 noites. Sinal de 25 % na reserva, caução de 300 €, taxa turística à parte. Aceitam-se cartões, Visa, MasterCard e cheques-férias ANCV.",
+    "prices_note": "Durante a semana, mínimo de 4 noites. Sinal de 25 % na reserva, restante 15 dias antes da chegada. Pode ser pedida uma caução de 300 € por pré-autorização do cartão (sem débito). Taxa turística à parte. Aceitam-se cartões, Visa, MasterCard e cheques-férias ANCV.",
     "prices_example": "Exemplos: de sexta a domingo, 300 €; de segunda a sexta, 300 €; uma semana inteira, 420 €.",
     "included_h": "Incluído no preço",
     "included": [
@@ -333,7 +333,7 @@
     "not_included_h": "Não incluído",
     "not_included": [
       "Toalhas de banho",
-      "Taxa turística, paga no local"
+      "Taxa turística: 1,50 € por adulto e por noite, somada ao total da reserva"
     ],
     "form_h": "Reservar online",
     "form_p": "Escolha as datas e o número de pessoas; o formulário propõe-lhe o gîte livre. Deixe os seus contactos e confirmamos em 24 h. Para uma simples pergunta, basta um e-mail ou um telefonema.",
@@ -442,11 +442,11 @@
       ],
       [
         "O que inclui o preço?",
-        "Tudo exceto a taxa turística: eletricidade, água, aquecimento, Wi-Fi por fibra, estacionamento, lençóis, camas feitas à chegada e limpeza final; a casa é simplesmente deixada arrumada, com a loiça lavada e guardada. As toalhas de banho não são fornecidas."
+        "Tudo exceto a taxa turística (1,50 € por adulto e por noite, somada ao total da reserva): eletricidade, água, aquecimento, Wi-Fi por fibra, estacionamento, lençóis, camas feitas à chegada e limpeza final; a casa é simplesmente deixada arrumada, com a loiça lavada e guardada. As toalhas de banho não são fornecidas."
       ],
       [
         "Como se reserva e paga?",
-        "O formulário da página Reservas propõe-lhe a casa livre nas suas datas; confirmamos em 24 horas. Na reserva é pedido um sinal de 25 %, o restante no local. Aceitamos cartão de crédito, Visa, MasterCard e cheques-férias ANCV franceses. É pedida uma caução de 300 €."
+        "O formulário da página Reservas propõe-lhe a casa livre nas suas datas; confirmamos em 24 horas. Um sinal de 25 % confirma a reserva; o restante é pago 15 dias antes da chegada. Aceitamos cartão de crédito, Visa, MasterCard e cheques-férias ANCV franceses. Pode ser pedida uma caução de 300 € por pré-autorização do cartão: o cartão fica registado, sem qualquer débito."
       ],
       [
         "Quais são os horários de chegada e partida?",

@@ -1,6 +1,6 @@
 # TODO — ce qu'il reste à faire
 
-Mis à jour le 06/12/2026. Mode « Notes pour Marc » retiré du site de travail le 01/11 (réactivable : `build.py --notes`) ; ce fichier reste la référence. Cocher au fur et à mesure ; une ligne terminée reste cochée (historique).
+Mis à jour le 27/12/2026. Mode « Notes pour Marc » retiré du site de travail le 01/11 (réactivable : `build.py --notes`) ; ce fichier reste la référence. Cocher au fur et à mesure ; une ligne terminée reste cochée (historique).
 Règles et décisions : `CLAUDE.md`. Plan complet : `docs/PLAN-DU-SITE.md`.
 
 ## 0. À confirmer par Sébastien (avant de commencer la v2)
@@ -109,7 +109,7 @@ Sans clé, la ligne va dans la vue d'ensemble de l'accueil.
 - [ ] {links} Liens utiles repris de l'ancien site : lesquels garder ? Ajouter la mairie de Varsberg et l'office de tourisme ?
 - [ ] {videos} Titres des trois vidéos à valider. D'autres vidéos (drone, saisons, intérieur) ?
 - [ ] {visite} La visite virtuelle date de 2015 : on la garde, comme convenu. Prévoir de nouvelles photos à 360° un jour ?
-- [ ] {ratings} Notes des plateformes relevées le 18/10 (à rafraîchir avant la mise en ligne). La mention Airbnb doit-elle être retirée ?
+- [ ] {ratings} Notes des plateformes relevées le 18/10 (à rafraîchir avant la mise en ligne). Mention Airbnb et « Superhôte » : vous gardez tout (réponse du 27/12).
 - [ ] {labels} Labels affichés : Gîtes de France, Clévacances, Tourisme & Handicap — toujours valables ? Comme demandé (22/10), plus aucun lien vers ces sites ni vers Airbnb / Abritel : les logos et les notes restent, sans lien. Faut-il aussi retirer les liens vers les sites touristiques (page Le domaine & alentours : lac, Völklingen, offices de tourisme…) ? Pour l'instant ils restent, ouverts dans la même fenêtre.
 - [ ] {guestbook} Livre d'or Nuitrésa : vide tant que les questionnaires de satisfaction ne sont pas revenus (3 à envoyer). Le cacher en attendant ?
 - [ ] {legal} Qui a créé le logo (Synchro, 2014 ?) pour le créditer dans les mentions légales ? SIRET et forme juridique à vérifier. L'hébergeur affiché est DECLIC : ses coordonnées exactes sont à obtenir (voir section 6).
@@ -119,33 +119,84 @@ Sans clé, la ligne va dans la vue d'ensemble de l'accueil.
 - [ ] DECLIC : Sébastien n'a pas leur adresse ; il vous a envoyé la liste des points à voir avec votre ami (coordonnées pour les mentions légales, type d'hébergement, accès pour les mises à jour, sauvegarde puis retrait de l'ancien site à la bascule, collaboration possible). À vous de lui écrire à votre façon, avec Sébastien en destinataire direct pour les réponses techniques.
 - [ ] Sécurité de l'ancien site (constaté le 20/10, en lecture seule) : WordPress 5.3 de 2019 avec PHP 7.4 (plus aucun correctif de sécurité depuis novembre 2022), extensions anciennes à failles connues (Slider Revolution 5.4, Contact Form 7 5.1, Photo Gallery 1.5), pas de HTTPS forcé, aucun en-tête de sécurité, Google Analytics sans bandeau de consentement (RGPD). C'est le type de site le plus visé par les piratages automatiques : une raison de plus pour basculer vite, puis de faire retirer l'ancien site de la ligne par DECLIC (en gardant une sauvegarde). Le nouveau site, statique, n'a aucune de ces faiblesses.
 
+## 4 bis. Réponses de Marc du 27/12 (questionnaire « Points à valider ») et questions en suspens
+
+Réponses reçues (document Word rempli par Marc) et ce qui en a été fait :
+
+- [x] Point 1, tarifs : grille du 20/10 confirmée ; 2 et 3 nuits réservées au week-end → § 5 (règle week-end).
+- [x] Point 2, week-ends et semaine : « demander à Nuitrésa d'adapter le logiciel » → § 5.
+- [x] Point 3, carte bancaire : oui, avec Stripe (compte à créer avec Sébastien).
+- [x] Point 4, caution : 300 € par empreinte bancaire, non obligatoire (pas de caution pour les clients habituels).
+- [x] Point 5, personnes et bébés : 1 à 5 personnes ; « pas de limitation du nombre de bébés ni d'enfants ».
+- [x] Points 6 et 11, taxe de séjour : 1,50 € à jour, affichée sur le site, encaissée avec le séjour.
+- [x] Point 7, contrat : remettre la phrase d'annulation sans frais et « laisser le texte sur le Covid » ; pas
+      d'acompte pour les clients habituels.
+- [x] Point 9, solde : 15 jours avant l'arrivée ; l'acompte valide la réservation ; clients habituels : paiement
+      sur place.
+- [x] Point 10, Airbnb : tout garder.
+- [ ] Point 8, photos des fiches : pas de réponse (« je ne vois pas le module de réservation sur le site ») — à
+      revoir maintenant que le formulaire est affiché sur la page Réservation.
+
+Questions en suspens (reprises dans le récapitulatif pour Marc du 27/12) :
+
+- [ ] Marc — enfants : au-delà de 5 personnes dans un gîte (par exemple 2 adultes et 4 enfants), accepte-t-il ?
+      Si oui, jusqu'à combien ? Nuitrésa compte les enfants de 2 à 17 ans dans la capacité (1 à 5).
+- [ ] Marc — en attendant la réponse de Nuitrésa sur la règle week-end : garder 2 nuits minimum et refuser
+      lui-même les demandes hors règle ?
+- [ ] Marc — contrat : valider le texte exact des passages sur le solde ; fournir le passage Covid s'il l'a ;
+      CGV § 4 bis (un appel téléphonique avant toute réservation en ligne) : à garder ? CGV § 19 (caution versée
+      à l'arrivée) : à adapter à l'empreinte bancaire ?
+- [ ] Marc — caution : la formule du site (« peut être demandée, par empreinte bancaire ») lui convient-elle ?
+- [ ] Marc — photos du formulaire (point 8) ; taxe de séjour : le tarif 2027 est-il toujours de 1,50 € ?
+- [ ] Marc et Sébastien — compte Stripe (pièce d'identité, RIB) : quand ? Sans lui, ni carte ni empreinte.
+- [ ] Sébastien — qui écrit à l'assistance Nuitrésa pour la règle week-end : Marc (avec les points à aborder)
+      ou lui ?
+- [ ] Sébastien — session Nuitrésa : rester connecté sur son poste, ou se déconnecter en fin de session (règle
+      du 20/10) ?
+- [ ] Sébastien — nouvelle date de bascule (objectif initial : fin décembre 2026).
+
 ## 5. Nuitrésa
 
 État relevé dans le compte le 06/12/2026. Marc s'en sert déjà comme planning (réservations saisies depuis août,
 calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 
 - [x] Capacité de chaque gîte : mini 1, maxi 5 (fait par Claude le 06/12, accord de Sébastien).
-- [x] Bébés : 3 maximum par gîte, en supplément de la capacité (06/12).
+- [x] Bébés : 10 par gîte (le maximum de Nuitrésa, qui n'a pas de choix « illimité »), en supplément de la
+      capacité — Marc ne veut pas de limite (27/12 ; c'était 3 depuis le 06/12).
 - [x] Nuits minimum = 2 (06/12).
 - [x] Caution : 300 € sur les deux fiches (06/12). Empreinte bancaire : seulement avec Stripe (ci-dessous).
 - [x] Descriptifs : Gîte 1 « De 1 à 4 personnes » (capacité affichée voulue par Marc) ; Gîte 2 : la ligne
       « Gîte 1 » en tête est retirée (06/12).
 - [x] Photos des fiches : les 8 photos des gîtes du site (1200 × 800) ajoutées aux deux fiches le 06/12 (demande
       de Sébastien, pour le formulaire de réservation) ; à faire valider par Marc.
-- [ ] Arrivée possible tous les jours et minimum unique de 2 nuits : Nuitrésa ne distingue pas week-end
-      (arrivée le vendredi) et semaine (4 nuits minimum) — Marc filtre à l'acceptation, ou revenir à 4 nuits.
-- [ ] Taxe de séjour : Nuitrésa applique 1,50 € par personne et par nuit — à confirmer par Marc, puis à
-      afficher sur le site.
-- [x] Contrat type : passage sur les mesures Covid retiré (06/12, demande de Sébastien). Il contenait aussi la
-      phrase « annulation sans frais en cas de restrictions de déplacement » : à remettre si Marc le souhaite.
+- [ ] **Règle week-end** : Marc veut que 2 et 3 nuits ne soient possibles qu'avec une arrivée le vendredi, 4 nuits
+      minimum sinon, et demande que Nuitrésa adapte son logiciel (27/12). Relevé le 27/12 dans la fiche d'un
+      gîte : « Arrivée possible… » se règle par jour de la semaine, mais pour tous les séjours à la fois ; un
+      seul minimum de nuits ; un seul mode de calcul du prix (ici « selon la durée du séjour ») ; aucune saison
+      configurée. → demande à l'assistance Nuitrésa (menu Assistance → Nous contacter), points à aborder :
+      durée minimale selon le jour d'arrivée, prix selon la durée ET le jour d'arrivée. En attendant : 2 nuits
+      minimum, arrivée tous les jours, Marc filtre.
+- [x] Taxe de séjour : 1,50 € confirmé par Marc (27/12), encaissée avec le séjour (réglage Nuitrésa : « recouvrée
+      au réel, s'ajoute au prix de la nuitée ») ; le site l'affiche « par adulte et par nuit, ajoutée au total ».
+- [ ] Taxe de séjour : vérifier que Nuitrésa ne compte que les adultes (les mineurs sont exonérés, art.
+      L. 2333-31 du CGCT) — sinon le site et le formulaire divergent.
+- [ ] Contrat type : **Marc veut garder le passage Covid** (27/12 : « le covid est encore présent ») ; il a été
+      retiré le 06/12 à la demande de Sébastien et est donc à remettre. Le texte retiré n'a pas été enregistré
+      dans le dépôt : il est affiché dans la conversation Claude du 06/12 (« Reprise du site Nuirésa »), sinon à
+      redemander à Marc.
+- [ ] Contrat type : **solde à 15 jours** (Marc, 27/12 : « corriger le contrat type »). Relevé le 27/12, trois
+      passages se contredisent : « Modalités de réservation » (solde à l'arrivée), CGV § 5 (un mois avant) et
+      CGV § 26 (30 jours avant, totalité si réservation à moins de 30 jours). À corriger ensemble, texte exact à
+      valider ; ne pas toucher au barème d'annulation du § 9. À voir aussi avec Marc : § 4 bis (réservation en
+      ligne seulement après un appel téléphonique), § 19 (caution versée à l'arrivée, alors qu'il choisit
+      l'empreinte bancaire) ; les versions EN, DE et ES du contrat sont vides.
 - [ ] Contrat type : moyens de paiement cités = virement, chèque, chèques-vacances, espèces (pas de carte),
       alors que le site annonce CB / Visa / MasterCard — à aligner selon la décision sur Stripe.
 - [x] Formulaire Nuitrésa testé le 06/12 jusqu'à l'étape 4 (sans envoi) puis ajusté : couleurs au bordeaux du
       site, texte d'intro par défaut masqué, champs « Bon cadeau » et « Code promotionnel » masqués,
       hébergements renommés « n° 1 » et « n° 2 » (Nuitrésa affiche le type devant : « Gîte n° 1 »).
-- [ ] Constats du test à trancher par Marc (PDF) : la taxe de séjour est ajoutée au total et à l'acompte (le site
-      dit « réglée sur place ») ; le formulaire affiche « 1-5 personnes » ; la caution n'apparaît pas dans les
-      étapes 1 à 4 ; 3 nuits en semaine acceptées à 350 €.
+- [x] Constats du test du 06/12, tranchés par Marc le 27/12 : taxe de séjour ajoutée au total (site corrigé) ;
+      « 1-5 personnes » accepté ; caution par empreinte bancaire ; 3 nuits en semaine à 350 € → règle week-end.
 - [ ] La page d'essai ne ferme que l'entrée depuis le site : le formulaire reste joignable par son adresse
       publique Nuitrésa (clé publique). Fermeture complète = couper « Réservation » par gîte dans Nuitrésa.
 - [ ] Bons cadeaux Nuitrésa : la fonction ne sera pas utilisée (Sébastien, 06/12). Elle est encore cochée sur
@@ -156,7 +207,7 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       grille donnée par mon papa prévaut, et doit être la même dans Nuitrésa ») : dans Nuitrésa, 3 nuits
       300 → 350 €, 5 nuits 300 → 420 €, 6 nuits 360 → 420 € sur les deux gîtes ; inchangés : 2 nuits 300 €,
       4 nuits 300 €, 7 nuits 420 €, puis 60 € par nuit. Limite : Nuitrésa ne distingue pas week-end et semaine.
-- [ ] Marc valide la grille et les autres options dans `Points-a-valider-Marc-2026-12-06.pdf` (cases à cocher).
+- [x] Réponses de Marc reçues le 27/12 (questionnaire Word rempli) : voir § 4 bis.
 - [ ] TVA 10 % à vérifier avec le comptable (Nuitrésa : non assujetti).
 - [ ] **Paiement par carte et empreinte de caution = Stripe, pas de PayPal** (Sébastien, 06/12). Relevé le
       06/12 : service de paiement = PayPal sans clé (rien ne fonctionne en ligne), « Stripe » figure dans les
@@ -170,7 +221,7 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       circulé par mail et un fragment est resté dans l'historique du dépôt public. Pas encore fait au 06/12.
 - [ ] Adresse du site dans les fiches : à changer à la bascule seulement.
 
-## 5 bis. Réservation en ligne fermée et page de test (06/12)
+## 5 bis. Réservation en ligne : fermée le 06/12, rouverte le 27/12
 
 - [x] Formulaire Nuitrésa retiré des pages publiques (`booking_online: false`), message « bientôt » en 7 langues.
 - [x] Page de test protégée par mot de passe (`essai-reservation.html`), réservée à Sébastien et Marc.
@@ -181,7 +232,9 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       accès refusé par son proxy.)
 - [ ] Test de réservation (et de paiement une fois Stripe en place) par Sébastien ou Marc, une seule demande,
       refusée ensuite dans Nuitrésa.
-- [ ] À la bascule : `booking_online: true`.
+- [x] 27/12 (Sébastien) : formulaire de nouveau affiché sur la page Réservation (`booking_online: true`), pour
+      essayer sans mot de passe. La page de test protégée n'est plus générée tant que la réservation est
+      ouverte. Retour arrière : `booking_online: false`. À garder à `true` à la bascule.
 
 ## 5 ter. Finitions après relecture critique du 06/12
 
@@ -189,9 +242,9 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       (mots-clés), l'accroche de Marc est inchangée.
 - [x] Titres des pages En images et Avis enrichis (7 langues) ; image de partage en JPEG 1200 × 630
       (`assets/img/partage.jpg`) ; exemple de tarifs sous la grille ; prix insécables sur mobile.
-- [ ] FAQ « Comment réserver et payer ? » : dit « solde sur place » (le contrat Nuitrésa dit 30 jours avant),
-      renvoie au formulaire (fermé) et annonce la carte bancaire — à réécrire selon les réponses de Marc.
-- [ ] Mention « Superhôte Airbnb » (page Avis) : à retirer si Marc le confirme (§ 4 `{ratings}`).
+- [x] FAQ « Comment réserver et payer ? » réécrite le 27/12 d'après les réponses de Marc (acompte 25 % qui valide
+      la réservation, solde 15 jours avant l'arrivée, caution par empreinte bancaire), dans les 7 langues.
+- [x] Mention « Superhôte Airbnb » (page Avis) : Marc garde tout (27/12).
 - [ ] Pages de fond (≈ 250 mots chacune) : à étoffer ; synthèse des avis sur l'accueil ; pied de page à alléger ;
       notes des plateformes à rafraîchir puis à transmettre à Google (`aggregateRating`).
 
@@ -231,3 +284,6 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] 20/10 — Étape 1 (structure) et étape 2 (v2 du contenu) en ligne sur le site de travail.
 - [x] 20/10 — Étape 3 (référencement côté site : titres, descriptions, JSON-LD, FAQ, 3 pages de fond, 404,
       sitemap) et audit de sécurité (CSP, polices locales, `.htaccess`, garde-fous de livraison).
+- [x] 06/12 — Réglages Nuitrésa, réservation en ligne fermée, page de test, relecture critique, PDF pour Marc.
+- [x] 27/12 — Réponses de Marc intégrées : textes du site (taxe de séjour, solde, caution) dans les 7 langues,
+      formulaire rouvert sur la page Réservation, bébés à 10 dans Nuitrésa ; récapitulatif pour Marc.

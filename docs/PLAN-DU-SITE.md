@@ -61,8 +61,9 @@ finition offert (logement rendu propre, vaisselle lavée et rangée). **Non four
 
 ### 2.3 Tarifs (par gîte)
 Week-end 2 nuits (arrivée vendredi) 300 € · week-end 3 nuits (arrivée vendredi) 350 € · semaine 4 nuits
-(arrivée dimanche à jeudi, minimum 4 nuits hors week-end) 300 € · 5 à 7 nuits 420 €. Acompte 25 %.
-Taxe de séjour en sus. CB, chèques-vacances ANCV. Caution : 300 € (moyen à choisir par Marc : chèque ou empreinte).
+(arrivée dimanche à jeudi, minimum 4 nuits hors week-end) 300 € · 5 à 7 nuits 420 €. Acompte 25 % (il valide la
+réservation), solde 15 jours avant l'arrivée. Taxe de séjour : 1,50 € par adulte et par nuit, ajoutée au total.
+CB (via Stripe), chèques-vacances ANCV. Caution : 300 € par empreinte bancaire, non systématique (Marc, 27/12).
 
 ### 2.4 Autour
 Distances validées : lac de Creutzwald 6 km (base nautique, pêche, tennis), piscine de Creutzwald 7 km,
@@ -252,3 +253,5 @@ cas de doute ou de contradiction et tenir `CLAUDE.md` à jour.
 | 20/10 | Sébastien | Retirer la photo de nuit de la maison (mur sali) ; on garde l'hébergeur, on fournit le site, DECLIC le met en ligne ; GitHub reste le site de travail ; un gîte doit être réservable pour une personne seule ; `CLAUDE.md` = source de vérité, `TODO.md`, plan complet, structure de code claire et réutilisable ; demander confirmation avant de corriger une directive contredite. |
 | 20/10 | Sébastien (nuit) | Les 60 personnes / 12 bébés du formulaire viennent de Nuitrésa : limiter à 5 personnes et 3 bébés par gîte (réglage des fiches par Marc) ; audit complet de la sécurité du site ; mettre en avant les failles de l'ancien site dans les notes pour Marc si elles sont plus critiques (pour accélérer la bascule) ; l'adresse e-mail de Sébastien reste en clair dans le pied de page ; mentions légales : l'hébergeur affiché est DECLIC, jamais GitHub ; questions à poser à DECLIC (hébergeur, mention, collaboration). |
 | 22/10 | Marc (via Sébastien) | Plus de liens vers les plateformes et labels (logos et notes sans lien) ; tout lien restant dans la même fenêtre ; texte du bandeau selon la photo (« Agnès et Marc vous accueillent » sur la photo des hôtes, accroche des gîtes ensuite) ; 7 s sur la première photo (4 + 3). |
+| 27/12 | Marc (questionnaire « Points à valider » rempli) | Grille du 20/10 confirmée, 2 et 3 nuits réservées au week-end : demander à Nuitrésa d'adapter son logiciel ; carte bancaire oui, avec Stripe ; caution 300 € par empreinte bancaire, non obligatoire (pas pour les clients habituels) ; 1 à 5 personnes, pas de limite pour les bébés ni les enfants ; taxe de séjour 1,50 € à afficher, encaissée avec le séjour ; garder le texte Covid du contrat ; acompte qui valide la réservation, solde 15 jours avant l'arrivée (contrat type à corriger), clients habituels : paiement sur place sans acompte ; mentions Airbnb conservées ; photos des fiches : pas de réponse (module de réservation non trouvé). |
+| 27/12 | Sébastien | Avancer sans attendre toutes les réponses, quitte à revenir en arrière ; formulaire de réservation de nouveau affiché directement, sans mot de passe (remplace la directive du 06/12) ; accord pour se connecter à Nuitrésa ; récapitulatif pour Marc de ce qui a été fait et des questions en suspens. |

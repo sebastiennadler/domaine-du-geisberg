@@ -77,8 +77,12 @@ sont des interprétations en attente de validation.
   changement de mot de passe rendu obligatoire pour Marc (`TODO.md` § 5). Se déconnecter de Nuitrésa en fin
   de session.
 - Le formulaire Nuitrésa est un cadre d'un autre domaine : le site ne peut pas filtrer ses champs (personnes,
-  bébés). Les plafonds viennent des fiches de Marc (`capacity_min/max`, `babies_max`) : **1 à 5 personnes,
-  3 bébés** par gîte, à régler par Marc (Sébastien, 20/10).
+  bébés). Les plafonds viennent des fiches de Marc : **1 à 5 personnes** par gîte (enfants de 2 à 17 ans
+  compris) ; bébés : **pas de limite voulue par Marc** (27/12) — Nuitrésa n'a pas de choix « illimité », son
+  maximum (10, en supplément de la capacité) est réglé sur les deux gîtes depuis le 27/12.
+- **Réglage du 27/12 (accord de Sébastien)** : bébés 3 → 10 sur les deux gîtes, rien d'autre. Le **contrat type**
+  n'a pas été touché : ses corrections (solde à 15 jours, passage Covid à remettre, caution, carte bancaire)
+  attendent la validation du texte exact par Sébastien et Marc (`TODO.md` § 4 bis).
 
 ### Sécurité (audit du 20/10, règles permanentes)
 - **Aucun secret dans le dépôt** (public) : ni mot de passe, ni fragment, ni jeton ; les seules valeurs
@@ -189,9 +193,20 @@ sont des interprétations en attente de validation.
 | Semaine, 4 nuits | arrivée dimanche, lundi, mardi, mercredi ou jeudi ; **minimum 4 nuits hors week-end** | 300 € |
 | 5, 6 ou 7 nuits | — | 420 € |
 
-- Acompte : 25 % (Nuitrésa). Taxe de séjour en sus. CB, Visa, MasterCard, chèques-vacances ANCV.
-- Caution : **300 €** (information de l'ancien site, retenue le 20/10 faute de directive de Marc) ;
-  Nuitrésa est à 0 € — Marc choisit le moyen (chèque à l'arrivée ou empreinte bancaire via Nuitrésa).
+- **Grille confirmée par Marc le 27/12.** Il veut que les séjours de 2 et 3 nuits ne soient possibles que le
+  week-end (arrivée le vendredi ; 3 nuits = départ le lundi) et demande que **Nuitrésa adapte son logiciel** :
+  aujourd'hui, Nuitrésa ne règle les jours d'arrivée que globalement par hébergement et n'a qu'un seul minimum
+  de nuits. En attendant sa réponse : 2 nuits minimum, Marc filtre les demandes hors règle **[À CONFIRMER]**.
+- **Acompte : 25 %**, il valide la réservation ; **solde 15 jours avant l'arrivée** (Marc, 27/12). Clients
+  habituels : arrangement direct avec Marc (paiement sur place, ni acompte ni caution), non affiché sur le
+  site **[À CONFIRMER]**.
+- **Taxe de séjour : 1,50 € par adulte et par nuit** (montant confirmé par Marc le 27/12), **encaissée avec le
+  séjour** : Nuitrésa l'ajoute au total, le site le dit. Les mineurs en sont exonérés par la loi (art.
+  L. 2333-31 du CGCT), d'où « par adulte » **[À CONFIRMER : vérifier que Nuitrésa ne compte que les adultes]**.
+- **Carte bancaire : oui, avec Stripe** (Marc, 27/12 ; compte à créer avec Sébastien). CB, Visa, MasterCard,
+  chèques-vacances ANCV. Tant que Stripe n'est pas relié à Nuitrésa, aucun paiement en ligne ne fonctionne.
+- **Caution : 300 € par empreinte bancaire** (Stripe), **non systématique** (Marc, 27/12). Le site dit « peut
+  être demandée » **[À CONFIRMER]**.
 - Le site affiche cette grille ; elle est reportée dans Nuitrésa depuis le 06/12 (prix selon la durée).
 
 ### Pages et structure
@@ -210,6 +225,7 @@ sont des interprétations en attente de validation.
   chants d'oiseaux, plein écran, clavier, gestes) en superposition, photos chargées au clic ; la page
   « En images » le propose aussi en premier onglet. Un seul composant (`partials/_diapo.html` + `site.js`).
 - **Page Avis : ne rien changer** (Marc l'aime bien) — sauf les liens, retirés le 22/10 (voir « Liens »).
+  La mention « Superhôte Airbnb » et la note Airbnb **restent** (Marc, 27/12 : « tout garder »).
 - **Liens** (Marc, 22/10) : **aucun lien vers les plateformes de réservation ni vers les sites des labels**
   (Gîtes de France, Clévacances, Airbnb, Abritel…) — logos et notes affichés sans lien. Les liens utiles au
   visiteur (sites touristiques, mairie, carte, visite 360°) restent, et **tout lien s'ouvre dans la même
@@ -243,15 +259,18 @@ sont des interprétations en attente de validation.
   option « estimation globale des disponibilités »), les **calendriers publics** par gîte (ids 1100 et
   1101) et le **livre d'or**. Clé et identifiants dans `src/content/shared.json`.
 - Le site reste **100 % statique** : aucune donnée client, aucun paiement ne transite par lui.
-- **Réservation en ligne fermée tant que le site n'est pas mis en service** (Sébastien, 06/12) :
-  `shared.json` → `booking_online: false`. La page Réservation garde les calendriers et affiche un message
-  « bientôt » avec les coordonnées ; le formulaire Nuitrésa n'est chargé nulle part. À la bascule : passer
-  `booking_online` à `true` (`tools/package.py` refuse de livrer sinon).
-- **Page de test réservée à Sébastien et Marc** : `essai-reservation.html`, hors sitemap, non indexée, accessible
-  par un lien discret « Accès propriétaires (essai) » sous le message de la page Réservation (Sébastien, 06/12), protégée par mot de passe (réglage du formulaire chiffré, AES-GCM / PBKDF2). Le mot de passe est le
-  secret GitHub `TEST_PAGE_PASSWORD` (jamais dans le dépôt) ; sans lui, la page n'est pas générée. Jamais
-  livrée à l'hébergeur. Les tests de réservation et de paiement sont faits **par Sébastien ou Marc**, jamais
-  par Claude.
+- **Réservation en ligne rouverte sur le site de travail le 27/12** (Sébastien : « redonner la possibilité
+  d'afficher le formulaire de réservation directement, pour pouvoir essayer sans code » ; Marc ne trouvait pas
+  le module). Ceci **remplace la directive du 06/12** (« fermée tant que le site n'est pas mis en service ») :
+  `shared.json` → `booking_online: true`, le formulaire Nuitrésa est de nouveau sur la page Réservation, dans
+  les 7 langues. Conséquence acceptée : une demande envoyée depuis le site de travail (non référencé) est une
+  vraie demande dans Nuitrésa, à refuser puis supprimer après un essai. **Retour arrière en une ligne** :
+  `booking_online: false` remet le message « bientôt ». `tools/package.py` refuse de livrer un site fermé.
+- **Page de test protégée** (`essai-reservation.html`, lien « Accès propriétaires (essai) », mot de passe =
+  secret GitHub `TEST_PAGE_PASSWORD`, jamais dans le dépôt ; réglage du formulaire chiffré, AES-GCM / PBKDF2) :
+  générée **seulement quand la réservation en ligne est fermée** (depuis le 27/12) ; hors sitemap, non indexée,
+  jamais livrée à l'hébergeur. Les tests de réservation et de paiement sont faits **par Sébastien ou Marc**,
+  jamais par Claude.
 - Réglages Nuitrésa à faire par Marc (`TODO.md` § 5) : capacité 1–5 ; nuits minimum 2 (règle week-end / 4 nuits
   en semaine par la grille tarifaire) ; bébés ; caution ; TVA (avec le comptable) ; photos et descriptif des
   fiches ; adresse du site à la bascule ; **paiement par carte et empreinte de caution = Stripe** (constaté le
@@ -278,5 +297,7 @@ sont des interprétations en attente de validation.
 
 ## 5. Questions ouvertes
 
-Voir `TODO.md`. Aucune décision structurante en attente côté Sébastien ; restent les questions à Marc
-(section 4 du TODO) et le verdict sur l'inclinaison 3D du bandeau après essai sur un vrai écran.
+Voir `TODO.md`. Depuis les réponses de Marc du 27/12, restent à trancher (`TODO.md` § 4 bis) : le texte exact
+des corrections du contrat type Nuitrésa, la règle week-end (réponse de Nuitrésa), la limite pour les enfants,
+la création du compte Stripe et la date de bascule (objectif initial : fin décembre 2026). Restent aussi les
+questions à Marc de la section 4 du TODO et le verdict sur l'inclinaison 3D du bandeau.
