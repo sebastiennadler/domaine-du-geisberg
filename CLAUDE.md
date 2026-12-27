@@ -124,6 +124,12 @@ sont des interprétations en attente de validation.
   « Bon cadeau » est **décoché sur les deux gîtes** depuis le 27/12 ; la grille n° 2 (sans dates, « période
   inactive », non supprimable) a reçu les prix de la grille n° 1 à la place de ses anciens prix (34 cases, les
   deux gîtes) : les deux grilles sont identiques. Détail dans `TODO.md` § 5.
+- **Redirection après envoi d'une demande** (accord de Sébastien du 27/12, nuit, donné sur la question posée) :
+  dans Configuration → Formulaires → Personnaliser → « Pages de votre site », le champ « Redirection après envoi
+  d'une demande » vaut `https://sebastiennadler.github.io/domaine-du-geisberg/index.html#demande-envoyee`. Il était
+  vide, et c'est le seul champ modifié (vérifié après rechargement, puis sur le formulaire public : son champ
+  caché `url_retour` porte cette adresse, en français comme en allemand). Les autres adresses de l'onglet restent
+  vides. **À remplacer par l'adresse du site définitif à la bascule.**
 - **Contrat type : ne RIEN y modifier sans validation écrite du texte exact par Sébastien** (27/12 soir :
   « Fais absolument valider pour le contrat type, ne fais rien toi-même surtout sans validation ! Surtout si
   quelque chose a déjà été fait ! » ; ceci remplace son « fais ce qui est défini et au mieux » du même soir).
@@ -419,8 +425,9 @@ sont des interprétations en attente de validation.
   `hidden` : sans la marque, ou sans JavaScript, elle ne s'affiche jamais (on n'annonce pas un envoi qui n'a pas eu
   lieu). Nuitrésa n'a qu'une adresse de retour pour toutes les langues : la page Réservation retient la langue du
   visiteur (`sessionStorage`, clé `geisberg-lang`, pour l'onglet seulement) et `theme.js` renvoie l'accueil français
-  vers l'accueil de cette langue. **À la bascule : remplacer dans Nuitrésa l'adresse du site de travail par celle du
-  site définitif** (`TODO.md` § 7).
+  vers l'accueil de cette langue. Réglage Nuitrésa fait le 27/12 (nuit) avec l'accord de Sébastien (section 2,
+  Nuitrésa) ; reste l'essai de bout en bout, par Sébastien ou Marc (`TODO.md` § 5 bis). **À la bascule : remplacer
+  dans Nuitrésa l'adresse du site de travail par celle du site définitif** (`TODO.md` § 7).
 - Réglages Nuitrésa (`TODO.md` § 5) : capacité 1–5 ; nuits minimum 2 ; bébés ; caution ; TVA (avec le
   comptable) ; photos et descriptif des fiches ; adresse du site à la bascule. Paiement par carte et empreinte
   de caution (Stripe) : **abandonnés le 27/12** (constaté ce jour-là : PayPal sans clé, cautions désactivées).

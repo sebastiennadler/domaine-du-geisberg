@@ -177,8 +177,8 @@ Remarques de Marc du 27/12 (soir), après relecture du site, et ce qui en a ét�
       et « Appeler » à égalité, deux grands boutons (Marc, Agnès) au-dessus du formulaire, téléphones cliquables en
       pied de page.
 - [x] Sébastien (27/12, nuit) — après l'envoi d'une demande, « revenir à l'état initial du site (avec un popup
-      éventuellement) » : côté site, la fenêtre « Votre demande est bien envoyée » de l'accueil est en place (7 langues) ;
-      elle s'ouvre au retour du formulaire, une fois réglée la redirection dans Nuitrésa (§ 5).
+      éventuellement) » : la fenêtre « Votre demande est bien envoyée » de l'accueil est en place (7 langues) et la
+      redirection est réglée dans Nuitrésa (§ 5) ; reste l'essai de bout en bout (§ 5 bis).
 - [x] Sébastien (27/12 soir) — taxe de séjour : « applique ce que je t'ai confirmé » (le texte de la communauté
       de communes du Warndt n'a pas été trouvé en ligne).
 
@@ -215,7 +215,9 @@ ce qui a changé, ce qu'il reste à faire (relire le site ; dans Nuitrésa : 1 n
 attente, 23 factures à éditer, 3 questionnaires à envoyer ; passage Covid et photos à fournir ; DECLIC) et pose
 22 questions. Il ne parle ni du mot de passe Nuitrésa, ni d'une limite pour les enfants, ni d'une date de bascule.
 **Version corrigée dans la nuit du 27/12** (week-end : 3 nuits = vendredi, samedi et dimanche) : la section 1 et
-la question 2 disent la nouvelle règle ; c'est cette version qui est à envoyer.
+la question 2 disent la nouvelle règle. Mise à jour une dernière fois le même soir : rubrique « Taxe de séjour »,
+consigne de fin de séjour complétée, boutons « Appeler », retour à l'accueil avec un message après une demande, et
+les deux demandes d'essai « NADLER TEST » à refuser puis supprimer. C'est cette dernière version qui est à envoyer.
 
 - [ ] Q1 formule de réservation (simple demande, 48 h, téléphone ou e-mail) · Q2 tarifs du week-end tels qu'affichés ·
       Q3 moyens de paiement · Q4 taxe de séjour 2027 · Q5 tarifs selon la saison · Q6 clients habituels.
@@ -287,14 +289,15 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
       « Nouvelles demandes ». Pour mémoire, relevé le même jour : le paiement en ligne de Nuitrésa se fait sur le
       formulaire, au moment de la demande (l'acompte ou la totalité), sans condition de durée ; les e-mails types
       n'ont pas de lien de paiement de l'acompte, seulement `[PAIEMENT_SOLDE_LIEN]` et `[CAUTION_LIEN]`.
-- [ ] **Redirection après envoi d'une demande** (Configuration → Formulaires → Personnalisation, onglet des liens) :
-      champ vide au 27/12. Constat après l'essai de Sébastien (§ 5 bis) : sans redirection, le formulaire se vide et
-      n'affiche sa confirmation (« Votre demande a bien été envoyée… ») que dans une petite fenêtre au milieu du
-      cadre, souvent hors de l'écran — d'où « une page blanche avec un formulaire vide ». La demande, elle, est bien
-      enregistrée. Réglage proposé, **sur accord de Sébastien** :
+- [x] **Redirection après envoi d'une demande** (Configuration → Formulaires → Personnaliser → « Pages de votre
+      site ») : champ vide jusqu'au 27/12. Constat après l'essai de Sébastien (§ 5 bis) : sans redirection, le
+      formulaire se vide et n'affiche sa confirmation (« Votre demande a bien été envoyée… ») que dans une petite
+      fenêtre au milieu du cadre, souvent hors de l'écran — d'où « une page blanche avec un formulaire vide ». La
+      demande, elle, est bien enregistrée. **Réglé le 27/12 (nuit) avec l'accord de Sébastien** :
       `https://sebastiennadler.github.io/domaine-du-geisberg/index.html#demande-envoyee` (le site ouvre alors sa
-      fenêtre de confirmation sur l'accueil, dans la langue du visiteur). Autres champs de l'onglet, tous vides et
-      laissés tels quels : page contenant le formulaire, redirection après paiement, pages par hébergement, contrat,
+      fenêtre de confirmation sur l'accueil, dans la langue du visiteur). Seul champ modifié, vérifié après
+      rechargement et sur le formulaire public (`url_retour`). Autres champs de l'onglet, tous vides et laissés
+      tels quels : page contenant le formulaire, redirection après paiement, pages par hébergement, contrat,
       cadeaux, questionnaires.
 - [ ] Non vérifié : une demande en attente bloque-t-elle les dates sur les calendriers publics ? Que reçoit le
       voyageur après l'envoi de sa demande ? (Sébastien, 27/12 : « le mail a bien été envoyé à la fin de la
@@ -382,6 +385,9 @@ calendriers Airbnb, Belvilla et Gîtes de France synchronisés par lui).
 - [x] Essai d'une demande fait le 27/12 (nuit) depuis le site de travail : la demande arrive bien dans « Nouvelles
       demandes » (n° 52, au nom « NADLER TEST », janvier 2028, 441 € taxe de séjour comprise pour 2 adultes) et un
       e-mail part. Constat : après l'envoi, « une page blanche avec un formulaire vide » → redirection à régler (§ 5).
+- [ ] Nouvel essai de bout en bout, par Sébastien ou Marc (Claude n'envoie jamais de demande) : envoyer une demande
+      depuis la page Réservation et vérifier le retour à l'accueil avec la fenêtre « Votre demande est bien
+      envoyée » ; refaire l'essai une fois depuis une autre langue (la fenêtre doit s'ouvrir dans cette langue).
 - [ ] À refuser puis supprimer dans Nuitrésa, par Marc ou Sébastien : les deux demandes d'essai « NADLER TEST » de
       « Nouvelles demandes » (n° 51, plus ancienne, pour octobre 2026, et n° 52). Regarder au passage si une demande
       en attente bloque les dates sur les calendriers publics.
