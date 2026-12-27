@@ -334,7 +334,7 @@
       "week": "5, 6 oder 7 Nächte",
       "extra": "Zusätzliche Nacht, ab der 8. Nacht"
     },
-    "prices_note": "Unter der Woche mindestens 4 Nächte. 25 % Anzahlung bei der Buchung, Restzahlung 15 Tage vor der Anreise. Eine Kaution von 300 € kann per Kreditkarten-Vorautorisierung verlangt werden (ohne Abbuchung). Kurtaxe zusätzlich. Kreditkarten, Visa, MasterCard und französische ANCV-Urlaubsschecks werden angenommen.",
+    "prices_note": "Unter der Woche mindestens 4 Nächte. 25 % Anzahlung bei der Buchung, Restzahlung 15 Tage vor der Anreise. Eine Kaution von 300 € kann verlangt werden. Kurtaxe zusätzlich. Zahlung per Überweisung, Scheck, französischen ANCV-Urlaubsschecks oder in bar; keine Online-Zahlung.",
     "prices_example": "Beispiele: Freitag bis Sonntag 300 €; Montag bis Freitag 300 €; eine ganze Woche 420 €; zehn Nächte 600 €.",
     "included_h": "Im Preis enthalten",
     "included": [
@@ -348,8 +348,8 @@
       "Badetücher",
       "Kurtaxe: 1,50 € pro Erwachsenen und Nacht, wird zum Buchungsbetrag hinzugerechnet"
     ],
-    "form_h": "Online buchen",
-    "form_p": "Online buchen können Sie Aufenthalte ab 5 Nächten: Wählen Sie Ihre Daten und die Personenzahl; das Formular schlägt Ihnen die freie Wohnung vor. Hinterlassen Sie Ihre Kontaktdaten, wir bestätigen innerhalb von 48 Stunden. Für ein Wochenende oder einen Aufenthalt von 4 Nächten erreichen Sie uns telefonisch oder per E-Mail. Kurzfristige Buchungen (Anreise in weniger als 48 Stunden) sind weiterhin möglich: Rufen Sie uns einfach direkt an.",
+    "form_h": "Buchungsanfrage",
+    "form_p": "Dieses Formular sendet eine unverbindliche Anfrage, ohne Zahlung: Geben Sie Ihre Daten und die Personenzahl an; wir antworten innerhalb von 48 Stunden und schließen die Buchung dann telefonisch oder per E-Mail mit Ihnen ab. Ein Aufenthalt von 2 oder 3 Nächten ist ein Wochenende mit Anreise am Freitag, zum oben genannten Wochenendpreis; unter der Woche beträgt der Mindestaufenthalt 4 Nächte. Bei einer Anreise in weniger als 48 Stunden rufen Sie uns bitte direkt an.",
     "access_h": "Anfahrt zur Domaine du Geisberg",
     "access": [
       "Varsberg liegt zwischen Saint-Avold und Creutzwald, 40 Minuten von Metz und 30 Minuten von Saarbrücken.",
@@ -358,8 +358,8 @@
     ],
     "gps": "GPS-Koordinaten",
     "widget_ko": "Wird das Formular nicht angezeigt, schreiben Sie uns an",
-    "form_off_h": "Online-Buchung: in Kürze",
-    "form_off_p": "Die Online-Buchung wird in Kürze freigeschaltet. Bis dahin sehen Sie oben die freien Termine und erreichen uns telefonisch oder per E-Mail: Wir antworten innerhalb von 48 Stunden.",
+    "form_off_h": "Buchungsanfrage: in Kürze",
+    "form_off_p": "Das Anfrageformular wird in Kürze freigeschaltet. Bis dahin sehen Sie oben die freien Termine und erreichen uns telefonisch oder per E-Mail: Wir antworten innerhalb von 48 Stunden.",
     "form_off_mail": "Schreiben Sie uns:",
     "form_off_test": "Zugang für Eigentümer (Test)"
   },
@@ -451,7 +451,7 @@
       ],
       [
         "Kann man ein Wochenende buchen?",
-        "Ja: 2 Nächte (Freitag bis Sonntag) für 300 €, oder 3 Nächte (Freitag bis Montag) für 350 €. Unter der Woche beträgt der Mindestaufenthalt 4 Nächte, mit Anreise zwischen Sonntag und Donnerstag. Wochenenden und Aufenthalte von 4 Nächten buchen Sie telefonisch oder per E-Mail; die Online-Buchung ist ab 5 Nächten möglich."
+        "Ja: 2 Nächte (Freitag bis Sonntag) für 300 €, oder 3 Nächte (Freitag bis Montag) für 350 €. Unter der Woche beträgt der Mindestaufenthalt 4 Nächte, mit Anreise zwischen Sonntag und Donnerstag."
       ],
       [
         "Was ist im Preis enthalten?",
@@ -459,7 +459,7 @@
       ],
       [
         "Wie buchen und bezahlen wir?",
-        "Ab 5 Nächten schlägt Ihnen das Formular auf der Buchungsseite die an Ihren Daten freie Wohnung vor; wir bestätigen innerhalb von 48 Stunden. Für ein Wochenende oder einen Aufenthalt von 4 Nächten rufen Sie uns an oder schreiben Sie uns. Kurzfristige Buchungen (Anreise in weniger als 48 Stunden) bleiben möglich, wenn Sie uns direkt anrufen. Mit einer Anzahlung von 25 % ist die Buchung verbindlich; der Restbetrag ist 15 Tage vor der Anreise fällig. Wir akzeptieren Kreditkarten, Visa, MasterCard und französische ANCV-Urlaubsschecks. Eine Kaution von 300 € kann per Kreditkarten-Vorautorisierung verlangt werden: Die Karte wird hinterlegt, aber nicht belastet."
+        "Senden Sie Ihre Anfrage über das Formular auf der Buchungsseite oder wenden Sie sich direkt an uns: Wir antworten innerhalb von 48 Stunden und schließen die Buchung telefonisch oder per E-Mail mit Ihnen ab. Bei einer Anreise in weniger als 48 Stunden rufen Sie bitte an. Eine Online-Zahlung gibt es nicht: Mit einer Anzahlung von 25 % ist die Buchung verbindlich, der Restbetrag ist 15 Tage vor der Anreise fällig – per Überweisung, Scheck, französischen ANCV-Urlaubsschecks oder in bar. Eine Kaution von 300 € kann verlangt werden."
       ],
       [
         "Wann sind An- und Abreise?",

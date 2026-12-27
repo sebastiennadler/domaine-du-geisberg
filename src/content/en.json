@@ -334,7 +334,7 @@
       "week": "5, 6 or 7 nights",
       "extra": "Extra night, beyond 7 nights"
     },
-    "prices_note": "Midweek, 4 nights minimum. 25% deposit on booking, balance due 15 days before arrival. A €300 security deposit may be requested as a card pre-authorisation (nothing is charged). Tourist tax extra. Credit cards, Visa, MasterCard and ANCV holiday vouchers accepted.",
+    "prices_note": "Midweek, 4 nights minimum. 25% deposit on booking, balance due 15 days before arrival. A €300 security deposit may be requested. Tourist tax extra. Payment by bank transfer, cheque, French ANCV holiday vouchers or cash; no online payment.",
     "prices_example": "Examples: Friday to Sunday, €300; Monday to Friday, €300; a full week, €420; ten nights, €600.",
     "included_h": "Included in the price",
     "included": [
@@ -348,8 +348,8 @@
       "Bath towels",
       "Tourist tax: €1.50 per adult per night, added to the booking total"
     ],
-    "form_h": "Book online",
-    "form_p": "Online booking is open for stays of 5 nights or more: choose your dates and the number of guests, and the form offers you whichever gîte is free. Leave your details and we confirm within 48 hours. For a weekend or a 4-night stay, contact us by phone or e-mail. Last-minute bookings (arriving in less than 48 hours) are still possible: just call us directly.",
+    "form_h": "Booking request",
+    "form_p": "This form sends a simple request, with no payment: enter your dates and the number of guests, we reply within 48 hours, and the booking is then finalised with us by phone or e-mail. A stay of 2 or 3 nights is a weekend, arriving on Friday, at the weekend rate shown above; midweek, the minimum stay is 4 nights. If you are arriving in less than 48 hours, please call us directly.",
     "access_h": "Getting to the Domaine du Geisberg",
     "access": [
       "Varsberg lies between Saint-Avold and Creutzwald, 40 minutes from Metz and 30 minutes from Saarbrücken.",
@@ -358,8 +358,8 @@
     ],
     "gps": "GPS coordinates",
     "widget_ko": "If the form does not appear, write to us at",
-    "form_off_h": "Online booking: coming soon",
-    "form_off_p": "Online booking will open soon. In the meantime, check availability above and contact us by phone or e-mail: we reply within 48 hours.",
+    "form_off_h": "Booking request form: coming soon",
+    "form_off_p": "The booking request form will open soon. In the meantime, check availability above and contact us by phone or e-mail: we reply within 48 hours.",
     "form_off_mail": "Write to us:",
     "form_off_test": "Owners' access (test)"
   },
@@ -451,7 +451,7 @@
       ],
       [
         "Can we book for a weekend?",
-        "Yes: 2 nights (Friday to Sunday) for €300, or 3 nights (Friday to Monday) for €350. Midweek, the minimum stay is 4 nights, arriving between Sunday and Thursday. Weekends and 4-night stays are booked by phone or e-mail; online booking starts at 5 nights."
+        "Yes: 2 nights (Friday to Sunday) for €300, or 3 nights (Friday to Monday) for €350. Midweek, the minimum stay is 4 nights, arriving between Sunday and Thursday."
       ],
       [
         "What does the price include?",
@@ -459,7 +459,7 @@
       ],
       [
         "How do we book and pay?",
-        "For stays of 5 nights or more, the form on the Booking page offers you the gîte that is free on your dates; we confirm within 48 hours. For a weekend or a 4-night stay, call or e-mail us. Last-minute bookings (arriving in less than 48 hours) are still possible if you call us directly. A 25% deposit secures the booking; the balance is due 15 days before arrival. We accept credit cards, Visa, MasterCard and French ANCV holiday vouchers. A €300 security deposit may be requested as a card pre-authorisation: your card is registered but not charged."
+        "Send your request with the form on the Booking page, or contact us directly: we reply within 48 hours and the booking is finalised with us by phone or e-mail. If you are arriving in less than 48 hours, please call. There is no online payment: a 25% deposit secures the booking and the balance is due 15 days before arrival, by bank transfer, cheque, French ANCV holiday vouchers or cash. A €300 security deposit may be requested."
       ],
       [
         "What are the check-in and check-out times?",

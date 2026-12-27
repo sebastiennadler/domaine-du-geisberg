@@ -322,7 +322,7 @@
       "week": "5, 6 of 7 nachten",
       "extra": "Extra nacht, vanaf de 8e nacht"
     },
-    "prices_note": "Doordeweeks minimaal 4 nachten. Aanbetaling van 25 % bij reservering, restbedrag 15 dagen voor aankomst. Er kan een borg van € 300 worden gevraagd via een pre-autorisatie op uw kaart (zonder afschrijving). Toeristenbelasting apart. Bankkaarten, Visa, MasterCard en Franse ANCV-vakantiecheques worden aanvaard.",
+    "prices_note": "Doordeweeks minimaal 4 nachten. Aanbetaling van 25 % bij reservering, restbedrag 15 dagen voor aankomst. Er kan een borg van € 300 worden gevraagd. Toeristenbelasting apart. Betaling per overschrijving, cheque, Franse ANCV-vakantiecheques of contant; geen online betaling.",
     "prices_example": "Voorbeelden: vrijdag tot zondag € 300; maandag tot vrijdag € 300; een hele week € 420; tien nachten € 600.",
     "included_h": "Inbegrepen in de prijs",
     "included": [
@@ -336,8 +336,8 @@
       "Badhanddoeken",
       "Toeristenbelasting: € 1,50 per volwassene per nacht, opgeteld bij het totaal van de reservering"
     ],
-    "form_h": "Online reserveren",
-    "form_p": "Online reserveren kan voor verblijven vanaf 5 nachten: kies uw data en het aantal personen; het formulier stelt u de vrije gîte voor. Laat uw gegevens achter, wij bevestigen binnen 48 uur. Voor een weekend of een verblijf van 4 nachten neemt u telefonisch of per e-mail contact met ons op. Lastminuteboekingen (aankomst binnen 48 uur) blijven mogelijk: bel ons dan rechtstreeks.",
+    "form_h": "Reserveringsaanvraag",
+    "form_p": "Dit formulier verstuurt een eenvoudige aanvraag, zonder betaling: vul uw data en het aantal personen in; wij antwoorden binnen 48 uur en ronden de reservering daarna telefonisch of per e-mail met u af. Een verblijf van 2 of 3 nachten is een weekend, met aankomst op vrijdag, tegen het weekendtarief hierboven; doordeweeks is het minimumverblijf 4 nachten. Komt u binnen 48 uur aan, bel ons dan rechtstreeks.",
     "access_h": "Naar het Domaine du Geisberg",
     "access": [
       "Varsberg ligt tussen Saint-Avold en Creutzwald, 40 minuten van Metz en 30 minuten van Saarbrücken.",
@@ -346,8 +346,8 @@
     ],
     "gps": "GPS-coördinaten",
     "widget_ko": "Verschijnt het formulier niet, schrijf ons dan op",
-    "form_off_h": "Online reserveren: binnenkort",
-    "form_off_p": "Online reserveren wordt binnenkort mogelijk. Bekijk intussen hierboven de beschikbaarheid en neem telefonisch of per e-mail contact met ons op: wij antwoorden binnen 48 uur.",
+    "form_off_h": "Reserveringsaanvraag: binnenkort",
+    "form_off_p": "Het aanvraagformulier wordt binnenkort geopend. Bekijk intussen hierboven de beschikbaarheid en neem telefonisch of per e-mail contact met ons op: wij antwoorden binnen 48 uur.",
     "form_off_mail": "Schrijf ons:",
     "form_off_test": "Toegang eigenaars (test)"
   },
@@ -439,7 +439,7 @@
       ],
       [
         "Kunnen we een weekend boeken?",
-        "Ja: 2 nachten (vrijdag tot zondag) voor € 300, of 3 nachten (vrijdag tot maandag) voor € 350. Doordeweeks is het minimumverblijf 4 nachten, met aankomst tussen zondag en donderdag. Weekends en verblijven van 4 nachten reserveert u telefonisch of per e-mail; online reserveren kan vanaf 5 nachten."
+        "Ja: 2 nachten (vrijdag tot zondag) voor € 300, of 3 nachten (vrijdag tot maandag) voor € 350. Doordeweeks is het minimumverblijf 4 nachten, met aankomst tussen zondag en donderdag."
       ],
       [
         "Wat is in de prijs inbegrepen?",
@@ -447,7 +447,7 @@
       ],
       [
         "Hoe reserveren en betalen we?",
-        "Vanaf 5 nachten stelt het formulier op de pagina Reserveren u de woning voor die vrij is op uw data; wij bevestigen binnen 48 uur. Voor een weekend of een verblijf van 4 nachten kunt u ons bellen of mailen. Lastminuteboekingen (aankomst binnen 48 uur) blijven mogelijk als u ons rechtstreeks belt. Met een aanbetaling van 25 % is de reservering definitief; het restbedrag betaalt u 15 dagen voor aankomst. Wij aanvaarden creditcards, Visa, MasterCard en Franse ANCV-vakantiecheques. Er kan een borg van € 300 worden gevraagd via een pre-autorisatie op uw kaart: de kaart wordt geregistreerd, maar er wordt niets afgeschreven."
+        "Stuur uw aanvraag via het formulier op de pagina Reserveren of neem rechtstreeks contact met ons op: wij antwoorden binnen 48 uur en ronden de reservering telefonisch of per e-mail met u af. Komt u binnen 48 uur aan, bel ons dan. Online betalen is niet mogelijk: met een aanbetaling van 25 % is de reservering definitief en het restbedrag betaalt u 15 dagen voor aankomst, per overschrijving, cheque, Franse ANCV-vakantiecheques of contant. Er kan een borg van € 300 worden gevraagd."
       ],
       [
         "Wat zijn de aankomst- en vertrektijden?",

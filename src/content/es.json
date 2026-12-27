@@ -322,7 +322,7 @@
       "week": "5, 6 o 7 noches",
       "extra": "Noche adicional, a partir de la octava"
     },
-    "prices_note": "Entre semana, 4 noches como mínimo. Anticipo del 25 % al reservar, resto 15 días antes de la llegada. Puede solicitarse una fianza de 300 € mediante preautorización de tarjeta (sin cargo). Tasa turística aparte. Se aceptan tarjetas, Visa, MasterCard y cheques vacaciones ANCV.",
+    "prices_note": "Entre semana, 4 noches como mínimo. Anticipo del 25 % al reservar, resto 15 días antes de la llegada. Puede solicitarse una fianza de 300 €. Tasa turística aparte. Pago por transferencia, cheque, cheques vacaciones ANCV franceses o en efectivo; sin pago en línea.",
     "prices_example": "Ejemplos: de viernes a domingo, 300 €; de lunes a viernes, 300 €; una semana completa, 420 €; diez noches, 600 €.",
     "included_h": "Incluido en el precio",
     "included": [
@@ -336,8 +336,8 @@
       "Toallas de baño",
       "Tasa turística: 1,50 € por adulto y noche, que se suma al total de la reserva"
     ],
-    "form_h": "Reservar en línea",
-    "form_p": "La reserva en línea está abierta para estancias de 5 noches o más: elija sus fechas y el número de personas; el formulario le propone el gîte libre. Deje sus datos y confirmamos en 48 h. Para un fin de semana o una estancia de 4 noches, contáctenos por teléfono o por correo electrónico. Las reservas de última hora (llegada en menos de 48 h) siguen siendo posibles: llámenos directamente.",
+    "form_h": "Solicitud de reserva",
+    "form_p": "Este formulario envía una simple solicitud, sin pago: indique sus fechas y el número de personas; respondemos en 48 h y la reserva se cierra con nosotros, por teléfono o por correo electrónico. Una estancia de 2 o 3 noches es un fin de semana, con llegada el viernes, a la tarifa de fin de semana indicada arriba; entre semana, la estancia mínima es de 4 noches. Si llega en menos de 48 h, llámenos directamente.",
     "access_h": "Cómo llegar al Domaine du Geisberg",
     "access": [
       "Varsberg está entre Saint-Avold y Creutzwald, a 40 minutos de Metz y 30 minutos de Saarbrücken.",
@@ -346,8 +346,8 @@
     ],
     "gps": "Coordenadas GPS",
     "widget_ko": "Si el formulario no aparece, escríbanos a",
-    "form_off_h": "Reserva en línea: próximamente",
-    "form_off_p": "La reserva en línea estará disponible próximamente. Mientras tanto, consulte la disponibilidad más arriba y contáctenos por teléfono o por correo electrónico: respondemos en 48 horas.",
+    "form_off_h": "Solicitud de reserva: próximamente",
+    "form_off_p": "El formulario de solicitud estará disponible próximamente. Mientras tanto, consulte la disponibilidad más arriba y contáctenos por teléfono o por correo electrónico: respondemos en 48 horas.",
     "form_off_mail": "Escríbanos:",
     "form_off_test": "Acceso propietarios (prueba)"
   },
@@ -439,7 +439,7 @@
       ],
       [
         "¿Se puede reservar un fin de semana?",
-        "Sí: 2 noches (de viernes a domingo) por 300 €, o 3 noches (de viernes a lunes) por 350 €. Entre semana, la estancia mínima es de 4 noches, con llegada de domingo a jueves. Los fines de semana y las estancias de 4 noches se reservan por teléfono o por correo electrónico; la reserva en línea empieza a partir de 5 noches."
+        "Sí: 2 noches (de viernes a domingo) por 300 €, o 3 noches (de viernes a lunes) por 350 €. Entre semana, la estancia mínima es de 4 noches, con llegada de domingo a jueves."
       ],
       [
         "¿Qué incluye el precio?",
@@ -447,7 +447,7 @@
       ],
       [
         "¿Cómo se reserva y se paga?",
-        "A partir de 5 noches, el formulario de la página Reservas le propone la casa libre en sus fechas; confirmamos en 48 horas. Para un fin de semana o una estancia de 4 noches, llámenos o escríbanos. Las reservas de última hora (llegada en menos de 48 horas) siguen siendo posibles llamándonos directamente. Un anticipo del 25 % confirma la reserva; el resto se abona 15 días antes de la llegada. Aceptamos tarjeta de crédito, Visa, MasterCard y cheques vacaciones ANCV franceses. Puede solicitarse una fianza de 300 € mediante preautorización de tarjeta: la tarjeta queda registrada, sin ningún cargo."
+        "Envíe su solicitud con el formulario de la página Reservas o contáctenos directamente: respondemos en 48 horas y la reserva se cierra con nosotros, por teléfono o por correo electrónico. Si llega en menos de 48 horas, llámenos. No hay pago en línea: un anticipo del 25 % confirma la reserva y el resto se abona 15 días antes de la llegada, por transferencia, cheque, cheques vacaciones ANCV franceses o en efectivo. Puede solicitarse una fianza de 300 €."
       ],
       [
         "¿Cuáles son los horarios de llegada y salida?",

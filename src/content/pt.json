@@ -322,7 +322,7 @@
       "week": "5, 6 ou 7 noites",
       "extra": "Noite adicional, a partir da oitava"
     },
-    "prices_note": "Durante a semana, mínimo de 4 noites. Sinal de 25 % na reserva, restante 15 dias antes da chegada. Pode ser pedida uma caução de 300 € por pré-autorização do cartão (sem débito). Taxa turística à parte. Aceitam-se cartões, Visa, MasterCard e cheques-férias ANCV.",
+    "prices_note": "Durante a semana, mínimo de 4 noites. Sinal de 25 % na reserva, restante 15 dias antes da chegada. Pode ser pedida uma caução de 300 €. Taxa turística à parte. Pagamento por transferência, cheque, cheques-férias ANCV franceses ou em numerário; sem pagamento online.",
     "prices_example": "Exemplos: de sexta a domingo, 300 €; de segunda a sexta, 300 €; uma semana inteira, 420 €; dez noites, 600 €.",
     "included_h": "Incluído no preço",
     "included": [
@@ -336,8 +336,8 @@
       "Toalhas de banho",
       "Taxa turística: 1,50 € por adulto e por noite, somada ao total da reserva"
     ],
-    "form_h": "Reservar online",
-    "form_p": "A reserva online está aberta para estadias de 5 noites ou mais: escolha as datas e o número de pessoas; o formulário propõe-lhe o gîte livre. Deixe os seus contactos e confirmamos em 48 h. Para um fim de semana ou uma estadia de 4 noites, contacte-nos por telefone ou por e-mail. As reservas de última hora (chegada em menos de 48 h) continuam a ser possíveis: telefone-nos diretamente.",
+    "form_h": "Pedido de reserva",
+    "form_p": "Este formulário envia um simples pedido, sem pagamento: indique as datas e o número de pessoas; respondemos em 48 h e a reserva é concluída connosco, por telefone ou por e-mail. Uma estadia de 2 ou 3 noites é um fim de semana, com chegada à sexta-feira, à tarifa de fim de semana indicada acima; durante a semana, a estadia mínima é de 4 noites. Se chegar em menos de 48 h, telefone-nos diretamente.",
     "access_h": "Como chegar ao Domaine du Geisberg",
     "access": [
       "Varsberg fica entre Saint-Avold e Creutzwald, a 40 minutos de Metz e 30 minutos de Saarbrücken.",
@@ -346,8 +346,8 @@
     ],
     "gps": "Coordenadas GPS",
     "widget_ko": "Se o formulário não aparecer, escreva-nos para",
-    "form_off_h": "Reserva online: em breve",
-    "form_off_p": "A reserva online abrirá em breve. Entretanto, consulte as disponibilidades acima e contacte-nos por telefone ou por e-mail: respondemos em 48 horas.",
+    "form_off_h": "Pedido de reserva: em breve",
+    "form_off_p": "O formulário de pedido abrirá em breve. Entretanto, consulte as disponibilidades acima e contacte-nos por telefone ou por e-mail: respondemos em 48 horas.",
     "form_off_mail": "Escreva-nos:",
     "form_off_test": "Acesso dos proprietários (teste)"
   },
@@ -439,7 +439,7 @@
       ],
       [
         "É possível reservar um fim de semana?",
-        "Sim: 2 noites (de sexta a domingo) por 300 €, ou 3 noites (de sexta a segunda) por 350 €. Durante a semana, a estadia mínima é de 4 noites, com chegada de domingo a quinta-feira. Os fins de semana e as estadias de 4 noites reservam-se por telefone ou por e-mail; a reserva online começa nas 5 noites."
+        "Sim: 2 noites (de sexta a domingo) por 300 €, ou 3 noites (de sexta a segunda) por 350 €. Durante a semana, a estadia mínima é de 4 noites, com chegada de domingo a quinta-feira."
       ],
       [
         "O que inclui o preço?",
@@ -447,7 +447,7 @@
       ],
       [
         "Como se reserva e paga?",
-        "A partir de 5 noites, o formulário da página Reservas propõe-lhe a casa livre nas suas datas; confirmamos em 48 horas. Para um fim de semana ou uma estadia de 4 noites, telefone-nos ou escreva-nos. As reservas de última hora (chegada em menos de 48 horas) continuam a ser possíveis telefonando-nos diretamente. Um sinal de 25 % confirma a reserva; o restante é pago 15 dias antes da chegada. Aceitamos cartão de crédito, Visa, MasterCard e cheques-férias ANCV franceses. Pode ser pedida uma caução de 300 € por pré-autorização do cartão: o cartão fica registado, sem qualquer débito."
+        "Envie o seu pedido pelo formulário da página Reservas ou contacte-nos diretamente: respondemos em 48 horas e a reserva é concluída connosco, por telefone ou por e-mail. Se chegar em menos de 48 horas, telefone-nos. Não há pagamento online: um sinal de 25 % confirma a reserva e o restante é pago 15 dias antes da chegada, por transferência, cheque, cheques-férias ANCV franceses ou em numerário. Pode ser pedida uma caução de 300 €."
       ],
       [
         "Quais são os horários de chegada e partida?",
