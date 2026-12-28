@@ -1,4 +1,4 @@
-# Rapport des liens externes — 2026-12-21 16:06 UTC
+# Rapport des liens externes — 2026-12-28 17:11 UTC
 
 | Code | Lien |
 |---|---|
@@ -6,7 +6,6 @@
 | 200 | https://commons.wikimedia.org/wiki/File:Borne_entre_la_France_et_l%27Allemagne_(1830),_for%C3%AAt_de_Carling.jpg |
 | 200 | https://commons.wikimedia.org/wiki/File:Chevet_%C3%A9glise_Varsberg.JPG |
 | 200 | https://commons.wikimedia.org/wiki/File:Creutzwald.jpeg |
-| 200 | https://commons.wikimedia.org/wiki/File:Grotte_de_Lourdes_de_Varsberg_(Moselle,_France).jpg |
 | 200 | https://commons.wikimedia.org/wiki/File:R%C3%A9veil_des_oiseaux.ogg |
 | 200 | https://parc-explor.com/ |
 | 200 | https://parcsaintecroix.com/ |
@@ -21,24 +20,24 @@
 | 403 | https://www.gites-de-france.com/ |
 | 200 | https://www.google.com/maps/search/?api=1&amp;query=49.1712729%2C6.6259474 |
 | 200 | https://www.hdmedia.fr/visite-virtuelle/hd/cbpQep88m-gites-du-geisberg-varsberg-57.html |
-| 000ERR | https://www.mosl-tourisme.fr/ |
+| 200 | https://www.mosl-tourisme.fr/ |
 | 200 | https://www.saarschleife.de/ |
-| 000ERR | https://www.saint-avold.fr/ |
+| 200 | https://www.saint-avold.fr/ |
 | 200 | https://www.urlaub.saarland/ |
 | 200 | https://www.visitluxembourg.com/ |
-| 200 | https://www.visitstrasbourg.fr/ |
+| 403 | https://www.visitstrasbourg.fr/ |
 | 200 | https://www.zoo-amneville.com/ |
 | 200 | https://parc-explor.com/ |
-| 000ERR | https://www.mosl-tourisme.fr/ |
+| 200 | https://www.mosl-tourisme.fr/ |
 | 200 | https://www.ccwarndt.fr/ |
 | 200 | https://ccwarndt.fr/ |
 | 000ERR | https://www.tourisme-warndt.fr/ |
-| 000ERR | https://www.saint-avold.fr/ |
+| 200 | https://www.saint-avold.fr/ |
 | 000ERR | https://mairie-saint-avold.fr/ |
 | 200 | https://www.saarschleife.de/ |
 | 200 | https://www.mettlach.de/ |
 | 200 | https://www.urlaub.saarland/ |
 | 000ERR | https://www.musee-les-mineurs.fr/ |
-| 200 | https://www.visitstrasbourg.fr/ |
+| 403 | https://www.visitstrasbourg.fr/ |
 | 200 | https://www.creutzwald.fr/fr/stade-nautique.html |
 | 404 | https://www.creutzwald.fr/fr/le-lac.html |
